@@ -74,6 +74,66 @@ def test_researcher_projects_and_experiments_registry_guard():
     # Activity log endpoint
     assert client.get("/api/researcher/activity", headers=headers).status_code == 200
 
+    # Challenge Alignment & Cost Feasibility
+    ca = client.get("/api/researcher/challenge-alignment", headers=headers)
+    assert ca.status_code == 200 and len(ca.json()["workstreams"]) == 7
+    cf = client.post("/api/researcher/cost-feasibility", json={"n_samples": 100, "collection_cost": 10, "extraction_cost": 20, "assay_cost": 100, "compute_cost": 5}, headers=headers)
+    assert cf.status_code == 200 and cf.json()["cost_per_sample"] == 135.0
+
+    # Research Validation Engine
+    ve = client.get("/api/researcher/validation-engine", headers=headers)
+    assert ve.status_code == 200 and len(ve.json()["pillars"]) == 6
+    ver = client.get("/api/researcher/validation-engine/report", headers=headers)
+    assert ver.status_code == 200 and ver.json()["classical_vs_quantum"]["qsvm_2q_bal_acc"] == 0.7211
+
+    # Reproducibility & Orchestration (registry_guard enforced)
+    assert client.get("/api/researcher/reproducibility/manifests", headers=headers).status_code == 200
+    assert client.post("/api/researcher/reproducibility/orchestrate", json={"dataset": "GSE207998", "objective": "SUPERVISED_CLASSIFICATION"}, headers=headers).status_code == 403
+    orch_ok = client.post("/api/researcher/reproducibility/orchestrate", json={"dataset": "GSE149438", "objective": "SUPERVISED_CLASSIFICATION", "model": "RBF SVM", "seed": 42}, headers=headers)
+    assert orch_ok.status_code == 200 and orch_ok.json()["manifest"]["immutable"] is True
+    assert orch_ok.json()["fold_evidence"]["fold_evidence_status"] == "PENDING_REAL_EXECUTION"
+
+    # Statistical comparison endpoint
+    stat = client.get("/api/researcher/statistical-comparison", headers=headers)
+    assert stat.status_code == 200 and stat.json()["quantum_advantage_established"] is False
+
+    # Research Sample Detection Runner (template, valid CSV, missing features, cleanup)
+    tmpl = client.get("/api/researcher/detection/template", headers=headers)
+    assert tmpl.status_code == 200 and tmpl.json()["feature_count"] == 115
+    up = client.post("/api/researcher/detection/upload", json={"filename": "test.csv", "csv_text": tmpl.json()["csv_content"]}, headers=headers)
+    assert up.status_code == 200
+    aid = up.json()["analysis_id"]
+    val = client.post("/api/researcher/detection/validate", json={"analysis_id": aid}, headers=headers)
+    assert val.status_code == 200 and val.json()["validation"]["state"] == "VALID"
+    assert client.post("/api/researcher/detection/preprocess", json={"analysis_id": aid}, headers=headers).status_code == 200
+    run_res = client.post("/api/researcher/detection/run", json={"analysis_id": aid}, headers=headers)
+    assert run_res.status_code == 200 and run_res.json()["results"]["rbf_svm"]["status"] == "COMPLETED"
+    assert run_res.json()["results"]["qsvm_2q"]["status"] == "COMPLETED"
+    assert client.delete(f"/api/researcher/detection/{aid}", headers=headers).status_code == 200
+
+    # Automated 1-click detection pipeline
+    auto = client.post("/api/researcher/detection/auto-run", json={"filename": "auto.csv", "csv_text": tmpl.json()["csv_content"]}, headers=headers)
+    assert auto.status_code == 200 and auto.json()["validation"]["state"] == "VALID"
+
+    # Invalid CSV (missing features)
+    bad_up = client.post("/api/researcher/detection/upload", json={"filename": "bad.csv", "csv_text": "sample_id,bin_001\nS1,0.5\n"}, headers=headers)
+    bad_val = client.post("/api/researcher/detection/validate", json={"analysis_id": bad_up.json()["analysis_id"]}, headers=headers)
+    assert bad_val.json()["validation"]["state"] == "INCOMPATIBLE"
+
+
+def test_security_rbac_and_concurrency():
+    # Unauthenticated access blocked
+    assert client.get("/api/researcher/validation-engine").status_code in (401, 403)
+    assert client.get("/api/admin/users").status_code in (401, 403)
+
+    # Concurrent read requests under load
+    from concurrent.futures import ThreadPoolExecutor
+    login = client.post("/api/auth/login", json={"email": "admin@qcancer.org", "password": "AdminPass!2026"})
+    headers = {"Authorization": f"Bearer {login.json()['access_token']}"}
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        results = list(pool.map(lambda _: client.get("/api/researcher/statistical-comparison", headers=headers).status_code, range(12)))
+    assert all(code == 200 for code in results)
+
 
 def test_student_learning_ecosystem_end_to_end():
     login = client.post("/api/auth/login", json={"email": "admin@qcancer.org", "password": "AdminPass!2026"})

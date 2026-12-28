@@ -1,0 +1,7 @@
+{
+  "workstream": "Early-Stage Cancer Detection",
+  "status": "PENDING_COHORT",
+  "checked_datasets": ["GSE149438", "GSE148663", "GSE214344", "GSE349373", "GSE337858", "GSE122126"],
+  "finding": "No qualified independent plasma cfDNA cohort with verified Stage I-IV labels and healthy controls is currently approved in dataset_qualification_registry.json.",
+  "registry_guard_enforced": true
+}

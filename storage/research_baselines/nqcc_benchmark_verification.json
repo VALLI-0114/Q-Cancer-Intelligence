@@ -1,0 +1,5 @@
+{
+  "workstream": "NQCC Benchmark Verification",
+  "status": "REQUIRES_EXTERNAL_BENCHMARK_SPEC",
+  "note": "Exact NQCC F1 cancer-pair methodology and dataset splits are not reproducible from current local GEO cohorts; quantum advantage is not established."
+}

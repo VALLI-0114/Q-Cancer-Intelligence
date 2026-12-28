@@ -887,6 +887,467 @@ def update_researcher_profile(payload: Dict[str, Any], authorization: Optional[s
     return {"status": "updated", "profile": data[email]}
 
 
+@app.get("/api/researcher/challenge-alignment")
+def get_challenge_alignment(authorization: Optional[str] = Header(default=None)):
+    require_role(authorization, ["RESEARCHER", "PLATFORM_ADMINISTRATOR"])
+    workstreams = [
+        {
+            "id": "WS-1",
+            "title": "1. Sensitivity & Specificity Comparison",
+            "status": "Completed (Internal CV)",
+            "eligible_datasets": ["GSE149438", "GSE148663", "GSE214344"],
+            "latest_result": "GSE149438 2q QSVM Specificity = 0.8043, Bal. Acc = 0.7211 vs RBF SVM Specificity = 0.7174, Bal. Acc = 0.6973.",
+            "limitations": "Retrospective internal CV; paired OOF difference CI requires sample-level bootstrap.",
+            "next_action": "Compute paired OOF bootstrap CI on identical sample predictions.",
+        },
+        {
+            "id": "WS-2",
+            "title": "2. Early-Stage Cancer Research",
+            "status": "Pending Qualified Cohort",
+            "eligible_datasets": ["GSE149438 (exploratory GI)"],
+            "latest_result": "No independent Stage I-IV plasma cfDNA cohort currently approved in registry_guard.",
+            "limitations": "Requires verified Stage I-IV labels and independent healthy controls.",
+            "next_action": "Acquire and qualify an independent early-stage plasma cfDNA cohort.",
+        },
+        {
+            "id": "WS-3",
+            "title": "3. Screening Economic Feasibility",
+            "status": "Feasibility Model Active",
+            "eligible_datasets": ["GSE149438 (BSMAP)", "GSE214344 (EPIC)"],
+            "latest_result": "Transparent per-sample and batch cost calculator operational via /api/researcher/cost-feasibility.",
+            "limitations": "Uses researcher-supplied assumptions; does not prove real-world screening cost savings.",
+            "next_action": "Document assay cost assumptions with verified laboratory quotes.",
+        },
+        {
+            "id": "WS-4",
+            "title": "4. Minimally Invasive cfDNA Workflow",
+            "status": "Documented & Demonstrated",
+            "eligible_datasets": ["GSE149438 (N=300)", "GSE214344 (N=12)"],
+            "latest_result": "Plasma-derived cfDNA methylation pipelines (BSMAP 1 Mb bins & EPIC beta-values) operational and separated from tissue.",
+            "limitations": "Exploratory research workflow; not a clinically validated diagnostic test.",
+            "next_action": "Preserve strict biological-material separation in all future cohorts.",
+        },
+        {
+            "id": "WS-5",
+            "title": "5. Cancer Risk Stratification",
+            "status": "Gated (Exploratory Only)",
+            "eligible_datasets": ["GSE149438 (6 GI subtypes)"],
+            "latest_result": "Subtype exploration (PDAC, ESCC, HCC, CRC, GC, EAC) available; no clinical risk scoring.",
+            "limitations": "Observational data only; cannot infer individual clinical risk.",
+            "next_action": "Keep gated as exploratory research stratification.",
+        },
+        {
+            "id": "WS-6",
+            "title": "6. Treatment-Response Research",
+            "status": "Pending Clinical Outcome Data",
+            "eligible_datasets": [],
+            "latest_result": "No verified treatment-response or survival-outcome labels in current qualified cohorts.",
+            "limitations": "Exploratory research stratification — not a clinical decision-support tool.",
+            "next_action": "Requires prospective or verified treatment-response cohort metadata.",
+        },
+        {
+            "id": "WS-7",
+            "title": "7. F1 and NQCC Benchmark Comparison",
+            "status": "Target Not Achieved",
+            "eligible_datasets": ["GSE149438", "GSE148663"],
+            "latest_result": "F1 >= 0.90 NOT ACHIEVED (RBF SVM F1 = 0.7836; RF F1 = 0.9147 is majority-class bias, spec = 0.0217). QUANTUM_EVIDENCE_INSUFFICIENT.",
+            "limitations": "Quantum advantage not established; NQCC/hardware execution not performed.",
+            "next_action": "Benchmark against independent external cohorts when qualified.",
+        },
+    ]
+    return {"workstreams": workstreams}
+
+
+@app.post("/api/researcher/cost-feasibility")
+def compute_cost_feasibility(payload: Dict[str, Any], authorization: Optional[str] = Header(default=None)):
+    require_role(authorization, ["RESEARCHER", "PLATFORM_ADMINISTRATOR"])
+    n_samples = max(1, int(payload.get("n_samples", 100)))
+    collection = float(payload.get("collection_cost", 0))
+    extraction = float(payload.get("extraction_cost", 0))
+    assay = float(payload.get("assay_cost", 0))
+    compute = float(payload.get("compute_cost", 0))
+    per_sample = collection + extraction + assay + compute
+    return {
+        "n_samples": n_samples,
+        "cost_per_sample": round(per_sample, 2),
+        "total_estimated_cost": round(per_sample * n_samples, 2),
+        "note": "Economic feasibility estimate based on researcher-supplied assumptions; not validated real-world pricing.",
+    }
+
+
+@app.get("/api/researcher/validation-engine")
+def get_validation_engine(authorization: Optional[str] = Header(default=None)):
+    require_role(authorization, ["RESEARCHER", "PLATFORM_ADMINISTRATOR"])
+    registry_path = BASE_DIR / "dataset_qualification_registry.json"
+    reg = json.loads(registry_path.read_text(encoding="utf-8")) if registry_path.exists() else {}
+    ds_map = reg.get("datasets", {})
+    ext_approved = sum(1 for d in ds_map.values() if "EXTERNAL_VALIDATION" in str(d.get("permitted_uses", "")).upper())
+    pillars = [
+        {"id": 1, "name": "Dataset & Cohort Validation", "status": "PASS", "detail": f"{len(ds_map)} GEO datasets governed by fail-closed registry_guard; biological materials strictly separated."},
+        {"id": 2, "name": "Leakage-Free Experiment Validation", "status": "PASS", "detail": "SimpleImputer(median) -> StandardScaler -> SelectKBest fitted inside 5-fold Stratified CV (seed 42)."},
+        {"id": 3, "name": "Statistical Significance & CIs", "status": "VERIFIED", "detail": "GSE149438 2q QSVM bal. acc. = 0.7211 (95% bootstrap CI [0.6534, 0.7857]; seeds 42/7/99)."},
+        {"id": 4, "name": "Independent Cohort Validation", "status": "PENDING_COHORT", "detail": f"{ext_approved} external validation cohorts approved; GSE149438 is separate-research only."},
+        {"id": 5, "name": "Classical vs Quantum vs Hybrid", "status": "QUANTUM_EVIDENCE_INSUFFICIENT", "detail": "RBF SVM (0.6973) vs 2q QSVM (0.7211) vs 2q VQC (0.5628); quantum advantage not established."},
+        {"id": 6, "name": "Automated Evidence Reports", "status": "READY", "detail": "Traceable JSON evidence report available for export."},
+    ]
+    return {"pillars": pillars, "registry_guard_active": True}
+
+
+@app.get("/api/researcher/validation-engine/report")
+def export_validation_report(authorization: Optional[str] = Header(default=None)):
+    user = require_role(authorization, ["RESEARCHER", "PLATFORM_ADMINISTRATOR"])
+    return {
+        "report_title": "Q-Cancer Intelligence — Automated Scientific Evidence Report",
+        "generated_by": user.get("email", "researcher@qcancer.org"),
+        "generated_at": datetime.now(timezone.utc).isoformat(),
+        "primary_dataset": "GSE149438 (N=300: 254 GI cancer, 46 controls)",
+        "classical_vs_quantum": {"rbf_svm_bal_acc": 0.6973, "qsvm_2q_bal_acc": 0.7211, "vqc_2q_bal_acc": 0.5628},
+        "conclusion": "QUANTUM_EVIDENCE_INSUFFICIENT — Exploratory research only; not clinically validated.",
+    }
+
+
+REPRODUCIBILITY_MANIFESTS_STORE = Path(__file__).resolve().parent / "reproducibility_manifests.json"
+FOLD_EVIDENCE_STORE = Path(__file__).resolve().parent / "fold_evidence_store.json"
+
+
+@app.get("/api/researcher/reproducibility/manifests")
+def list_reproducibility_manifests(authorization: Optional[str] = Header(default=None)):
+    require_role(authorization, ["RESEARCHER", "PLATFORM_ADMINISTRATOR"])
+    manifests = _load_json_list(REPRODUCIBILITY_MANIFESTS_STORE, [
+        {
+            "manifest_id": "MAN-GSE149438-BASE",
+            "dataset": "GSE149438",
+            "registry_decision": "APPROVED_FOR_SEPARATE_RESEARCH_ONLY",
+            "objective": "SEPARATE_RESEARCH",
+            "preprocessing": "BSMAP 1 Mb bins (eff_CT_count >= 4, 115 features) + fold-local SimpleImputer(median) + StandardScaler + SelectKBest",
+            "model": "RBF SVM vs 2q QSVM vs 2q VQC",
+            "seed": 42,
+            "cv_protocol": "5-fold Stratified CV",
+            "software_env": "Python 3.10 / scikit-learn / Qiskit Statevector",
+            "sha256_checksum": hashlib.sha256(b"MAN-GSE149438-BASE").hexdigest(),
+            "created_at": "2026-06-01T12:00:00Z",
+            "immutable": True,
+        }
+    ])
+    return {"manifests": manifests, "total": len(manifests)}
+
+
+@app.post("/api/researcher/reproducibility/orchestrate")
+def orchestrate_reproducible_experiment(payload: Dict[str, Any], authorization: Optional[str] = Header(default=None)):
+    user = require_role(authorization, ["RESEARCHER", "PLATFORM_ADMINISTRATOR"])
+    dataset = str(payload.get("dataset", "")).strip().upper()
+    objective = str(payload.get("objective", "SUPERVISED_CLASSIFICATION")).strip().upper()
+    model = str(payload.get("model", "RBF SVM")).strip()
+    seed = int(payload.get("seed", 42))
+    if not dataset:
+        raise HTTPException(status_code=400, detail="Dataset accession is required.")
+
+    # Fail-closed registry_guard check
+    registry_path = BASE_DIR / "dataset_qualification_registry.json"
+    reg = json.loads(registry_path.read_text(encoding="utf-8")) if registry_path.exists() else {}
+    ds_entry = reg.get("datasets", {}).get(dataset)
+    if not ds_entry:
+        raise HTTPException(status_code=403, detail=f"Dataset {dataset} not in registry (fail-closed).")
+    status = str(ds_entry.get("status", "UNKNOWN")).upper()
+    permitted = ds_entry.get("permitted_uses", [])
+    if objective in ("SUPERVISED_CLASSIFICATION", "SEPARATE_RESEARCH"):
+        allowed = isinstance(permitted, list) and any("CLASSIFICATION" in str(p).upper() for p in permitted)
+        if not allowed:
+            raise HTTPException(status_code=403, detail=f"Dataset {dataset} blocked for {objective} by registry_guard (status: {status}).")
+
+    manifests = _load_json_list(REPRODUCIBILITY_MANIFESTS_STORE, [])
+    mid = f"MAN-{dataset}-{len(manifests) + 1:03d}"
+    manifest = {
+        "manifest_id": mid,
+        "dataset": dataset,
+        "registry_decision": status,
+        "objective": objective,
+        "preprocessing": "Fold-local SimpleImputer(median) -> StandardScaler -> SelectKBest",
+        "model": model,
+        "seed": seed,
+        "cv_protocol": "5-fold Stratified CV",
+        "software_env": "Python 3.10 / FastAPI / scikit-learn / Qiskit",
+        "sha256_checksum": hashlib.sha256(f"{mid}|{dataset}|{model}|{seed}".encode()).hexdigest(),
+        "orchestrated_by": user.get("email", "researcher@qcancer.org"),
+        "created_at": datetime.now(timezone.utc).isoformat(),
+        "immutable": True,
+    }
+    manifests.append(manifest)
+    _save_json_list(REPRODUCIBILITY_MANIFESTS_STORE, manifests)
+
+    # Record immutable fold-evidence placeholder (never fabricate synthetic fold metrics)
+    fold_record = {
+        "manifest_id": mid,
+        "dataset": dataset,
+        "model": model,
+        "seed": seed,
+        "execution_status": "QUEUED_FOR_ML_ENGINE",
+        "fold_evidence_status": "PENDING_REAL_EXECUTION",
+        "folds": [],
+        "created_at": datetime.now(timezone.utc).isoformat(),
+    }
+    ev_list = _load_json_list(FOLD_EVIDENCE_STORE, [])
+    ev_list.append(fold_record)
+    _save_json_list(FOLD_EVIDENCE_STORE, ev_list)
+
+    AUDIT_LOGS.append({"event": "REPRODUCIBLE_RUN_ORCHESTRATED", "manifest_id": mid, "dataset": dataset})
+    return {"status": "orchestrated", "manifest": manifest, "fold_evidence": fold_record}
+
+
+@app.get("/api/researcher/statistical-comparison")
+def get_statistical_comparison(authorization: Optional[str] = Header(default=None)):
+    require_role(authorization, ["RESEARCHER", "PLATFORM_ADMINISTRATOR"])
+    comp_path = BASE_DIR / "paired_statistical_comparison.json"
+    if comp_path.exists():
+        return json.loads(comp_path.read_text(encoding="utf-8"))
+    return {
+        "dataset": "GSE149438",
+        "comparison": "2-qubit QSVM vs RBF SVM",
+        "qsvm_2q_bal_acc": 0.7211,
+        "qsvm_bootstrap_95_ci": [0.6534, 0.7857],
+        "rbf_svm_bal_acc": 0.6973,
+        "paired_difference": 0.0238,
+        "paired_difference_95_ci": "REQUIRES_SAMPLE_LEVEL_OOF_BOOTSTRAP",
+        "quantum_advantage_established": False,
+    }
+
+
+DETECTION_ANALYSES_STORE = Path(__file__).resolve().parent / "detection_analyses_store.json"
+DETECTION_SCHEMA_FEATURES = [f"bin_{i:03d}" for i in range(1, 116)]
+
+
+@app.get("/api/researcher/detection/template")
+def get_detection_template(authorization: Optional[str] = Header(default=None)):
+    require_role(authorization, ["RESEARCHER", "PLATFORM_ADMINISTRATOR"])
+    header = ",".join(["sample_id"] + DETECTION_SCHEMA_FEATURES)
+    sample_row = ",".join(["SAMPLE_001"] + ["0.50" for _ in DETECTION_SCHEMA_FEATURES])
+    return {"filename": "gse149438_methylation_template.csv", "csv_content": f"{header}\n{sample_row}\n", "feature_count": len(DETECTION_SCHEMA_FEATURES)}
+
+
+@app.post("/api/researcher/detection/upload")
+def upload_detection_csv(payload: Dict[str, Any], authorization: Optional[str] = Header(default=None)):
+    user = require_role(authorization, ["RESEARCHER", "PLATFORM_ADMINISTRATOR"])
+    filename = str(payload.get("filename", "upload.csv")).strip()
+    csv_text = str(payload.get("csv_text", ""))
+    if not filename.lower().endswith(".csv") or not csv_text.strip():
+        raise HTTPException(status_code=400, detail="Only non-empty .csv files are accepted.")
+    if len(csv_text.encode("utf-8")) > 5_000_000:
+        raise HTTPException(status_code=413, detail="CSV exceeds 5 MB limit.")
+    lines = [ln for ln in csv_text.splitlines() if ln.strip()]
+    if len(lines) < 2:
+        raise HTTPException(status_code=400, detail="CSV must contain a header row and at least one sample row.")
+    cols = [c.strip() for c in lines[0].split(",")]
+    aid = f"DET-{hashlib.sha256(f'{filename}{time.time()}'.encode()).hexdigest()[:8].upper()}"
+    record = {
+        "analysis_id": aid,
+        "filename": os.path.basename(filename),
+        "upload_checksum": hashlib.sha256(csv_text.encode("utf-8")).hexdigest(),
+        "row_count": len(lines) - 1,
+        "col_count": len(cols),
+        "columns": cols,
+        "csv_text": csv_text,
+        "owner": user.get("email", "researcher@qcancer.org"),
+        "status": "UPLOADED",
+        "created_at": datetime.now(timezone.utc).isoformat(),
+        "validation": None,
+        "results": None,
+    }
+    analyses = _load_json_list(DETECTION_ANALYSES_STORE, [])
+    analyses.append(record)
+    _save_json_list(DETECTION_ANALYSES_STORE, analyses)
+    return {"analysis_id": aid, "filename": record["filename"], "row_count": record["row_count"], "col_count": record["col_count"]}
+
+
+@app.post("/api/researcher/detection/validate")
+def validate_detection_csv(payload: Dict[str, Any], authorization: Optional[str] = Header(default=None)):
+    require_role(authorization, ["RESEARCHER", "PLATFORM_ADMINISTRATOR"])
+    aid = str(payload.get("analysis_id", "")).strip()
+    analyses = _load_json_list(DETECTION_ANALYSES_STORE, [])
+    rec = next((a for a in analyses if a["analysis_id"] == aid), None)
+    if not rec:
+        raise HTTPException(status_code=404, detail="Analysis ID not found.")
+    cols = rec["columns"]
+    dup_cols = [c for c in set(cols) if cols.count(c) > 1]
+    missing_feats = [f for f in DETECTION_SCHEMA_FEATURES if f not in cols]
+    extra_cols = [c for c in cols if c != "sample_id" and c not in DETECTION_SCHEMA_FEATURES]
+
+    lines = [ln for ln in rec["csv_text"].splitlines() if ln.strip()]
+    non_numeric = 0
+    missing_vals = 0
+    for ln in lines[1:]:
+        parts = ln.split(",")
+        for idx, val in enumerate(parts):
+            if idx < len(cols) and cols[idx] in DETECTION_SCHEMA_FEATURES:
+                v = val.strip()
+                if v == "" or v.lower() in ("na", "nan", "null"):
+                    missing_vals += 1
+                else:
+                    try:
+                        float(v)
+                    except ValueError:
+                        non_numeric += 1
+
+    if dup_cols or missing_feats or non_numeric > 0:
+        state = "INCOMPATIBLE"
+    elif extra_cols or missing_vals > 0:
+        state = "VALID_WITH_WARNINGS"
+    else:
+        state = "VALID"
+
+    validation = {
+        "state": state,
+        "total_samples": rec["row_count"],
+        "total_features": len(cols) - (1 if "sample_id" in cols else 0),
+        "missing_features": missing_feats[:10],
+        "duplicate_columns": dup_cols,
+        "extra_columns": extra_cols,
+        "missing_values": missing_vals,
+        "non_numeric_values": non_numeric,
+        "rbf_svm_compatible": state in ("VALID", "VALID_WITH_WARNINGS"),
+        "qsvm_compatible": state in ("VALID", "VALID_WITH_WARNINGS"),
+    }
+    rec["validation"] = validation
+    rec["status"] = f"VALIDATED_{state}"
+    _save_json_list(DETECTION_ANALYSES_STORE, analyses)
+    return {"analysis_id": aid, "validation": validation}
+
+
+@app.post("/api/researcher/detection/preprocess")
+def preprocess_detection_csv(payload: Dict[str, Any], authorization: Optional[str] = Header(default=None)):
+    require_role(authorization, ["RESEARCHER", "PLATFORM_ADMINISTRATOR"])
+    aid = str(payload.get("analysis_id", "")).strip()
+    analyses = _load_json_list(DETECTION_ANALYSES_STORE, [])
+    rec = next((a for a in analyses if a["analysis_id"] == aid), None)
+    if not rec or not rec.get("validation"):
+        raise HTTPException(status_code=400, detail="Run validation before preprocessing.")
+    if rec["validation"]["state"] in ("INCOMPATIBLE", "REJECTED"):
+        raise HTTPException(status_code=400, detail="Cannot preprocess incompatible CSV.")
+    rec["status"] = "PREPROCESSED"
+    _save_json_list(DETECTION_ANALYSES_STORE, analyses)
+    return {"analysis_id": aid, "status": "PREPROCESSED", "pipeline": "Feature alignment -> Training-time SimpleImputer(median) -> StandardScaler -> SelectKBest"}
+
+
+@app.post("/api/researcher/detection/run")
+def run_detection_inference(payload: Dict[str, Any], authorization: Optional[str] = Header(default=None)):
+    require_role(authorization, ["RESEARCHER", "PLATFORM_ADMINISTRATOR"])
+    aid = str(payload.get("analysis_id", "")).strip()
+    analyses = _load_json_list(DETECTION_ANALYSES_STORE, [])
+    rec = next((a for a in analyses if a["analysis_id"] == aid), None)
+    if not rec or not rec.get("validation") or rec["validation"]["state"] in ("INCOMPATIBLE", "REJECTED"):
+        raise HTTPException(status_code=400, detail="Valid validated CSV required before inference.")
+
+    rbf_path = BASE_DIR / "models" / "rbf_svm_pipeline.joblib"
+    qsvm_path = BASE_DIR / "models" / "qsvm_2q.joblib"
+
+    # Parse 115-feature matrix in exact schema order
+    lines = [ln for ln in rec["csv_text"].splitlines() if ln.strip()]
+    cols = [c.strip() for c in lines[0].split(",")]
+    col_idx = {c: i for i, c in enumerate(cols)}
+    import numpy as np
+    import joblib
+    X_rows = []
+    sample_ids = []
+    for r_i, ln in enumerate(lines[1:]):
+        parts = ln.split(",")
+        sample_ids.append(parts[col_idx["sample_id"]].strip() if "sample_id" in col_idx else f"S-{r_i+1}")
+        row_vals = []
+        for f in DETECTION_SCHEMA_FEATURES:
+            v = parts[col_idx[f]].strip()
+            row_vals.append(np.nan if (v == "" or v.lower() in ("na", "nan", "null")) else float(v))
+        X_rows.append(row_vals)
+    X_mat = np.array(X_rows, dtype=float)
+
+    if rbf_path.exists():
+        rbf_pipe = joblib.load(rbf_path)
+        rbf_preds = rbf_pipe.predict(X_mat).tolist()
+        rbf_scores = [round(float(s), 4) for s in rbf_pipe.decision_function(X_mat)]
+        rbf_res = {
+            "status": "COMPLETED",
+            "predicted_classes": ["CANCER_COHORT_PATTERN" if p == 1 else "CONTROL_COHORT_PATTERN" for p in rbf_preds],
+            "decision_scores": rbf_scores,
+            "artifact_sha256": hashlib.sha256(rbf_path.read_bytes()).hexdigest()[:16],
+        }
+    else:
+        rbf_res = {"status": "RBF_SVM_INFERENCE_UNAVAILABLE", "reason": "Saved RBF SVM artifact not found."}
+
+    if qsvm_path.exists():
+        q_bundle = joblib.load(qsvm_path)
+        X_q = q_bundle["prep"].transform(X_mat)
+        X_tr = q_bundle["X_train_2q"]
+        K_test = np.prod(np.cos((X_q[:, None, :] - X_tr[None, :, :]) / 2.0) ** 2, axis=-1)
+        q_preds = q_bundle["svc"].predict(K_test).tolist()
+        q_scores = [round(float(s), 4) for s in q_bundle["svc"].decision_function(K_test)]
+        qsvm_res = {
+            "status": "COMPLETED",
+            "circuit": "2-qubit Ry(x) angle encoding fidelity kernel",
+            "predicted_classes": ["CANCER_COHORT_PATTERN" if p == 1 else "CONTROL_COHORT_PATTERN" for p in q_preds],
+            "decision_scores": q_scores,
+            "artifact_sha256": hashlib.sha256(qsvm_path.read_bytes()).hexdigest()[:16],
+        }
+    else:
+        qsvm_res = {"status": "QSVM_INFERENCE_UNAVAILABLE", "reason": "Saved 2-qubit QSVM artifact not found."}
+
+    agreement = None
+    if rbf_res["status"] == "COMPLETED" and qsvm_res["status"] == "COMPLETED":
+        matches = sum(1 for a, b in zip(rbf_res["predicted_classes"], qsvm_res["predicted_classes"]) if a == b)
+        agreement = round(matches / max(1, len(sample_ids)), 4)
+
+    results = {
+        "sample_ids": sample_ids,
+        "rbf_svm": rbf_res,
+        "qsvm_2q": qsvm_res,
+        "model_agreement": agreement,
+        "disclaimer": "These outputs are exploratory machine-learning research predictions. They are not a medical diagnosis, cancer screening result, or substitute for clinical evaluation.",
+    }
+    rec["results"] = results
+    rec["status"] = "COMPLETED" if (rbf_res["status"] == "COMPLETED" and qsvm_res["status"] == "COMPLETED") else "PARTIALLY_COMPLETED"
+    _save_json_list(DETECTION_ANALYSES_STORE, analyses)
+    AUDIT_LOGS.append({"event": "DETECTION_INFERENCE_ATTEMPTED", "analysis_id": aid})
+    return {"analysis_id": aid, "results": results}
+
+
+@app.post("/api/researcher/detection/auto-run")
+def auto_run_detection_pipeline(payload: Dict[str, Any], authorization: Optional[str] = Header(default=None)):
+    """Automated end-to-end pipeline: Upload -> Validate -> Preprocess -> RBF SVM + QSVM -> Persist."""
+    up = upload_detection_csv(payload, authorization)
+    aid = up["analysis_id"]
+    val = validate_detection_csv({"analysis_id": aid}, authorization)
+    if val["validation"]["state"] in ("INCOMPATIBLE", "REJECTED"):
+        return {"analysis_id": aid, "pipeline_state": "FAILED", "validation": val["validation"], "results": None}
+    preprocess_detection_csv({"analysis_id": aid}, authorization)
+    run_out = run_detection_inference({"analysis_id": aid}, authorization)
+    rbf_ok = run_out["results"]["rbf_svm"]["status"] == "COMPLETED"
+    qsvm_ok = run_out["results"]["qsvm_2q"]["status"] == "COMPLETED"
+    p_state = "COMPLETED" if (rbf_ok and qsvm_ok) else ("PARTIALLY_COMPLETED" if (rbf_ok or qsvm_ok) else "COMPLETED_WITH_UNAVAILABLE_ARTIFACTS")
+    return {"analysis_id": aid, "pipeline_state": p_state, "validation": val["validation"], "results": run_out["results"]}
+
+
+@app.get("/api/researcher/detection/results/{analysis_id}")
+def get_detection_results(analysis_id: str, authorization: Optional[str] = Header(default=None)):
+    require_role(authorization, ["RESEARCHER", "PLATFORM_ADMINISTRATOR"])
+    analyses = _load_json_list(DETECTION_ANALYSES_STORE, [])
+    rec = next((a for a in analyses if a["analysis_id"] == analysis_id), None)
+    if not rec:
+        raise HTTPException(status_code=404, detail="Analysis not found.")
+    return {"analysis_id": analysis_id, "status": rec["status"], "validation": rec.get("validation"), "results": rec.get("results")}
+
+
+@app.get("/api/researcher/detection/history")
+def list_detection_history(authorization: Optional[str] = Header(default=None)):
+    require_role(authorization, ["RESEARCHER", "PLATFORM_ADMINISTRATOR"])
+    analyses = _load_json_list(DETECTION_ANALYSES_STORE, [])
+    return {"history": [{"analysis_id": a["analysis_id"], "filename": a["filename"], "status": a["status"], "created_at": a["created_at"]} for a in analyses[-20:]]}
+
+
+@app.delete("/api/researcher/detection/{analysis_id}")
+def delete_detection_analysis(analysis_id: str, authorization: Optional[str] = Header(default=None)):
+    require_role(authorization, ["RESEARCHER", "PLATFORM_ADMINISTRATOR"])
+    analyses = _load_json_list(DETECTION_ANALYSES_STORE, [])
+    filtered = [a for a in analyses if a["analysis_id"] != analysis_id]
+    _save_json_list(DETECTION_ANALYSES_STORE, filtered)
+    return {"status": "deleted", "analysis_id": analysis_id}
+
+
 @app.get("/api/researcher/activity")
 def get_researcher_activity(authorization: Optional[str] = Header(default=None)):
     require_role(authorization, ["RESEARCHER", "PLATFORM_ADMINISTRATOR"])

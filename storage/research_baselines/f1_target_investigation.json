@@ -1,0 +1,7 @@
+{
+  "workstream": "F1-Score Above 0.90 Investigation",
+  "target_f1": 0.90,
+  "status": "TARGET_NOT_ACHIEVED",
+  "gse149438_best_balanced_f1": {"model": "RBF SVM", "f1": 0.7836, "specificity": 0.7174},
+  "note": "Random Forest F1=0.9147 on GSE149438 reflects majority-class bias (specificity=0.0217) and is rejected as a valid F1>=0.90 achievement."
+}

@@ -1,0 +1,7 @@
+{
+  "model": "2-qubit QSVM (Ry angle encoding fidelity kernel)",
+  "dataset": "GSE149438",
+  "qubits": 2,
+  "seed": 42,
+  "sha256": "b46127cb6ea53113f9ca356083e90220346ce7ec01282502e97a64052fd4c5ec"
+}

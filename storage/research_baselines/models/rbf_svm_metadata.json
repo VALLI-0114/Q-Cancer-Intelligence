@@ -1,0 +1,7 @@
+{
+  "model": "RBF SVM",
+  "dataset": "GSE149438",
+  "features": 115,
+  "seed": 42,
+  "sha256": "7a2170e7d00346991484fde4af73fe3984c8f75ed039bfabf7ae3850fae8ad36"
+}

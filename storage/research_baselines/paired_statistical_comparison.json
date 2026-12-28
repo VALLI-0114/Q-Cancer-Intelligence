@@ -1,0 +1,25 @@
+{
+  "dataset": "GSE149438",
+  "n_samples": 300,
+  "qsvm_model": "basic_angle_selectkbest_2q",
+  "comparator_model": "basic_angle_pca_2q",
+  "paired_bal_acc_diff": 0.1012,
+  "paired_bal_acc_diff_95_ci": [
+    0.0305,
+    0.1721
+  ],
+  "paired_sensitivity_diff_95_ci": [
+    0.2056,
+    0.3296
+  ],
+  "paired_specificity_diff_95_ci": [
+    -0.1951,
+    0.0638
+  ],
+  "mcnemar_discordant_pairs": {
+    "qsvm_only_correct": 79,
+    "comparator_only_correct": 14
+  },
+  "mcnemar_chi2": 44.043,
+  "quantum_advantage_established": false
+}

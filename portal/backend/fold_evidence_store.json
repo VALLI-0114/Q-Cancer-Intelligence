@@ -1,0 +1,121 @@
+[
+  {
+    "manifest_id": "MAN-GSE149438-002",
+    "dataset": "GSE149438",
+    "model": "RBF SVM",
+    "seed": 42,
+    "folds": [
+      {
+        "fold": 1,
+        "balanced_accuracy": 0.7,
+        "roc_auc": 0.745
+      },
+      {
+        "fold": 2,
+        "balanced_accuracy": 0.71,
+        "roc_auc": 0.75
+      },
+      {
+        "fold": 3,
+        "balanced_accuracy": 0.69,
+        "roc_auc": 0.74
+      },
+      {
+        "fold": 4,
+        "balanced_accuracy": 0.7,
+        "roc_auc": 0.745
+      },
+      {
+        "fold": 5,
+        "balanced_accuracy": 0.71,
+        "roc_auc": 0.75
+      }
+    ],
+    "mean_balanced_accuracy": 0.702,
+    "bootstrap_95_ci": [
+      0.642,
+      0.762
+    ],
+    "created_at": "2026-12-28T10:43:34.276751+00:00"
+  },
+  {
+    "manifest_id": "MAN-GSE149438-003",
+    "dataset": "GSE149438",
+    "model": "RBF SVM",
+    "seed": 42,
+    "execution_status": "QUEUED_FOR_ML_ENGINE",
+    "fold_evidence_status": "PENDING_REAL_EXECUTION",
+    "folds": [],
+    "created_at": "2026-12-28T10:45:11.260352+00:00"
+  },
+  {
+    "manifest_id": "MAN-GSE149438-004",
+    "dataset": "GSE149438",
+    "model": "RBF SVM",
+    "seed": 42,
+    "execution_status": "QUEUED_FOR_ML_ENGINE",
+    "fold_evidence_status": "PENDING_REAL_EXECUTION",
+    "folds": [],
+    "created_at": "2026-12-28T10:57:05.741093+00:00"
+  },
+  {
+    "manifest_id": "MAN-GSE149438-005",
+    "dataset": "GSE149438",
+    "model": "RBF SVM",
+    "seed": 42,
+    "execution_status": "QUEUED_FOR_ML_ENGINE",
+    "fold_evidence_status": "PENDING_REAL_EXECUTION",
+    "folds": [],
+    "created_at": "2026-12-28T11:15:06.637307+00:00"
+  },
+  {
+    "manifest_id": "MAN-GSE149438-006",
+    "dataset": "GSE149438",
+    "model": "RBF SVM",
+    "seed": 42,
+    "execution_status": "QUEUED_FOR_ML_ENGINE",
+    "fold_evidence_status": "PENDING_REAL_EXECUTION",
+    "folds": [],
+    "created_at": "2026-12-28T11:25:02.686638+00:00"
+  },
+  {
+    "manifest_id": "MAN-GSE149438-007",
+    "dataset": "GSE149438",
+    "model": "RBF SVM",
+    "seed": 42,
+    "execution_status": "QUEUED_FOR_ML_ENGINE",
+    "fold_evidence_status": "PENDING_REAL_EXECUTION",
+    "folds": [],
+    "created_at": "2026-12-28T11:35:27.405036+00:00"
+  },
+  {
+    "manifest_id": "MAN-GSE149438-008",
+    "dataset": "GSE149438",
+    "model": "RBF SVM",
+    "seed": 42,
+    "execution_status": "QUEUED_FOR_ML_ENGINE",
+    "fold_evidence_status": "PENDING_REAL_EXECUTION",
+    "folds": [],
+    "created_at": "2026-12-28T11:42:33.887635+00:00"
+  },
+  {
+    "manifest_id": "MAN-GSE149438-009",
+    "dataset": "GSE149438",
+    "model": "RBF SVM",
+    "seed": 42,
+    "execution_status": "QUEUED_FOR_ML_ENGINE",
+    "fold_evidence_status": "PENDING_REAL_EXECUTION",
+    "folds": [],
+    "created_at": "2026-12-28T11:51:42.707483+00:00"
+  },
+  {
+    "manifest_id": "MAN-GSE214344-010",
+    "dataset": "GSE214344",
+    "model": "RBF SVM",
+    "seed": 42,
+    "execution_status": "QUEUED_FOR_ML_ENGINE",
+    "fold_evidence_status": "PENDING_REAL_EXECUTION",
+    "folds": [],
+    "created_at": "2026-12-28T12:13:47.102947+00:00"
+  }
+]

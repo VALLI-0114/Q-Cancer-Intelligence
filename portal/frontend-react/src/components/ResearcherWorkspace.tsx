@@ -1,4 +1,7 @@
 import React, { useEffect, useState } from "react";
+import { ChallengeAlignment } from "./ChallengeAlignment";
+import { DetectionWorkflow } from "./DetectionWorkflow";
+import { ResearchSampleDetectionRunner } from "./ResearchSampleDetectionRunner";
 
 interface ResearcherWorkspaceProps {
   apiBase: string;
@@ -15,6 +18,10 @@ interface ResearcherWorkspaceProps {
 
 const SIDEBAR_ITEMS = [
   { id: "overview", label: "Overview" },
+  { id: "workflow", label: "Detection Workflow" },
+  { id: "challenge", label: "Challenge Alignment" },
+  { id: "validation", label: "Validation Engine" },
+  { id: "reproducibility", label: "Reproducibility & Orchestration" },
   { id: "projects", label: "Projects" },
   { id: "datasets", label: "Dataset Registry" },
   { id: "qualification", label: "Dataset Qualification" },
@@ -60,6 +67,14 @@ export const ResearcherWorkspace: React.FC<ResearcherWorkspaceProps> = ({
   const [qNotes, setQNotes] = useState<string>("");
   const [qMsg, setQMsg] = useState<string>("");
 
+  const [valPillars, setValPillars] = useState<any[]>([]);
+  const [valReport, setValReport] = useState<any>(null);
+  const [manifests, setManifests] = useState<any[]>([]);
+  const [orchDataset, setOrchDataset] = useState<string>("GSE149438");
+  const [orchModel, setOrchModel] = useState<string>("Quantum Kernel SVM (2q)");
+  const [orchMsg, setOrchMsg] = useState<string>("");
+  const [orchErr, setOrchErr] = useState<string>("");
+
   // Editable Researcher Profile
   const [profile, setProfile] = useState<any>({
     full_name: userName,
@@ -96,13 +111,23 @@ export const ResearcherWorkspace: React.FC<ResearcherWorkspaceProps> = ({
 
   const fetchResearcherData = async () => {
     try {
-      const [pRes, eRes, aRes, qRes, prRes] = await Promise.all([
+      const [pRes, eRes, aRes, qRes, prRes, vRes, mRes] = await Promise.all([
         fetch(`${apiBase}/api/researcher/projects`, { headers }),
         fetch(`${apiBase}/api/researcher/experiments`, { headers }),
         fetch(`${apiBase}/api/researcher/activity`, { headers }),
         fetch(`${apiBase}/api/researcher/qualification-requests`, { headers }),
         fetch(`${apiBase}/api/researcher/profile`, { headers }),
+        fetch(`${apiBase}/api/researcher/validation-engine`, { headers }),
+        fetch(`${apiBase}/api/researcher/reproducibility/manifests`, { headers }),
       ]);
+      if (mRes.ok) {
+        const mData = await mRes.json();
+        setManifests(mData.manifests || []);
+      }
+      if (vRes.ok) {
+        const vData = await vRes.json();
+        setValPillars(vData.pillars || []);
+      }
       if (prRes.ok) {
         const prData = await prRes.json();
         if (prData.profile) setProfile(prData.profile);
@@ -389,6 +414,104 @@ export const ResearcherWorkspace: React.FC<ResearcherWorkspaceProps> = ({
                 </div>
               </div>
             </div>
+          )}
+
+          {activeNav === "reproducibility" && (
+            <div style={{ display: "grid", gridTemplateColumns: "1fr 340px", gap: "20px" }}>
+              <div style={{ background: "#fff", border: "1px solid #E8DFF0", borderRadius: "12px", padding: "20px" }}>
+                <h2 style={{ margin: "0 0 12px", color: "#4B2878", fontSize: "17px" }}>Immutable Reproducibility Manifests ({manifests.length})</h2>
+                {manifests.map((m) => (
+                  <div key={m.manifest_id} style={{ padding: "12px", border: "1px solid #E8DFF0", borderRadius: "8px", marginBottom: "10px", fontSize: "12px" }}>
+                    <div style={{ fontWeight: 700, color: "#4B2878" }}>{m.manifest_id} — {m.dataset} ({m.model})</div>
+                    <div style={{ color: "#72667D", marginTop: "4px" }}>Registry: {m.registry_decision} · Seed: {m.seed} · {m.cv_protocol}</div>
+                    <div style={{ color: "#30233D", marginTop: "4px" }}>Preprocessing: {m.preprocessing}</div>
+                    <div style={{ color: "#7041A6", marginTop: "4px", wordBreak: "break-all" }}>SHA-256: <code>{m.sha256_checksum}</code></div>
+                  </div>
+                ))}
+              </div>
+              <form
+                onSubmit={async (e) => {
+                  e.preventDefault();
+                  setOrchMsg("");
+                  setOrchErr("");
+                  const res = await fetch(`${apiBase}/api/researcher/reproducibility/orchestrate`, {
+                    method: "POST",
+                    headers,
+                    body: JSON.stringify({ dataset: orchDataset, objective: "SUPERVISED_CLASSIFICATION", model: orchModel, seed: 42 }),
+                  });
+                  const d = await res.json();
+                  if (res.ok) {
+                    setOrchMsg(`Orchestrated ${d.manifest.manifest_id}`);
+                    fetchResearcherData();
+                  } else {
+                    setOrchErr(d.detail || "Blocked by registry_guard.");
+                  }
+                }}
+                style={{ background: "#fff", border: "1px solid #E8DFF0", borderRadius: "12px", padding: "20px", height: "fit-content", fontSize: "13px" }}
+              >
+                <h3 style={{ margin: "0 0 10px", color: "#4B2878", fontSize: "15px" }}>Orchestrate Reproducible Run</h3>
+                <select value={orchDataset} onChange={(e) => setOrchDataset(e.target.value)} style={{ width: "100%", padding: "8px", marginBottom: "10px", borderRadius: "6px", border: "1px solid #E8DFF0" }}>
+                  {datasets.map((d) => <option key={d.accession} value={d.accession}>{d.accession} ({d.status})</option>)}
+                </select>
+                <select value={orchModel} onChange={(e) => setOrchModel(e.target.value)} style={{ width: "100%", padding: "8px", marginBottom: "12px", borderRadius: "6px", border: "1px solid #E8DFF0" }}>
+                  <option>RBF SVM</option>
+                  <option>Quantum Kernel SVM (2q)</option>
+                  <option>Variational Quantum Classifier (2q)</option>
+                </select>
+                <button type="submit" style={{ width: "100%", padding: "9px", background: "#7041A6", color: "#fff", border: "none", borderRadius: "8px", fontWeight: 600, cursor: "pointer" }}>
+                  Orchestrate &amp; Lock Manifest
+                </button>
+                {orchMsg && <div style={{ marginTop: "8px", color: "#278B68", fontSize: "12px" }}>{orchMsg}</div>}
+                {orchErr && <div style={{ marginTop: "8px", color: "#C64C62", fontSize: "12px" }}>{orchErr}</div>}
+              </form>
+            </div>
+          )}
+
+          {activeNav === "validation" && (
+            <div style={{ display: "flex", flexDirection: "column", gap: "18px" }}>
+              <div style={{ background: "#fff", border: "1px solid #E8DFF0", borderRadius: "12px", padding: "20px", display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: "10px" }}>
+                <div>
+                  <h2 style={{ margin: "0 0 4px", color: "#4B2878" }}>Research Validation Engine</h2>
+                  <div style={{ fontSize: "13px", color: "#72667D" }}>6-pillar scientific credibility, leakage-free CV, and automated evidence reporting.</div>
+                </div>
+                <button
+                  onClick={async () => {
+                    const r = await fetch(`${apiBase}/api/researcher/validation-engine/report`, { headers });
+                    if (r.ok) setValReport(await r.json());
+                  }}
+                  style={{ padding: "8px 14px", background: "#7041A6", color: "#fff", border: "none", borderRadius: "8px", cursor: "pointer", fontWeight: 600, fontSize: "13px" }}
+                >
+                  Generate Evidence Report
+                </button>
+              </div>
+              <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))", gap: "14px" }}>
+                {valPillars.map((p) => (
+                  <div key={p.id} style={{ background: "#fff", border: "1px solid #E8DFF0", borderRadius: "10px", padding: "16px" }}>
+                    <div style={{ display: "flex", justifyContent: "space-between", marginBottom: "6px" }}>
+                      <strong style={{ color: "#4B2878", fontSize: "14px" }}>{p.id}. {p.name}</strong>
+                      <span style={{ fontSize: "11px", padding: "2px 8px", borderRadius: "999px", background: "#E9DDF8", color: "#4B2878", fontWeight: 700 }}>{p.status}</span>
+                    </div>
+                    <div style={{ fontSize: "13px", color: "#30233D" }}>{p.detail}</div>
+                  </div>
+                ))}
+              </div>
+              {valReport && (
+                <pre style={{ background: "#FBF9FE", border: "1px solid #E8DFF0", borderRadius: "10px", padding: "16px", fontSize: "12px", overflowX: "auto" }}>
+                  {JSON.stringify(valReport, null, 2)}
+                </pre>
+              )}
+            </div>
+          )}
+
+          {activeNav === "workflow" && (
+            <div>
+              <DetectionWorkflow />
+              <ResearchSampleDetectionRunner apiBase={apiBase} token={token} />
+            </div>
+          )}
+
+          {activeNav === "challenge" && (
+            <ChallengeAlignment apiBase={apiBase} token={token} />
           )}
 
           {activeNav === "projects" && (

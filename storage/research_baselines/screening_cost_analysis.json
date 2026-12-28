@@ -1,0 +1,5 @@
+{
+  "workstream": "Screening Economic Feasibility",
+  "status": "FEASIBILITY_MODEL_ACTIVE",
+  "note": "Cost calculator operational at /api/researcher/cost-feasibility using researcher-supplied assumptions; real-world screening cost advantage requires prospective laboratory data."
+}
