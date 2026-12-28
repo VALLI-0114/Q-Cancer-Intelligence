@@ -14,6 +14,11 @@ from fastapi.responses import HTMLResponse
 from pydantic import BaseModel
 import pandas as pd
 
+import sys
+_ML_ENGINE_DIR = Path(__file__).resolve().parent.parent.parent / "ml-engine"
+if str(_ML_ENGINE_DIR) not in sys.path:
+    sys.path.insert(0, str(_ML_ENGINE_DIR))
+
 from data_acquisition.registry_guard import load_qualification_registry
 
 PORTAL_SECRET = os.environ.get("QCANCER_PORTAL_SECRET", "dev-only-secret-change-in-prod").encode("utf-8")
