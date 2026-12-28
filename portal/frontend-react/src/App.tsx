@@ -156,14 +156,6 @@ export default function App() {
               </div>
               <div className="mono" style={{ fontSize: 11, color: "#64748B" }}>An academic research initiative. Not a clinically validated diagnostic system.</div>
             </div>
-            <div style={{ display: "flex", justifyContent: "center" }}>
-              <svg width="260" height="260" viewBox="0 0 260 260" fill="none" style={{ animation: "slowSpin 40s linear infinite" }}>
-                <circle cx="130" cy="130" r="110" stroke="#7041A6" strokeOpacity="0.2" strokeWidth="1.5" strokeDasharray="6 6"/>
-                <circle cx="130" cy="130" r="78" stroke="#8064CC" strokeOpacity="0.3" strokeWidth="1.5"/>
-                <path d="M70 60 C110 130, 150 130, 190 200 M190 60 C150 130, 110 130, 70 200" stroke="#8B5CC7" strokeWidth="3" strokeLinecap="round"/>
-                <circle cx="130" cy="130" r="8" fill="#7041A6"/>
-              </svg>
-            </div>
           </section>
 
           {/* SECTION 02 & 03: SCIENCE */}
