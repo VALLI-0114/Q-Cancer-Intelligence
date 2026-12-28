@@ -1,0 +1,4 @@
+{
+  "GSE214344": "N=12 very small cohort",
+  "simulator": "Noiseless Statevector + Kraus noise model; no real hardware"
+}

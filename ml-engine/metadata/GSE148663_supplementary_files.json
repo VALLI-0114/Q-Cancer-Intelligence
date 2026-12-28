@@ -1,0 +1,26 @@
+[
+  {
+    "filename": "GSE148663_series_matrix.txt.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE148nnn/GSE148663/matrix/GSE148663_series_matrix.txt.gz",
+    "category": "series_matrix",
+    "priority": 1,
+    "download_recommended": true,
+    "notes": "Official GEO Series Matrix file"
+  },
+  {
+    "filename": "GSE148663_RAW.tar",
+    "url": "ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE148nnn/GSE148663/suppl/GSE148663_RAW.tar",
+    "category": "raw_idat",
+    "priority": 3,
+    "download_recommended": false,
+    "notes": "Raw binary/archive IDAT data; recorded for availability (Priority 3)"
+  },
+  {
+    "filename": "GSE148663_intensities.csv.gz",
+    "url": "ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE148nnn/GSE148663/suppl/GSE148663_intensities.csv.gz",
+    "category": "processed_signal",
+    "priority": 1,
+    "download_recommended": true,
+    "notes": "Tabular supplementary data file (Priority 1)"
+  }
+]

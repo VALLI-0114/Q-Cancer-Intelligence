@@ -1,0 +1,26 @@
+{
+  "vqc_selectkbest_2q": {
+    "tn": 0,
+    "fp": 46,
+    "fn": 4,
+    "tp": 250
+  },
+  "vqc_pca_2q": {
+    "tn": 0,
+    "fp": 46,
+    "fn": 1,
+    "tp": 253
+  },
+  "vqc_selectkbest_4q": {
+    "tn": 0,
+    "fp": 46,
+    "fn": 2,
+    "tp": 252
+  },
+  "vqc_pca_4q": {
+    "tn": 0,
+    "fp": 46,
+    "fn": 1,
+    "tp": 253
+  }
+}

@@ -1,0 +1,69 @@
+# Q-Cancer Intelligence - Stage 01 GEO Dataset Configuration
+# All expected biological sample types are marked as hypotheses to verify
+# against official GEO records and sample-level metadata.
+
+datasets:
+  GSE97932:
+    accession: "GSE97932"
+    cancer_category: "Lung cancer"
+    research_description: >
+      Cell-free DNA / circulating tumour DNA-related research involving
+      DNA methylation and cancer-associated molecular analysis.
+    official_geo_url: "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE97932"
+    expected_sample_types_hypothesis:
+      - "Plasma-derived cfDNA (hypothesis to verify)"
+      - "Sequencing-based data format (hypothesis to verify; do not assume Illumina array)"
+    download_dir: "downloads/GSE97932"
+    metadata_output_path: "metadata/GSE97932_metadata.csv"
+    download_status: "PENDING"
+    research_notes: >
+      Verify actual sample material and sequencing data format (e.g. SRA accessions
+      or processed bed/matrix files) before downstream preprocessing.
+
+  GSE207998:
+    accession: "GSE207998"
+    cancer_category: "Triple-negative breast cancer"
+    research_description: >
+      Plasma-derived cfDNA methylation research. Multiple biological sample
+      groups may be present.
+    official_geo_url: "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE207998"
+    expected_sample_types_hypothesis:
+      - "Plasma-derived cfDNA (hypothesis to verify)"
+      - "Possible tissue or other blood-derived samples (hypothesis to verify)"
+    download_dir: "downloads/GSE207998"
+    metadata_output_path: "metadata/GSE207998_metadata.csv"
+    download_status: "PENDING"
+    research_notes: >
+      Identify eligible plasma cfDNA samples and relevant controls.
+      Do not mix tissue and blood-derived samples.
+
+  GSE148663:
+    accession: "GSE148663"
+    cancer_category: "Breast cancer"
+    research_description: >
+      Blood leukocyte DNA methylation. Reported to include breast cancer
+      and healthy control groups.
+    official_geo_url: "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE148663"
+    expected_sample_types_hypothesis:
+      - "Peripheral blood leukocyte DNA (hypothesis to verify)"
+    download_dir: "downloads/GSE148663"
+    metadata_output_path: "metadata/GSE148663_metadata.csv"
+    download_status: "PENDING"
+    research_notes: >
+      Keep leukocyte-derived DNA separate from plasma cfDNA.
+      Inspect actual deposited sample records and metadata.
+
+  GSE214344:
+    accession: "GSE214344"
+    cancer_category: "Breast cancer"
+    research_description: >
+      Plasma-derived cfDNA methylation. Reported to include metastatic breast
+      cancer and healthy control research samples.
+    official_geo_url: "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE214344"
+    expected_sample_types_hypothesis:
+      - "Plasma-derived cfDNA (hypothesis to verify)"
+    download_dir: "downloads/GSE214344"
+    metadata_output_path: "metadata/GSE214344_metadata.csv"
+    download_status: "PENDING"
+    research_notes: >
+      Small cohort; clearly document sample limitations and cancer subtypes.

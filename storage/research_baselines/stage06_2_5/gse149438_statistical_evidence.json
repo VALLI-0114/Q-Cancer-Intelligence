@@ -1,0 +1,19 @@
+{
+  "feature_stability_mean_jaccard": 0.4,
+  "repeated_seeds_balanced_acc": {
+    "42": 0.7211,
+    "7": 0.7093,
+    "99": 0.6668
+  },
+  "repeated_seeds_roc_auc": {
+    "42": 0.7302,
+    "7": 0.7387,
+    "99": 0.721
+  },
+  "qsvm_2q_bootstrap_95ci_balanced_acc": [
+    0.6534,
+    0.7857
+  ],
+  "noise_normalized_frobenius_per_sample": 0.394,
+  "noise_max_elementwise_diff": 0.4365
+}

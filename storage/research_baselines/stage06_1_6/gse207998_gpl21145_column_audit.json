@@ -1,0 +1,7 @@
+{
+  "total_original_columns": 143,
+  "id_ref_columns": 1,
+  "biological_sample_columns": 71,
+  "detection_pval_columns": 71,
+  "all_71_mapped": true
+}

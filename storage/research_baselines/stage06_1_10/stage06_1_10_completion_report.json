@@ -1,0 +1,21 @@
+{
+  "status": "STAGE06_1_10_COMPLETED_WITH_RESTRICTIONS",
+  "GSE349373": {
+    "accession": "GSE349373",
+    "total_gsms": 904,
+    "plasma_cfdna": 904,
+    "cancer": 0,
+    "healthy_control": 0,
+    "unknown": 904,
+    "qualification": "REQUIRES_LABEL_VERIFICATION"
+  },
+  "GSE337858": {
+    "accession": "GSE337858",
+    "total_gsms": 204,
+    "plasma_cfdna": 164,
+    "cancer": 0,
+    "healthy_control": 0,
+    "unknown": 204,
+    "qualification": "REQUIRES_LABEL_VERIFICATION"
+  }
+}

@@ -1,0 +1,4 @@
+{
+  "stage06_2_ready": false,
+  "reason": "Neither cohort has verified cancer and healthy-control labels in GEO."
+}

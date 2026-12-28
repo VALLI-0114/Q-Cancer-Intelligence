@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Q-Cancer Intelligence — Research Portal</title>
+  <style>
+    body { font-family: Segoe UI, Arial, sans-serif; background: #f5f3ff; color: #1e293b; margin: 0; padding: 24px; }
+    .card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 18px; margin-bottom: 16px; }
+    h1 { color: #312e81; margin-top: 0; }
+    .badge { background: #eff6ff; color: #1d4ed8; padding: 3px 8px; border-radius: 4px; font-size: 12px; }
+    table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+    th, td { border: 1px solid #e2e8f0; padding: 8px; text-align: left; }
+    th { background: #eff6ff; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Q-Cancer Intelligence &mdash; Research Portal <span class="badge">Stage 07</span></h1>
+    <p>Centralized DNA methylation dataset governance, classical/QSVM/VQC comparisons, and public awareness.</p>
+  </div>
+  <div class="card" id="dashboard">Loading live registry metrics...</div>
+  <div class="card" id="models">Loading model comparison...</div>
+  <script>
+    fetch('/api/dashboard').then(r => r.json()).then(d => {
+      document.getElementById('dashboard').innerHTML =
+        `<h2>Registry Overview</h2><p>Registered Datasets: <strong>${d.total_registered_datasets}</strong> | Approved Separate Research: <strong>${d.approved_separate_research}</strong> | External Validation Approved: <strong>${d.approved_external_validation}</strong></p>`;
+    });
+    fetch('/api/models/comparison').then(r => r.json()).then(d => {
+      const rows = d.models.map(m => `<tr><td>${m.model}</td><td>${m.balanced_accuracy}</td><td>${m.specificity}</td><td>${m.roc_auc}</td></tr>`).join('');
+      document.getElementById('models').innerHTML =
+        `<h2>GSE149438 Model Comparison</h2><p><em>${d.imbalance_warning}</em></p><table><thead><tr><th>Model</th><th>Balanced Acc</th><th>Specificity</th><th>ROC-AUC</th></tr></thead><tbody>${rows}</tbody></table>`;
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,130 @@
+{
+  "basic_angle_pca_2q": {
+    "all_finite": true,
+    "symmetric": true,
+    "diagonal_approx_one": true,
+    "min_eigenvalue": -0.0,
+    "psd_within_tol": true,
+    "kernel_time_sec": 0.0574
+  },
+  "entangling_angle_pca_2q": {
+    "all_finite": true,
+    "symmetric": true,
+    "diagonal_approx_one": true,
+    "min_eigenvalue": -0.0,
+    "psd_within_tol": true,
+    "kernel_time_sec": 0.1022
+  },
+  "basic_angle_selectkbest_2q": {
+    "all_finite": true,
+    "symmetric": true,
+    "diagonal_approx_one": true,
+    "min_eigenvalue": -0.0,
+    "psd_within_tol": true,
+    "kernel_time_sec": 0.0585
+  },
+  "entangling_angle_selectkbest_2q": {
+    "all_finite": true,
+    "symmetric": true,
+    "diagonal_approx_one": true,
+    "min_eigenvalue": -0.0,
+    "psd_within_tol": true,
+    "kernel_time_sec": 0.0892
+  },
+  "basic_angle_pca_4q": {
+    "all_finite": true,
+    "symmetric": true,
+    "diagonal_approx_one": true,
+    "min_eigenvalue": -0.0,
+    "psd_within_tol": true,
+    "kernel_time_sec": 0.1323
+  },
+  "entangling_angle_pca_4q": {
+    "all_finite": true,
+    "symmetric": true,
+    "diagonal_approx_one": true,
+    "min_eigenvalue": -0.0,
+    "psd_within_tol": true,
+    "kernel_time_sec": 0.1671
+  },
+  "basic_angle_selectkbest_4q": {
+    "all_finite": true,
+    "symmetric": true,
+    "diagonal_approx_one": true,
+    "min_eigenvalue": -0.0,
+    "psd_within_tol": true,
+    "kernel_time_sec": 0.1479
+  },
+  "entangling_angle_selectkbest_4q": {
+    "all_finite": true,
+    "symmetric": true,
+    "diagonal_approx_one": true,
+    "min_eigenvalue": -0.0,
+    "psd_within_tol": true,
+    "kernel_time_sec": 0.4978
+  },
+  "basic_angle_pca_6q": {
+    "all_finite": true,
+    "symmetric": true,
+    "diagonal_approx_one": true,
+    "min_eigenvalue": 0.0,
+    "psd_within_tol": true,
+    "kernel_time_sec": 0.4369
+  },
+  "entangling_angle_pca_6q": {
+    "all_finite": true,
+    "symmetric": true,
+    "diagonal_approx_one": true,
+    "min_eigenvalue": 0.0,
+    "psd_within_tol": true,
+    "kernel_time_sec": 1.1907
+  },
+  "basic_angle_selectkbest_6q": {
+    "all_finite": true,
+    "symmetric": true,
+    "diagonal_approx_one": true,
+    "min_eigenvalue": -0.0,
+    "psd_within_tol": true,
+    "kernel_time_sec": 0.2839
+  },
+  "entangling_angle_selectkbest_6q": {
+    "all_finite": true,
+    "symmetric": true,
+    "diagonal_approx_one": true,
+    "min_eigenvalue": 0.0,
+    "psd_within_tol": true,
+    "kernel_time_sec": 0.7535
+  },
+  "basic_angle_pca_8q": {
+    "all_finite": true,
+    "symmetric": true,
+    "diagonal_approx_one": true,
+    "min_eigenvalue": 0.0,
+    "psd_within_tol": true,
+    "kernel_time_sec": 0.4316
+  },
+  "entangling_angle_pca_8q": {
+    "all_finite": true,
+    "symmetric": true,
+    "diagonal_approx_one": true,
+    "min_eigenvalue": 2e-08,
+    "psd_within_tol": true,
+    "kernel_time_sec": 0.7388
+  },
+  "basic_angle_selectkbest_8q": {
+    "all_finite": true,
+    "symmetric": true,
+    "diagonal_approx_one": true,
+    "min_eigenvalue": 0.0,
+    "psd_within_tol": true,
+    "kernel_time_sec": 0.2949
+  },
+  "entangling_angle_selectkbest_8q": {
+    "all_finite": true,
+    "symmetric": true,
+    "diagonal_approx_one": true,
+    "min_eigenvalue": 0.0,
+    "psd_within_tol": true,
+    "kernel_time_sec": 0.4306
+  }
+}

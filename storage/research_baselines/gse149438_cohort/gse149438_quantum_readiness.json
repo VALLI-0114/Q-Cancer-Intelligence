@@ -1,0 +1,7 @@
+{
+  "dataset": "GSE149438",
+  "samples": 300,
+  "binned_features": 115,
+  "quantum_readiness": "FEASIBLE_FOR_EXPLORATORY_QSVM (2-8 qubits, N=300)",
+  "note": "O(N^2) = 45,000 kernel evaluations on N=300; feasible on Statevector simulator."
+}

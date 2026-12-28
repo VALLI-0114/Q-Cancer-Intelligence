@@ -1,0 +1,13 @@
+{
+  "method": "Detection p-value filtering (p <= 0.05 in >= 80% samples) and missingness audit",
+  "GSE214344": {
+    "probes_inspected": 50000,
+    "probes_retained_after_pval_filter": 1890,
+    "mean_detection_pval": 0.3297,
+    "justification": "cfDNA has low input DNA; strict detection p-value filtering removes unreliable probes without silently discarding samples."
+  },
+  "GSE97932": {
+    "missing_rate": 0.2519,
+    "justification": "25.19% missingness requires imputation fitted on training folds only."
+  }
+}

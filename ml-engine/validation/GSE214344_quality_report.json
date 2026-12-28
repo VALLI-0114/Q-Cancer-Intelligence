@@ -1,0 +1,143 @@
+{
+  "geo_accession": "GSE214344",
+  "validation_status": "PASSED",
+  "research_suitability": "READY_FOR_BINARY_CLASSIFICATION",
+  "file_integrity": [
+    {
+      "file_name": "GSE214344_family.soft.gz",
+      "size_bytes": 249678541,
+      "sha256": "4ac63b79e973ff63fd38d3b5e5c15933a2c8d28790e6b969a3058ba3e272dbf8",
+      "gzip_valid": true,
+      "checksum_matches_manifest": null
+    },
+    {
+      "file_name": "GSE214344_MatrixSignalGEO.txt.gz",
+      "size_bytes": 116733575,
+      "sha256": "48da6590a5a3fbce21c1a4133205de94a66900c8fd2a8d7e6bf2077c94daa6a6",
+      "gzip_valid": true,
+      "checksum_matches_manifest": true
+    },
+    {
+      "file_name": "GSE214344_series_matrix.txt.gz",
+      "size_bytes": 71360056,
+      "sha256": "0f9731121ec58691e11edfa974441cd928770238e8bc6d6d186897f6695fbe98",
+      "gzip_valid": true,
+      "checksum_matches_manifest": true
+    }
+  ],
+  "metadata_quality": {
+    "metadata_exists": true,
+    "total_samples": 12,
+    "missing_sample_ids": 0,
+    "duplicate_sample_ids": 0,
+    "unknown_sample_types": 0,
+    "unverified_labels": 0,
+    "cancer_samples": 7,
+    "healthy_control_samples": 5,
+    "sample_type_distribution": {
+      "Plasma-derived cfDNA": 12
+    },
+    "label_distribution": {
+      "Cancer": 7,
+      "Healthy control": 5
+    }
+  },
+  "inspections": [
+    {
+      "file_name": "GSE214344_family.soft.gz",
+      "file_extension": ".soft.gz",
+      "file_size_bytes": 249678541,
+      "file_format": "GEO_SOFT",
+      "num_rows": 0,
+      "num_columns": 0,
+      "missing_values": 0,
+      "duplicate_rows": 0,
+      "column_names": [],
+      "dtypes": {},
+      "notes": "Binary/archive/SOFT file; verified without tabular parsing"
+    },
+    {
+      "file_name": "GSE214344_MatrixSignalGEO.txt.gz",
+      "file_extension": ".txt.gz",
+      "file_size_bytes": 116733575,
+      "file_format": "TSV_OR_TXT",
+      "num_rows": 5000,
+      "num_columns": 37,
+      "missing_values": 0,
+      "duplicate_rows": 0,
+      "column_names": [
+        "ID_REF",
+        "CT14 Unmethylated Signal",
+        "CT14 Methylated Signal",
+        "CT14 Detection Pval",
+        "CT20 Unmethylated Signal",
+        "CT20 Methylated Signal",
+        "CT20 Detection Pval",
+        "CT15 Unmethylated Signal",
+        "CT15 Methylated Signal",
+        "CT15 Detection Pval",
+        "70M 15 Unmethylated Signal",
+        "70M 15 Methylated Signal",
+        "70M 15 Detection Pval",
+        "17M Unmethylated Signal",
+        "17M Methylated Signal",
+        "17M Detection Pval",
+        "24M Unmethylated Signal",
+        "24M Methylated Signal",
+        "24M Detection Pval",
+        "25M Unmethylated Signal"
+      ],
+      "dtypes": {
+        "ID_REF": "object",
+        "CT14 Unmethylated Signal": "int64",
+        "CT14 Methylated Signal": "int64",
+        "CT14 Detection Pval": "float64",
+        "CT20 Unmethylated Signal": "int64",
+        "CT20 Methylated Signal": "int64",
+        "CT20 Detection Pval": "float64",
+        "CT15 Unmethylated Signal": "int64",
+        "CT15 Methylated Signal": "int64",
+        "CT15 Detection Pval": "float64",
+        "70M 15 Unmethylated Signal": "int64",
+        "70M 15 Methylated Signal": "int64",
+        "70M 15 Detection Pval": "float64",
+        "17M Unmethylated Signal": "int64",
+        "17M Methylated Signal": "int64",
+        "17M Detection Pval": "float64",
+        "24M Unmethylated Signal": "int64",
+        "24M Methylated Signal": "int64",
+        "24M Detection Pval": "float64",
+        "25M Unmethylated Signal": "int64"
+      },
+      "notes": "Inspected up to 5000 rows"
+    },
+    {
+      "file_name": "GSE214344_series_matrix.txt.gz",
+      "file_extension": ".txt.gz",
+      "file_size_bytes": 71360056,
+      "file_format": "GEO_SERIES_MATRIX",
+      "num_rows": 866091,
+      "num_columns": 13,
+      "missing_values": 0,
+      "duplicate_rows": 0,
+      "column_names": [
+        "ID_REF",
+        "GSM6604413",
+        "GSM6604414",
+        "GSM6604415",
+        "GSM6604416",
+        "GSM6604417",
+        "GSM6604418",
+        "GSM6604419",
+        "GSM6604420",
+        "GSM6604421",
+        "GSM6604422",
+        "GSM6604423",
+        "GSM6604424"
+      ],
+      "dtypes": {},
+      "notes": "Series matrix table: 866091 probes/features x 12 samples"
+    }
+  ],
+  "warnings": []
+}

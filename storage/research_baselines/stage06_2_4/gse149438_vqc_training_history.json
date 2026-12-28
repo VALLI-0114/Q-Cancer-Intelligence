@@ -1,0 +1,22 @@
+{
+  "vqc_selectkbest_2q": {
+    "mean_final_loss": 0.5188,
+    "optimizer": "COBYLA",
+    "maxiter": 30
+  },
+  "vqc_pca_2q": {
+    "mean_final_loss": 0.4654,
+    "optimizer": "COBYLA",
+    "maxiter": 30
+  },
+  "vqc_selectkbest_4q": {
+    "mean_final_loss": 0.5139,
+    "optimizer": "COBYLA",
+    "maxiter": 30
+  },
+  "vqc_pca_4q": {
+    "mean_final_loss": 0.4659,
+    "optimizer": "COBYLA",
+    "maxiter": 30
+  }
+}

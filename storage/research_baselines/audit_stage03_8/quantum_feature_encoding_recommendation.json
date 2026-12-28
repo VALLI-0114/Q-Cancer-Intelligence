@@ -1,0 +1,4 @@
+{
+  "recommendation": "Fit PCA or SelectKBest(k in {2,4,6,8}) strictly inside each training fold.",
+  "never_fit_on_full_dataset": true
+}

@@ -1,0 +1,62 @@
+{
+  "GSE122126": {
+    "accession": "GSE122126",
+    "gsm_count": 101,
+    "retrieval_status": "RETRIEVED"
+  },
+  "GSE233417": {
+    "accession": "GSE233417",
+    "gsm_count": 521,
+    "retrieval_status": "RETRIEVED"
+  },
+  "GSE337858": {
+    "accession": "GSE337858",
+    "gsm_count": 204,
+    "retrieval_status": "RETRIEVED"
+  },
+  "GSE349373": {
+    "accession": "GSE349373",
+    "gsm_count": 904,
+    "retrieval_status": "RETRIEVED"
+  },
+  "GSE342177": {
+    "accession": "GSE342177",
+    "gsm_count": 17,
+    "retrieval_status": "RETRIEVED"
+  },
+  "GSE314062": {
+    "accession": "GSE314062",
+    "gsm_count": 5,
+    "retrieval_status": "RETRIEVED"
+  },
+  "GSE301266": {
+    "accession": "GSE301266",
+    "gsm_count": 55,
+    "retrieval_status": "RETRIEVED"
+  },
+  "GSE327701": {
+    "accession": "GSE327701",
+    "gsm_count": 188,
+    "retrieval_status": "RETRIEVED"
+  },
+  "GSE320041": {
+    "accession": "GSE320041",
+    "gsm_count": 17,
+    "retrieval_status": "RETRIEVED"
+  },
+  "GSE320040": {
+    "accession": "GSE320040",
+    "gsm_count": 7,
+    "retrieval_status": "RETRIEVED"
+  },
+  "GSE320038": {
+    "accession": "GSE320038",
+    "gsm_count": 14,
+    "retrieval_status": "RETRIEVED"
+  },
+  "GSE307129": {
+    "accession": "GSE307129",
+    "gsm_count": 48,
+    "retrieval_status": "RETRIEVED"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "candidate_dimensions": [
+    {
+      "qubits": 2,
+      "reduced_features": 2,
+      "encoding": "ZZFeatureMap / Angle",
+      "circuit_depth_est": "Low (O(2))",
+      "entanglement": "linear"
+    },
+    {
+      "qubits": 4,
+      "reduced_features": 4,
+      "encoding": "ZZFeatureMap / Angle",
+      "circuit_depth_est": "Moderate (O(4))",
+      "entanglement": "linear"
+    },
+    {
+      "qubits": 6,
+      "reduced_features": 6,
+      "encoding": "ZZFeatureMap / Angle",
+      "circuit_depth_est": "Moderate-High (O(6))",
+      "entanglement": "linear"
+    },
+    {
+      "qubits": 8,
+      "reduced_features": 8,
+      "encoding": "ZZFeatureMap / Angle",
+      "circuit_depth_est": "High (O(8))",
+      "entanglement": "linear"
+    }
+  ],
+  "methods_compared": [
+    "PCA",
+    "SelectKBest",
+    "MutualInformation",
+    "Variance"
+  ]
+}

@@ -1,0 +1,4 @@
+Accession,Biological_sample_type,Cancer_type,Cancer_sample_count,Healthy_control_count,Platform,Sample_level_label_verification,Publication_verification,Data_availability,Existing_cohort_overlap_assessment,External_validation_suitability,Reason
+GSE157272,Plasma cfDNA,UNKNOWN,UNKNOWN,UNKNOWN,GPL21145,LABELS_NOT_VERIFIED,UNVERIFIED,NOT_DOWNLOADED,UNKNOWN,NOT_QUALIFIED,GSM-level metadata not yet retrieved
+GSE122126,Plasma cfDNA,UNKNOWN,UNKNOWN,UNKNOWN,GPL21145,LABELS_NOT_VERIFIED,UNVERIFIED,NOT_DOWNLOADED,UNKNOWN,NOT_QUALIFIED,GSM-level metadata not yet retrieved
+GSE233417,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,GPL21145,INSUFFICIENT_METADATA,UNVERIFIED,NOT_DOWNLOADED,UNKNOWN,NOT_QUALIFIED,Sample type and labels unverified

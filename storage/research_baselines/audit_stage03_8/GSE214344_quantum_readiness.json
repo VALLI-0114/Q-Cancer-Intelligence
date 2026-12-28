@@ -1,0 +1,6 @@
+{
+  "dataset": "GSE214344",
+  "samples": 12,
+  "readiness": "EXPLORATORY_ONLY",
+  "warning": "Very small cohort (N=12); high variance."
+}

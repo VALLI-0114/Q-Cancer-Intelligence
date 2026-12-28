@@ -1,0 +1,11 @@
+{
+  "geo_accession": "GSE337858",
+  "total_gsms": 204,
+  "clinical_counts": {
+    "UNKNOWN": 204
+  },
+  "material_counts": {
+    "PLASMA_CFDNA": 164,
+    "TUMOUR_TISSUE_DNA": 40
+  }
+}

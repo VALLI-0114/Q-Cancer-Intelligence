@@ -1,0 +1,4 @@
+{
+  "verdict": "SUPPORTED_WITH_RESTRICTIONS",
+  "note": "Unsupervised clustering only; no cancer/healthy claims."
+}

@@ -1,0 +1,6 @@
+accession,material,samples,cancer,healthy,unverified,platform,decision,missing
+GSE279542,Plasma-derived cfDNA,20,14,0,6,GEO_cfDNA,CONDITIONAL_REVIEW_REQUIRED,Verified healthy controls
+GSE122126,Plasma-derived cfDNA (64/101),101,15,0,86,GPL13534;GPL21145,CONDITIONAL_REVIEW_REQUIRED,Publication-supplement label reconciliation
+GSE316251,Plasma-derived cfDNA,8,0,2,6,GEO_cfDNA,CONDITIONAL_REVIEW_REQUIRED,Verified cancer labels & sufficient sample size
+GSE327701,Plasma cfDNA (86) + Tumour tissue (102),188,188,0,0,GPL24676,NOT_ELIGIBLE,0 healthy controls
+GSE314062,Plasma-derived cfDNA,5,0,0,5,GPL24676,NOT_ELIGIBLE,Unverified labels & N=5 too small

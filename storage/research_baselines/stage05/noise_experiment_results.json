@@ -1,0 +1,54 @@
+{
+  "GSE148663": [
+    {
+      "depol_prob": 0.0,
+      "readout_err": 0.0,
+      "val_accuracy": 0.7143,
+      "frobenius_deviation": 0.0
+    },
+    {
+      "depol_prob": 0.01,
+      "readout_err": 0.02,
+      "val_accuracy": 0.7143,
+      "frobenius_deviation": 1.721409
+    },
+    {
+      "depol_prob": 0.05,
+      "readout_err": 0.05,
+      "val_accuracy": 0.5714,
+      "frobenius_deviation": 4.353071
+    },
+    {
+      "depol_prob": 0.1,
+      "readout_err": 0.1,
+      "val_accuracy": 0.5714,
+      "frobenius_deviation": 6.836805
+    }
+  ],
+  "GSE214344": [
+    {
+      "depol_prob": 0.0,
+      "readout_err": 0.0,
+      "val_accuracy": 0.6667,
+      "frobenius_deviation": 0.0
+    },
+    {
+      "depol_prob": 0.01,
+      "readout_err": 0.02,
+      "val_accuracy": 0.6667,
+      "frobenius_deviation": 0.621993
+    },
+    {
+      "depol_prob": 0.05,
+      "readout_err": 0.05,
+      "val_accuracy": 0.6667,
+      "frobenius_deviation": 1.572887
+    },
+    {
+      "depol_prob": 0.1,
+      "readout_err": 0.1,
+      "val_accuracy": 0.6667,
+      "frobenius_deviation": 2.47033
+    }
+  ]
+}

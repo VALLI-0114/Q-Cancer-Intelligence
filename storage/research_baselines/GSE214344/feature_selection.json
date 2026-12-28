@@ -1,0 +1,5 @@
+{
+  "dataset_accession": "GSE214344",
+  "algorithm": "SelectKBest(f_classif, k=50)",
+  "fitted_inside_cv_fold": true
+}

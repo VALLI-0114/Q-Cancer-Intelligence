@@ -1,0 +1,88 @@
+{
+  "baseline_version": "1.0.0",
+  "datasets": {
+    "GSE148663": {
+      "biological_material": "Peripheral blood leukocyte DNA",
+      "platform": "GPL13534",
+      "samples": 32,
+      "cancer_samples": 22,
+      "healthy_controls": 10,
+      "permitted_uses": ["EXPLORATORY_SUPERVISED_CLASSIFICATION", "UNSUPERVISED_RESEARCH"],
+      "status": "APPROVED_WITH_RESTRICTIONS"
+    },
+    "GSE214344": {
+      "biological_material": "Plasma-derived cfDNA",
+      "platform": "GPL21145",
+      "samples": 12,
+      "cancer_samples": 7,
+      "healthy_controls": 5,
+      "permitted_uses": ["EXPLORATORY_SUPERVISED_CLASSIFICATION", "UNSUPERVISED_RESEARCH"],
+      "status": "APPROVED_WITH_RESTRICTIONS"
+    },
+    "GSE207998": {
+      "biological_material": "TNBC tumour tissue",
+      "platform": "GPL21145;GPL13534",
+      "samples": 123,
+      "cancer_samples": 123,
+      "healthy_controls": 0,
+      "permitted_uses": ["UNSUPERVISED_RESEARCH"],
+      "status": "APPROVED_FOR_UNSUPERVISED_RESEARCH"
+    },
+    "GSE97932": {
+      "biological_material": "Serum-derived DNA",
+      "platform": "GPL16791",
+      "samples": 654,
+      "cancer_samples": 0,
+      "healthy_controls": 0,
+      "permitted_uses": ["UNSUPERVISED_RESEARCH"],
+      "status": "APPROVED_FOR_UNSUPERVISED_RESEARCH"
+    },
+    "GSE157272": {
+      "biological_material": "Prostate cancer FFPE tissue (45) + blood (3)",
+      "platform": "GPL21145",
+      "samples": 48,
+      "permitted_uses": [],
+      "status": "EXCLUDED_NOT_ELIGIBLE"
+    },
+    "GSE349373": {
+      "biological_material": "Plasma cfDNA (MDD vs Control neuropsychiatric cohort)",
+      "platform": "GPL21145",
+      "samples": 904,
+      "permitted_uses": [],
+      "status": "EXCLUDED_NON_CANCER_COHORT"
+    },
+    "GSE337858": {
+      "biological_material": "Plasma cfDNA (164) + Liver tissue (40) — AATD longitudinal cohort",
+      "platform": "GPL21145",
+      "samples": 204,
+      "permitted_uses": [],
+      "status": "EXCLUDED_NON_CANCER_COHORT"
+    },
+    "GSE122126": {
+      "biological_material": "Plasma cfDNA (64/101)",
+      "platform": "GPL13534;GPL21145",
+      "samples": 101,
+      "permitted_uses": [],
+      "status": "REQUIRES_LABEL_VERIFICATION"
+    },
+    "GSE233417": {
+      "biological_material": "Tumour tissue (464) + Leukocyte DNA (57)",
+      "platform": "GPL24676",
+      "samples": 521,
+      "permitted_uses": [],
+      "status": "EXCLUDED_UNSUITABLE"
+    },
+    "GSE149438": {
+      "biological_material": "Plasma-derived cfDNA",
+      "platform": "GPL24676",
+      "samples": 300,
+      "cancer_samples": 254,
+      "healthy_controls": 46,
+      "cancer_subtypes": ["PDAC", "ESCC", "HCC", "CRC", "GC", "EAC"],
+      "external_validation_eligibility": "BLOCKED",
+      "separate_research_eligibility": "APPROVED",
+      "permitted_uses": ["SEPARATE_COHORT_SUPERVISED_CLASSIFICATION", "UNSUPERVISED_RESEARCH"],
+      "status": "APPROVED_FOR_SEPARATE_RESEARCH_ONLY"
+    }
+  }
+}

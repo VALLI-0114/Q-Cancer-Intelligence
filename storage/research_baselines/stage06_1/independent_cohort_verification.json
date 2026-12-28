@@ -1,0 +1,23 @@
+{
+  "candidates": [
+    {
+      "accession": "GSE157272",
+      "sample_type": "Plasma cfDNA",
+      "platform": "GPL21145",
+      "qualification": "REQUIRES_LABEL_VERIFICATION"
+    },
+    {
+      "accession": "GSE122126",
+      "sample_type": "Plasma cfDNA",
+      "platform": "GPL21145",
+      "qualification": "REQUIRES_LABEL_VERIFICATION"
+    },
+    {
+      "accession": "GSE233417",
+      "sample_type": "Blood / Tissue",
+      "platform": "GPL21145",
+      "qualification": "REQUIRES_PLATFORM_COMPATIBILITY_CHECK"
+    }
+  ],
+  "qualified_for_external_validation": 0
+}

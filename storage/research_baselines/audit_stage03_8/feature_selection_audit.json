@@ -1,0 +1,7 @@
+{
+  "pipeline": "SimpleImputer(median) -> StandardScaler() -> SelectKBest(f_classif, k=50)",
+  "fitted_inside_training_fold": true,
+  "uses_training_labels_only": true,
+  "leakage_detected": false,
+  "verdict": "NO_LEAKAGE_DETECTED"
+}

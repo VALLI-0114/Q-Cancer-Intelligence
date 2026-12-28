@@ -1,0 +1,30 @@
+{
+  "geo_accession": "GSE207998",
+  "total_samples": 123,
+  "platforms": {
+    "GPL21145": 71,
+    "GPL13534": 52
+  },
+  "subtype_classification_feasible": false,
+  "reason": "All 123 samples are TNBC tumour tissue with 0 healthy controls and no sub-subtype labels; kept separate by platform.",
+  "unsupervised_analysis": {
+    "GPL21145_EPIC": {
+      "samples": 142,
+      "features": 2000,
+      "pca_components": 10,
+      "clustering": {
+        "k_2_silhouette": 0.8814,
+        "k_3_silhouette": 0.5998
+      }
+    },
+    "GPL13534_450K": {
+      "samples": 104,
+      "features": 2000,
+      "pca_components": 10,
+      "clustering": {
+        "k_2_silhouette": 0.8746,
+        "k_3_silhouette": 0.5868
+      }
+    }
+  }
+}

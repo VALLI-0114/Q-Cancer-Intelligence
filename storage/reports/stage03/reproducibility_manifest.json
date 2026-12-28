@@ -1,0 +1,8 @@
+{
+  "seed": 42,
+  "cv": "5-fold StratifiedKFold",
+  "datasets": [
+    "GSE214344",
+    "GSE148663"
+  ]
+}

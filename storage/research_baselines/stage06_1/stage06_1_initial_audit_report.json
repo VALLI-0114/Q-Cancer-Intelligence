@@ -1,0 +1,21 @@
+{
+  "stage06_0_approvals": {
+    "GSE148663": {
+      "accession": "GSE148663",
+      "decision": "APPROVED_WITH_RESTRICTIONS"
+    },
+    "GSE214344": {
+      "accession": "GSE214344",
+      "decision": "APPROVED_WITH_RESTRICTIONS"
+    },
+    "GSE207998": {
+      "accession": "GSE207998",
+      "decision": "APPROVED_FOR_UNSUPERVISED_RESEARCH"
+    },
+    "GSE97932": {
+      "accession": "GSE97932",
+      "decision": "APPROVED_FOR_UNSUPERVISED_RESEARCH"
+    }
+  },
+  "audit_status": "PASSED"
+}

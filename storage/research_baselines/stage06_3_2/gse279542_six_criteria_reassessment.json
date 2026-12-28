@@ -1,0 +1,12 @@
+{
+  "accession": "GSE279542",
+  "criteria": {
+    "1_biological_material": "PASS ({'Plasma-derived cfDNA': 20})",
+    "2_clinical_labels": "FAIL ({'Cancer': 14, 'Unverified': 6} \u2014 0 verified healthy controls)",
+    "3_participant_independence": "UNKNOWN",
+    "4_measurement_compatibility": "UNKNOWN",
+    "5_data_accessibility": "PASS (GEO)",
+    "6_research_permissions": "UNKNOWN"
+  },
+  "decision": "CONDITIONAL_REVIEW_REQUIRED"
+}

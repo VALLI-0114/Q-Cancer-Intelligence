@@ -1,0 +1,12 @@
+{
+  "GSE148663": {
+    "total_rows": 512,
+    "missing_values": 0,
+    "experiments_count": 16
+  },
+  "GSE214344": {
+    "total_rows": 192,
+    "missing_values": 0,
+    "experiments_count": 16
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "subtypes": {
+    "PDAC": 74,
+    "ESCC": 48,
+    "Normal": 46,
+    "HCC": 43,
+    "CRC": 40,
+    "GC": 37,
+    "EAC": 12
+  },
+  "multiclass_feasible": true,
+  "note": "EAC (N=12) is small; use StratifiedKFold."
+}

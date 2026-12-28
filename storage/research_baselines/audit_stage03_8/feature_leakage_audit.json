@@ -1,0 +1,4 @@
+{
+  "leakage_risk": "LOW",
+  "details": "All preprocessing and selection steps are inside sklearn Pipeline."
+}

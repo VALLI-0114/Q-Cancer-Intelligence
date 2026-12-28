@@ -1,0 +1,4 @@
+{
+  "simulator_feasibility": "2-8 qubits feasible on statevector simulator for N<=32",
+  "kernel_evaluations": "N*(N-1)/2"
+}

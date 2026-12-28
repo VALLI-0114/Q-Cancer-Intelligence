@@ -1,0 +1,13 @@
+geo_sample_accession,patient_id,original_sample_id,biological_sample_type,cancer_control_label,cancer_subtype,platform_accession,dataset_accession,inclusion_status,exclusion_reason
+GSM6604413,GSM6604413,cell-free DNA from healthy control 14,Plasma-derived cfDNA,Healthy control,,GPL21145,GSE214344,INCLUDED,
+GSM6604414,GSM6604414,cell-free DNA from healthy control 15,Plasma-derived cfDNA,Healthy control,,GPL21145,GSE214344,INCLUDED,
+GSM6604415,GSM6604415,cell-free DNA from healthy control 17,Plasma-derived cfDNA,Healthy control,,GPL21145,GSE214344,INCLUDED,
+GSM6604416,GSM6604416,cell-free DNA from healthy control 19,Plasma-derived cfDNA,Healthy control,,GPL21145,GSE214344,INCLUDED,
+GSM6604417,GSM6604417,cell-free DNA from healthy control 20,Plasma-derived cfDNA,Healthy control,,GPL21145,GSE214344,INCLUDED,
+GSM6604418,GSM6604418,cell-free DNA from luminal B breast cancer patient 17,Plasma-derived cfDNA,Cancer,,GPL21145,GSE214344,INCLUDED,
+GSM6604419,GSM6604419,cell-free DNA from luminal B breast cancer patient 24,Plasma-derived cfDNA,Cancer,,GPL21145,GSE214344,INCLUDED,
+GSM6604420,GSM6604420,cell-free DNA from luminal B breast cancer patient 25,Plasma-derived cfDNA,Cancer,,GPL21145,GSE214344,INCLUDED,
+GSM6604421,GSM6604421,cell-free DNA from luminal B breast cancer patient 28,Plasma-derived cfDNA,Cancer,,GPL21145,GSE214344,INCLUDED,
+GSM6604422,GSM6604422,cell-free DNA from luminal B breast cancer patient 47,Plasma-derived cfDNA,Cancer,,GPL21145,GSE214344,INCLUDED,
+GSM6604423,GSM6604423,cell-free DNA from luminal B breast cancer patient 53,Plasma-derived cfDNA,Cancer,,GPL21145,GSE214344,INCLUDED,
+GSM6604424,GSM6604424,cell-free DNA from luminal B breast cancer patient 70,Plasma-derived cfDNA,Cancer,,GPL21145,GSE214344,INCLUDED,

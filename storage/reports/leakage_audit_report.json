@@ -1,0 +1,10 @@
+{
+  "method": "Code audit of preprocessing/transforms.py and preprocessing/pipeline.py",
+  "checks": {
+    "patient_level_splitting": "VERIFIED (GroupShuffleSplit when patient_ids provided)",
+    "train_only_imputation": "VERIFIED (median/mean fitted only on X_train)",
+    "train_only_feature_selection": "VERIFIED (variance computed only on X_train)",
+    "no_test_fold_in_tuning": "VERIFIED (Stage 03 will use sklearn Pipeline inside CV)"
+  },
+  "limitations": "Unit tests verify implemented transforms do not leak, but cannot alone prove absence of all leakage in future Stage 03 scripts; small cohorts (GSE214344 N=12, GSE148663 N=32) have high variance."
+}

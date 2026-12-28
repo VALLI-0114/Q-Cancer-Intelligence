@@ -1,0 +1,56 @@
+{
+  "logistic_regression": {
+    "note": "Candidate features from exploratory baseline only; NOT validated cancer biomarkers.",
+    "model_top_features": {
+      "cg00441898": 0.2359,
+      "cg01368053": -0.2359,
+      "cg00401234": 0.212,
+      "cg00614641": 0.2094,
+      "cg00702837": 0.1965,
+      "cg00767000": 0.178,
+      "cg01091261": 0.1768,
+      "cg00849642": -0.1767,
+      "cg00193281": 0.1624,
+      "cg00597087": 0.1603
+    },
+    "permutation_top_features": {
+      "cg00001930": 0.0,
+      "cg01420492": 0.0,
+      "cg00022606": 0.0,
+      "cg00023185": 0.0,
+      "cg00025590": 0.0,
+      "cg00025823": 0.0,
+      "cg00025972": 0.0,
+      "cg00025981": 0.0,
+      "cg00026030": 0.0,
+      "cg00026327": 0.0
+    }
+  },
+  "random_forest": {
+    "note": "Candidate features from exploratory baseline only; NOT validated cancer biomarkers.",
+    "model_top_features": {
+      "cg00725356": 0.08,
+      "cg00314627": 0.07,
+      "cg00455514": 0.06,
+      "cg01206872": 0.06,
+      "cg00441898": 0.05,
+      "cg01251131": 0.04,
+      "cg00849642": 0.04,
+      "cg00172376": 0.03,
+      "cg00076543": 0.03,
+      "cg00858760": 0.03
+    },
+    "permutation_top_features": {
+      "cg00001930": 0.0,
+      "cg01420492": 0.0,
+      "cg00022606": 0.0,
+      "cg00023185": 0.0,
+      "cg00025590": 0.0,
+      "cg00025823": 0.0,
+      "cg00025972": 0.0,
+      "cg00025981": 0.0,
+      "cg00026030": 0.0,
+      "cg00026327": 0.0
+    }
+  }
+}

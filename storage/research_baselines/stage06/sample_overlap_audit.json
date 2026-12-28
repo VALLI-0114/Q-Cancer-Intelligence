@@ -1,0 +1,4 @@
+{
+  "cross_dataset_gsm_overlap": 0,
+  "note": "All GSM IDs are distinct across the 4 GEO series."
+}

@@ -1,0 +1,10 @@
+{
+  "python_version": "3.10.9",
+  "os": "Windows-10-10.0.26300-SP0",
+  "cpu_processor": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+  "logical_cores": 12,
+  "scikit_learn": "1.7.2",
+  "numpy": "2.2.6",
+  "pandas": "2.3.3",
+  "gpu_used": false
+}

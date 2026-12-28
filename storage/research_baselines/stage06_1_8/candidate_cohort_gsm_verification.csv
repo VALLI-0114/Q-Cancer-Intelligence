@@ -1,0 +1,623 @@
+gsm_accession,title,source_name,characteristics,platform_id,biological_sample_type,interpreted_label,verification_status,series
+GSM3455765,pancreatic_beta_cells_rep1,pancreatic beta cells,sample type: Pancreatic beta cells | disease state: Normal | gender: Female | age: 66,GPL13534,Unknown,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455766,pancreatic_beta_cells_rep2,pancreatic beta cells,sample type: Pancreatic beta cells | disease state: Normal | gender: Female | age: 26,GPL13534,Unknown,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455767,pancreatic_beta_cells_rep3,pancreatic beta cells,sample type: Pancreatic beta cells | disease state: Normal | gender: Female | age: 52,GPL13534,Unknown,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455768,pancreatic_duct_cells_rep1,pancreatic duct cells,sample type: Pancreatic duct cells | disease state: Normal,GPL13534,Unknown,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455769,pancreatic_acinar_cells_rep1,pancreatic acinar cells,sample type: Pancreatic acinar cells | disease state: Normal,GPL13534,Unknown,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455770,adipocytes_rep1,adipocytes,sample type: Adipocytes | disease state: Normal | gender: Female | age: 35,GPL13534,Unknown,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455771,adipocytes_rep2,adipocytes,sample type: Adipocytes | disease state: Normal | gender: Female | age: 37,GPL13534,Unknown,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455772,adipocytes_rep3,adipocytes,sample type: Adipocytes | disease state: Normal | gender: Female | age: 53,GPL13534,Unknown,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455773,cortical_neurons_rep1,cortical neurons,sample type: Cortical neurons | disease state: Normal | gender: Male | age: 31,GPL13534,Unknown,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455774,hepatocytes_rep1,hepatocytes,sample type: Hepatocytes | disease state: Normal | gender: Female | age: 17,GPL13534,Unknown,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455775,cfDNA_post_islet_transplant_pool,"cfDNA, 1 hr post pancreatic islet transplantation, pooled from multiple donors",sample type: cfDNA | disease state: Pancreatic islet transplant recipients,GPL13534,Plasma-derived cfDNA,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455776,cfDNA_young_male_pool_rep1,"cfDNA of young males, pooled from multiple donors",sample type: cfDNA | disease state: Normal | gender: Male,GPL21145,Plasma-derived cfDNA,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455777,cfDNA_young_male_pool_rep2,"cfDNA of young males, pooled from multiple donors",sample type: cfDNA | disease state: Normal | gender: Male,GPL21145,Plasma-derived cfDNA,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455778,cfDNA_young_female_pool_rep1,"cfDNA of young females, pooled from multiple donors",sample type: cfDNA | disease state: Normal | gender: Female,GPL21145,Plasma-derived cfDNA,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455779,cfDNA_young_female_pool_rep2,"cfDNA of young females, pooled from multiple donors",sample type: cfDNA | disease state: Normal | gender: Female,GPL21145,Plasma-derived cfDNA,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455780,cfDNA_old_male_pool_rep1,"cfDNA of old males, pooled from multiple donors",sample type: cfDNA | disease state: Normal | gender: Male,GPL21145,Plasma-derived cfDNA,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455781,cfDNA_old_male_pool_rep2,"cfDNA of old males, pooled from multiple donors",sample type: cfDNA | disease state: Normal | gender: Male,GPL21145,Plasma-derived cfDNA,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455782,cfDNA_old_female_pool_rep1,"cfDNA of old females, pooled from multiple donors",sample type: cfDNA | disease state: Normal | gender: Female,GPL21145,Plasma-derived cfDNA,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455783,cfDNA_old_female_pool_rep2,"cfDNA of old females, pooled from multiple donors",sample type: cfDNA | disease state: Normal | gender: Female,GPL21145,Plasma-derived cfDNA,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455784,cfDNA_sepsis_2,"cfDNA, sepsis",sample type: cfDNA | disease state: Sepsis | gender: NA | age: 52,GPL21145,Plasma-derived cfDNA,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455785,cfDNA_sepsis_3,"cfDNA, sepsis",sample type: cfDNA | disease state: Sepsis | gender: NA | age: 76,GPL21145,Plasma-derived cfDNA,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455786,cfDNA_sepsis_26_250ng_rep1,"cfDNA, sepsis",sample type: cfDNA | disease state: Sepsis | gender: NA | age: 81,GPL21145,Plasma-derived cfDNA,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455787,cfDNA_sepsis_26_250ng_rep2,"cfDNA, sepsis",sample type: cfDNA | disease state: Sepsis | gender: NA | age: 81,GPL21145,Plasma-derived cfDNA,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455788,cfDNA_sepsis_26_100ng,"cfDNA, sepsis, 100 ng DNA used",sample type: cfDNA | disease state: Sepsis | gender: NA | age: 81,GPL21145,Plasma-derived cfDNA,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455789,cfDNA_sepsis_26_50ng,"cfDNA, sepsis, 50 ng DNA used",sample type: cfDNA | disease state: Sepsis | gender: NA | age: 81,GPL21145,Plasma-derived cfDNA,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455790,cfDNA_sepsis_17_250ng_rep1,"cfDNA, sepsis",sample type: cfDNA | disease state: Sepsis | gender: NA | age: 81,GPL21145,Plasma-derived cfDNA,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455791,cfDNA_sepsis_17_250ng_rep2,"cfDNA, sepsis",sample type: cfDNA | disease state: Sepsis | gender: NA | age: 81,GPL21145,Plasma-derived cfDNA,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455792,cfDNA_sepsis_17_50ng_rep2,"cfDNA, sepsis, 50 ng DNA used",sample type: cfDNA | disease state: Sepsis | gender: NA | age: 81,GPL21145,Plasma-derived cfDNA,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455793,cfDNA_sepsis_23_250ng_rep1,"cfDNA, sepsis",sample type: cfDNA | disease state: Sepsis | gender: NA | age: 34,GPL21145,Plasma-derived cfDNA,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455794,cfDNA_sepsis_23_250ng_rep2,"cfDNA, sepsis",sample type: cfDNA | disease state: Sepsis | gender: NA | age: 98,GPL21145,Plasma-derived cfDNA,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455795,cfDNA_sepsis_23_50ng,"cfDNA, sepsis, 50 ng DNA used",sample type: cfDNA | disease state: Sepsis | gender: NA | age: 98,GPL21145,Plasma-derived cfDNA,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455796,cfDNA_sepsis_16,"cfDNA, sepsis",sample type: cfDNA | disease state: Sepsis | gender: NA | age: 91,GPL21145,Plasma-derived cfDNA,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455797,cfDNA_sepsis_5,"cfDNA, sepsis",sample type: cfDNA | disease state: Sepsis | gender: NA | age: 52,GPL21145,Plasma-derived cfDNA,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455798,cfDNA_sepsis_31,"cfDNA, sepsis",sample type: cfDNA | disease state: Sepsis | gender: NA | age: 61,GPL21145,Plasma-derived cfDNA,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455799,cfDNA_sepsis_20,"cfDNA, sepsis",sample type: cfDNA | disease state: Sepsis | gender: NA | age: 69,GPL21145,Plasma-derived cfDNA,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455800,cfDNA_sepsis_45,"cfDNA, sepsis",sample type: cfDNA | disease state: Sepsis | gender: NA | age: 61,GPL21145,Plasma-derived cfDNA,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455801,cfDNA_sepsis_4,"cfDNA, sepsis",sample type: cfDNA | disease state: Sepsis | gender: NA | age: 76,GPL21145,Plasma-derived cfDNA,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455802,cfDNA_sepsis_18,"cfDNA, sepsis",sample type: cfDNA | disease state: Sepsis | gender: NA | age: 76,GPL21145,Plasma-derived cfDNA,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455803,cfDNA_sepsis_55,"cfDNA, sepsis",sample type: cfDNA | disease state: Sepsis | gender: NA | age: 52,GPL21145,Plasma-derived cfDNA,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455804,cfDNA_sepsis_49,"cfDNA, sepsis",sample type: cfDNA | disease state: Sepsis | gender: NA | age: 74,GPL21145,Plasma-derived cfDNA,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455805,cfDNA_sepsis_34,"cfDNA, sepsis",sample type: cfDNA | disease state: Sepsis | gender: NA | age: 86,GPL21145,Plasma-derived cfDNA,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455806,vascular_endothelial_cells_rep1,vascular endothelial cells,sample type: Vascular endothelial cells | disease state: Normal,GPL21145,Unknown,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455807,cfDNA_healthy_individual_1,"cfDNA, normal",sample type: cfDNA | disease state: Normal | gender: Male | age: 48,GPL21145,Plasma-derived cfDNA,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455808,cfDNA_colon_cancer_806,"cfDNA, colon adenocarcinoma",sample type: cfDNA | disease state: Colon adenocarcinoma | gender: Male | age: 87,GPL21145,Plasma-derived cfDNA,Cancer,VERIFIED_FROM_GEO_METADATA,GSE122126
+GSM3455809,cfDNA_colon_cancer_684,"cfDNA, colon adenocarcinoma",sample type: cfDNA | disease state: Colon adenocarcinoma | gender: Female | age: 36,GPL21145,Plasma-derived cfDNA,Cancer,VERIFIED_FROM_GEO_METADATA,GSE122126
+GSM3455810,cfDNA_colon_cancer_806_50ng,"cfDNA, colon adenocarcinoma, 50 ng DNA used",sample type: cfDNA | disease state: Colon adenocarcinoma | gender: Male | age: 87,GPL21145,Plasma-derived cfDNA,Cancer,VERIFIED_FROM_GEO_METADATA,GSE122126
+GSM3455811,cfDNA_lung_cancer_1,"cfDNA, lung carcinoma",sample type: cfDNA | disease state: Non-small-cell lung carcinoma | gender: Female | age: 86,GPL21145,Plasma-derived cfDNA,Cancer,VERIFIED_FROM_GEO_METADATA,GSE122126
+GSM3455812,cfDNA_pancreatic_islet_recipient_151_1_pre,"cfDNA, pancreatic islet transplant recipient, pre-transplant",sample type: cfDNA | disease state: Pancreatic islet transplant recipient | gender: NA | age: NA,GPL21145,Plasma-derived cfDNA,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455813,cfDNA_pancreatic_islet_recipient_151_1_1hr_post,"cfDNA, pancreatic islet transplant recipient, 1 hour post-transplant",sample type: cfDNA | disease state: Pancreatic islet transplant recipient | gender: NA | age: NA,GPL21145,Plasma-derived cfDNA,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455814,cfDNA_pancreatic_islet_recipient_151_1_2hr_post,"cfDNA, pancreatic islet transplant recipient, 2 hours post-transplant",sample type: cfDNA | disease state: Pancreatic islet transplant recipient | gender: NA | age: NA,GPL21145,Plasma-derived cfDNA,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455815,cfDNA_pancreatic_islet_recipient_151_2_pre,"cfDNA, pancreatic islet transplant recipient, pre-transplant",sample type: cfDNA | disease state: Pancreatic islet transplant recipient | gender: NA | age: NA,GPL21145,Plasma-derived cfDNA,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455816,cfDNA_pancreatic_islet_recipient_151_2_1hr_post,"cfDNA, pancreatic islet transplant recipient, 1 hour post-transplant",sample type: cfDNA | disease state: Pancreatic islet transplant recipient | gender: NA | age: NA,GPL21145,Plasma-derived cfDNA,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455817,cfDNA_pancreatic_islet_recipient_151_2_2hr_post,"cfDNA, pancreatic islet transplant recipient, 2 hours post-transplant",sample type: cfDNA | disease state: Pancreatic islet transplant recipient | gender: NA | age: NA,GPL21145,Plasma-derived cfDNA,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455818,cfDNA_pancreatic_islet_recipient_144_2_pre,"cfDNA, pancreatic islet transplant recipient, pre-transplant",sample type: cfDNA | disease state: Pancreatic islet transplant recipient | gender: NA | age: NA,GPL21145,Plasma-derived cfDNA,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455819,cfDNA_pancreatic_islet_recipient_144_2_1hr_post,"cfDNA, pancreatic islet transplant recipient, 1 hour post-transplant",sample type: cfDNA | disease state: Pancreatic islet transplant recipient | gender: NA | age: NA,GPL21145,Plasma-derived cfDNA,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455820,cfDNA_pancreatic_islet_recipient_144_2_2hr_post,"cfDNA, pancreatic islet transplant recipient, 2 hours post-transplant",sample type: cfDNA | disease state: Pancreatic islet transplant recipient | gender: NA | age: NA,GPL21145,Plasma-derived cfDNA,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455821,pancreatic_beta_cells_rep4,pancreatic beta cells,sample type: Pancreatic beta cells | disease state: Normal | gender: Female | age: 73,GPL21145,Unknown,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455822,vascular_endothelial_cells_rep2,vascular endothelial cells,sample type: Vascular endothelial cells | disease state: Normal,GPL21145,Unknown,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455823,lung_epithelial_cells_rep2,lung epithelial cells,sample type: Lung epithelial cells | disease state: Normal | gender: Male | age: 68,GPL21145,Unknown,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455824,lung_epithelial_cells_rep1,lung epithelial cells,sample type: Lung epithelial cells | disease state: Normal | gender: Male | age: 81,GPL21145,Unknown,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455825,hepatocytes_rep2,hepatocytes,sample type: Hepatocytes | disease state: Normal | gender: Female | age: 17,GPL21145,Unknown,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455826,pancreatic_duct_cells_rep2,pancreatic duct cells,sample type: Pancreatic duct cells | disease state: Normal | gender: Male | age: 37,GPL21145,Unknown,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455827,pancreatic_acinar_cells_rep2,pancreatic acinar cells,sample type: Pancreatic acinar cells | disease state: Normal | gender: Male | age: 37,GPL21145,Unknown,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455828,pancreatic_duct_cells_rep3,pancreatic duct cells,sample type: Pancreatic duct cells | disease state: Normal | gender: Female | age: 65,GPL21145,Unknown,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455829,pancreatic_acinar_cells_rep3,pancreatic acinar cells,sample type: Pancreatic acinar cells | disease state: Normal | gender: Female | age: 65,GPL21145,Unknown,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455830,cfDNA_CUP_1302,"cfDNA, CUP",sample type: cfDNA | disease state: Cancer of Unkown Primary | gender: Female | age: 78,GPL21145,Plasma-derived cfDNA,Cancer,VERIFIED_FROM_GEO_METADATA,GSE122126
+GSM3455831,cfDNA_CUP_1149,"cfDNA, CUP",sample type: cfDNA | disease state: Cancer of Unkown Primary | gender: Male | age: 70,GPL21145,Plasma-derived cfDNA,Cancer,VERIFIED_FROM_GEO_METADATA,GSE122126
+GSM3455832,cfDNA_CUP_1322,"cfDNA, CUP",sample type: cfDNA | disease state: Cancer of Unkown Primary | gender: Male | age: 83,GPL21145,Plasma-derived cfDNA,Cancer,VERIFIED_FROM_GEO_METADATA,GSE122126
+GSM3455833,hepatocytes_rep3,hepatocytes,sample type: Hepatocytes | disease state: Normal | gender: Male | age: 24,GPL21145,Unknown,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455834,cortical_neurons_rep2,cortical neurons,sample type: Cortical neurons | disease state: Normal | gender: Male | age: 19,GPL21145,Unknown,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455835,cortical_neurons_rep3,cortical neurons,sample type: Cortical neurons | disease state: Normal | gender: Male | age: 38,GPL21145,Unknown,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455836,cfDNA_CUP_1936_1994,"cfDNA, CUP",sample type: cfDNA | disease state: Cancer of Unkown Primary | gender: Female | age: 59,GPL21145,Plasma-derived cfDNA,Cancer,VERIFIED_FROM_GEO_METADATA,GSE122126
+GSM3455837,cfDNA_mix_5,"cfDNA, in vitro mix",sample type: cfDNA In vitro mix | disease state: Mix,GPL21145,Plasma-derived cfDNA,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455838,cfDNA_mix_6,"cfDNA, in vitro mix",sample type: cfDNA In vitro mix | disease state: Mix,GPL21145,Plasma-derived cfDNA,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455839,cfDNA_mix_7,"cfDNA, in vitro mix",sample type: cfDNA In vitro mix | disease state: Mix,GPL21145,Plasma-derived cfDNA,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455840,cfDNA_healthy_individual_2,"cfDNA, normal",sample type: cfDNA | disease state: Normal | gender: Male | age: 50,GPL21145,Plasma-derived cfDNA,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455841,cfDNA_lung_cancer_1478,"cfDNA, lung carcinoma",sample type: cfDNA | disease state: Non-small-cell lung carcinoma | gender: Male | age: 62,GPL21145,Plasma-derived cfDNA,Cancer,VERIFIED_FROM_GEO_METADATA,GSE122126
+GSM3455842,cfDNA_colon_cancer_2010,"cfDNA, colon adenocarcinoma",sample type: cfDNA | disease state: Colon adenocarcinoma | gender: Female | age: 75,GPL21145,Plasma-derived cfDNA,Cancer,VERIFIED_FROM_GEO_METADATA,GSE122126
+GSM3455843,cfDNA_breast_cancer_1040,"cfDNA, breast adenocarcinoma",sample type: cfDNA | disease state: Breast adenocarcinoma | gender: Female | age: 70,GPL21145,Plasma-derived cfDNA,Cancer,VERIFIED_FROM_GEO_METADATA,GSE122126
+GSM3455844,cfDNA_breast_cancer_1711,"cfDNA, breast adenocarcinoma",sample type: cfDNA | disease state: Breast adenocarcinoma | gender: Female | age: 65,GPL21145,Plasma-derived cfDNA,Cancer,VERIFIED_FROM_GEO_METADATA,GSE122126
+GSM3455845,cfDNA_mix_1,"cfDNA, in vitro mix",sample type: cfDNA In vitro mix | disease state: Mix,GPL21145,Plasma-derived cfDNA,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455846,cfDNA_healthy_individual_3,"cfDNA, normal",sample type: cfDNA | disease state: Normal | gender: Female | age: 61,GPL21145,Plasma-derived cfDNA,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455847,cfDNA_mix_3,"cfDNA, in vitro mix",sample type: cfDNA In vitro mix | disease state: Mix,GPL21145,Plasma-derived cfDNA,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455848,cfDNA_healthy_individual_4,"cfDNA, normal",sample type: cfDNA | disease state: Normal | gender: Male | age: 42,GPL21145,Plasma-derived cfDNA,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455849,cfDNA_breast_cancer_1438,"cfDNA, breast adenocarcinoma",sample type: cfDNA | disease state: Breast adenocarcinoma | gender: Female | age: 42,GPL21145,Plasma-derived cfDNA,Cancer,VERIFIED_FROM_GEO_METADATA,GSE122126
+GSM3455850,cfDNA_lung_cancer_2244,"cfDNA, lung carcinoma",sample type: cfDNA | disease state: Small-cell lung carcinoma | gender: Female | age: 62,GPL21145,Plasma-derived cfDNA,Cancer,VERIFIED_FROM_GEO_METADATA,GSE122126
+GSM3455851,cfDNA_lung_cancer_1433,"cfDNA, lung carcinoma",sample type: cfDNA | disease state: Non-small-cell lung carcinoma | gender: Male | age: 60,GPL21145,Plasma-derived cfDNA,Cancer,VERIFIED_FROM_GEO_METADATA,GSE122126
+GSM3455852,colon_epithelial_cells_rep1,colon epithelial cells,sample type: Colon epithelial cells | disease state: Normal | gender: Male | age: 55,GPL21145,Unknown,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455853,in_vitro_mix_9,in vitro mix of genomic DNA,sample type: In vitro mix | disease state: Mix,GPL21145,Unknown,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455854,in_vitro_mix_10,in vitro mix of genomic DNA,sample type: In vitro mix | disease state: Mix,GPL21145,Unknown,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455855,in_vitro_mix_11,in vitro mix of genomic DNA,sample type: In vitro mix | disease state: Mix,GPL21145,Unknown,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455856,in_vitro_mix_12,in vitro mix of genomic DNA,sample type: In vitro mix | disease state: Mix,GPL21145,Unknown,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455857,in_vitro_mix_13,in vitro mix of genomic DNA,sample type: In vitro mix | disease state: Mix,GPL21145,Unknown,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455858,in_vitro_mix_14,in vitro mix of genomic DNA,sample type: In vitro mix | disease state: Mix,GPL21145,Unknown,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455859,in_vitro_mix_17,in vitro mix of genomic DNA,sample type: In vitro mix | disease state: Mix,GPL21145,Unknown,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455860,in_vitro_mix_16,in vitro mix of genomic DNA,sample type: In vitro mix | disease state: Mix,GPL21145,Unknown,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455861,in_vitro_mix_15,in vitro mix of genomic DNA,sample type: In vitro mix | disease state: Mix,GPL21145,Unknown,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455862,leukocytes_1,leukocytes,sample type: Leukocytes | disease state: Normal | gender: Male | age: 50,GPL21145,Peripheral blood leukocyte DNA,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455863,colon_epithelial_cells_rep2,colon epithelial cells,sample type: Colon epithelial cells | disease state: Normal | gender: Female | age: 80,GPL21145,Unknown,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455864,colon_epithelial_cells_rep3,colon epithelial cells,sample type: Colon epithelial cells | disease state: Normal | gender: Male | age: 51,GPL21145,Unknown,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM3455865,lung_epithelial_cells_rep3,lung epithelial cells,sample type: Lung epithelial cells | disease state: Normal | gender: Male | age: 68,GPL21145,Unknown,Unverified,REQUIRES_MANUAL_REVIEW,GSE122126
+GSM7427236,RRBS data from noncancer adipose tissue [GTEX-111FC-0226-SM-L3735],adipose tissue,tissue: adipose tissue,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427237,RRBS data from noncancer vagina tissue [GTEX-113JC-1926-SM-L36ZH],vagina,tissue: vagina,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427238,RRBS data from noncancer skin tissue [GTEX-113JC-2326-SM-L36YH],skin,tissue: skin,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427239,RRBS data from noncancer small intestine tissue [GTEX-11DXX-1626-SM-L36WE],small intestine,tissue: small intestine,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427240,RRBS data from noncancer esophagus tissue [GTEX-11DYG-1326-SM-L373A],esophagus,tissue: esophagus,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427241,RRBS data from noncancer esophagus tissue [GTEX-11EQ9-0826-SM-L372R],esophagus,tissue: esophagus,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427242,RRBS data from noncancer skin tissue [GTEX-11EQ9-2426-SM-L371P],skin,tissue: skin,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427243,RRBS data from noncancer kidney tissue [GTEX-11GS4-2326-SM-L3721],kidney,tissue: kidney,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427244,RRBS data from noncancer salivary gland tissue [GTEX-11P81-2026-SM-L36V6],salivary gland,tissue: salivary gland,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427245,RRBS data from noncancer adipose tissue [GTEX-11P82-0326-SM-L371L],adipose tissue,tissue: adipose tissue,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427246,RRBS data from noncancer small intestine tissue [GTEX-11P82-0826-SM-L36WV],small intestine,tissue: small intestine,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427247,RRBS data from noncancer prostate tissue [GTEX-11TUW-2126-SM-L36VF],prostate,tissue: prostate,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427248,RRBS data from noncancer esophagus tissue [GTEX-11ZUS-0926-SM-L371B],esophagus,tissue: esophagus,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427249,RRBS data from noncancer skin tissue [GTEX-12WSD-0626-SM-L36YN],skin,tissue: skin,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427250,RRBS data from noncancer esophagus tissue [GTEX-12WSD-1826-SM-L36XT],esophagus,tissue: esophagus,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427251,RRBS data from noncancer breast tissue [GTEX-12WSM-1726-SM-L36YO],breast,tissue: breast,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427252,RRBS data from noncancer nerve tissue [GTEX-12ZZX-0426-SM-L36ZM],nerve,tissue: nerve,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427253,RRBS data from noncancer vagina tissue [GTEX-12ZZX-1926-SM-L36YP],vagina,tissue: vagina,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427254,RRBS data from noncancer pituitary tissue [GTEX-12ZZX-3026-SM-L36W6],pituitary,tissue: pituitary,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427255,RRBS data from noncancer pancreas tissue [GTEX-13FLV-0626-SM-L3739],pancreas,tissue: pancreas,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427256,RRBS data from noncancer testis tissue [GTEX-13OVH-0726-SM-L36YQ],testis,tissue: testis,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427257,RRBS data from noncancer muscle tissue [GTEX-13OVJ-0226-SM-L36ZA],muscle,tissue: muscle,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427258,RRBS data from noncancer skin tissue [GTEX-13OVJ-0826-SM-L36YI],skin,tissue: skin,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427259,RRBS data from noncancer adrenal gland tissue [GTEX-13OW6-1726-SM-L36YC],adrenal gland,tissue: adrenal gland,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427260,RRBS data from noncancer kidney tissue [GTEX-13OW6-1826-SM-L36ZO],kidney,tissue: kidney,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427261,RRBS data from noncancer blood vessel tissue [GTEX-148VJ-0426-SM-L36Z3],blood vessel,tissue: blood vessel,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427262,RRBS data from noncancer heart tissue [GTEX-148VJ-1426-SM-L36ZI],heart,tissue: heart,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427263,RRBS data from noncancer heart tissue [GTEX-148VJ-1526-SM-L371V],heart,tissue: heart,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427264,RRBS data from noncancer blood vessel tissue [GTEX-14C39-0126-SM-L3747],blood vessel,tissue: blood vessel,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427265,RRBS data from noncancer heart tissue [GTEX-14JG1-0826-SM-L36ZF],heart,tissue: heart,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427266,RRBS data from noncancer blood vessel tissue [GTEX-14PJM-1026-SM-L36ZW],blood vessel,tissue: blood vessel,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427267,RRBS data from noncancer spleen tissue [GTEX-14PK6-0526-SM-L36WS],spleen,tissue: spleen,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427268,RRBS data from noncancer esophagus tissue [GTEX-15DCD-1726-SM-L372F],esophagus,tissue: esophagus,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427269,RRBS data from noncancer adipose tissue [GTEX-15DYW-1526-SM-L36YT],adipose tissue,tissue: adipose tissue,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427270,RRBS data from noncancer small intestine tissue [GTEX-15DZA-0826-SM-L36XP],small intestine,tissue: small intestine,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427271,RRBS data from noncancer blood vessel tissue [GTEX-15ER7-1426-SM-L3714],blood vessel,tissue: blood vessel,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427272,RRBS data from noncancer spleen tissue [GTEX-15ER7-1526-SM-L36VK],spleen,tissue: spleen,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427273,RRBS data from noncancer ovary tissue [GTEX-15ER7-2326-SM-L36WC],ovary,tissue: ovary,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427274,RRBS data from noncancer esophagus tissue [GTEX-15SHU-1626-SM-L372P],esophagus,tissue: esophagus,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427275,RRBS data from noncancer breast tissue [GTEX-17MF6-0326-SM-L36Z1],breast,tissue: breast,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427276,RRBS data from noncancer ovary tissue [GTEX-183WM-1926-SM-L36VX],ovary,tissue: ovary,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427277,RRBS data from noncancer vagina tissue [GTEX-183WM-2126-SM-L36Z7],vagina,tissue: vagina,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427278,RRBS data from noncancer adrenal gland tissue [GTEX-1BAJH-2626-SM-L36Y6],adrenal gland,tissue: adrenal gland,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427279,RRBS data from noncancer adipose tissue [GTEX-1C4CL-0426-SM-L36YW],adipose tissue,tissue: adipose tissue,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427280,RRBS data from noncancer blood vessel tissue [GTEX-S33H-2426-SM-L36XU],blood vessel,tissue: blood vessel,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427281,RRBS data from noncancer bladder tissue [GTEX-S4UY-0926-SM-L36WZ],bladder,tissue: bladder,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427282,RRBS data from noncancer pituitary tissue [GTEX-T2IS-3126-SM-L36WL],pituitary,tissue: pituitary,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427283,RRBS data from noncancer blood vessel tissue [GTEX-T5JC-0326-SM-L3748],blood vessel,tissue: blood vessel,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427284,RRBS data from noncancer adipose tissue [GTEX-T5JC-0526-SM-L36YB],adipose tissue,tissue: adipose tissue,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427285,RRBS data from noncancer muscle tissue [GTEX-T5JW-1826-SM-L36ZD],muscle,tissue: muscle,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427286,RRBS data from noncancer cervix uteri tissue [GTEX-TSE9-2726-SM-L372Q],cervix uteri,tissue: cervix uteri,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427287,RRBS data from noncancer blood vessel tissue [GTEX-U3ZH-0426-SM-L371U],blood vessel,tissue: blood vessel,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427288,RRBS data from noncancer heart tissue [GTEX-U8XE-0926-SM-L36ZY],heart,tissue: heart,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427289,RRBS data from noncancer testis tissue [GTEX-WZTO-0326-SM-L36X9],testis,tissue: testis,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427290,RRBS data from noncancer prostate tissue [GTEX-WZTO-0926-SM-L36WF],prostate,tissue: prostate,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427291,RRBS data from noncancer spleen tissue [GTEX-X585-1826-SM-L36VR],spleen,tissue: spleen,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427292,RRBS data from noncancer heart tissue [GTEX-XPT6-0126-SM-L36ZX],heart,tissue: heart,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427293,RRBS data from noncancer adipose tissue [GTEX-XQ3S-2426-SM-L36ZV],adipose tissue,tissue: adipose tissue,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427294,RRBS data from noncancer prostate tissue [GTEX-XQ3S-2526-SM-L36VQ],prostate,tissue: prostate,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427295,RRBS data from noncancer nerve tissue [GTEX-Y111-0526-SM-L36YF],nerve,tissue: nerve,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427296,RRBS data from noncancer esophagus tissue [GTEX-Y111-1826-SM-L371R],esophagus,tissue: esophagus,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427297,RRBS data from noncancer esophagus tissue [GTEX-ZYT6-1126-SM-L36YK],esophagus,tissue: esophagus,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427298,RRBS data from noncancer nerve tissue [GTEX-ZYT6-1426-SM-L36ZK],nerve,tissue: nerve,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427299,RRBS data from noncancer spleen tissue [GTEX-111CU-0426-SM-L36WP],spleen,tissue: spleen,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427300,RRBS data from noncancer small intestine tissue [GTEX-1122O-1326-SM-L36XG],small intestine,tissue: small intestine,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427301,RRBS data from noncancer testis tissue [GTEX-117XS-2026-SM-L3731],testis,tissue: testis,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427302,RRBS data from noncancer pituitary tissue [GTEX-11DXY-3026-SM-L36X3],pituitary,tissue: pituitary,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427303,RRBS data from noncancer pituitary tissue [GTEX-11EMC-3126-SM-L36Y3],pituitary,tissue: pituitary,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427304,RRBS data from noncancer esophagus tissue [GTEX-11EQ9-0726-SM-L3711],esophagus,tissue: esophagus,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427305,RRBS data from noncancer vagina tissue [GTEX-11GSP-2226-SM-L373E],vagina,tissue: vagina,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427306,RRBS data from noncancer small intestine tissue [GTEX-11I78-1126-SM-L36WY],small intestine,tissue: small intestine,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427307,RRBS data from noncancer salivary gland tissue [GTEX-11NV4-1926-SM-L36V8],salivary gland,tissue: salivary gland,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427308,RRBS data from noncancer esophagus tissue [GTEX-11P81-1026-SM-L3737],esophagus,tissue: esophagus,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427309,RRBS data from noncancer prostate tissue [GTEX-11P82-1126-SM-L36YX],prostate,tissue: prostate,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427310,RRBS data from noncancer breast tissue [GTEX-11P82-1326-SM-L36ZB],breast,tissue: breast,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427311,RRBS data from noncancer muscle tissue [GTEX-11TT1-2326-SM-L3722],muscle,tissue: muscle,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427312,RRBS data from noncancer esophagus tissue [GTEX-11TUW-1226-SM-L373Z],esophagus,tissue: esophagus,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427313,RRBS data from noncancer prostate tissue [GTEX-11WQK-2726-SM-L3728],prostate,tissue: prostate,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427314,RRBS data from noncancer heart tissue [GTEX-11ZUS-0326-SM-L3756],heart,tissue: heart,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427315,RRBS data from noncancer blood vessel tissue [GTEX-12126-0726-SM-L36ZJ],blood vessel,tissue: blood vessel,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427316,RRBS data from noncancer heart tissue [GTEX-12584-0926-SM-L373B],heart,tissue: heart,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427317,RRBS data from noncancer adipose tissue [GTEX-12584-2126-SM-L374P],adipose tissue,tissue: adipose tissue,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427318,RRBS data from noncancer adrenal gland tissue [GTEX-12WSD-2126-SM-L36Z2],adrenal gland,tissue: adrenal gland,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427319,RRBS data from noncancer ovary tissue [GTEX-12WSD-2726-SM-L36WM],ovary,tissue: ovary,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427320,RRBS data from noncancer salivary gland tissue [GTEX-12WSN-2226-SM-L3741],salivary gland,tissue: salivary gland,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427321,RRBS data from noncancer heart tissue [GTEX-13112-0426-SM-L372N],heart,tissue: heart,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427322,RRBS data from noncancer adipose tissue [GTEX-13112-2726-SM-L3745],adipose tissue,tissue: adipose tissue,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427323,RRBS data from noncancer vagina tissue [GTEX-131YS-2426-SM-L3729],vagina,tissue: vagina,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427324,RRBS data from noncancer nerve tissue [GTEX-133LE-2126-SM-L36ZN],nerve,tissue: nerve,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427325,RRBS data from noncancer breast tissue [GTEX-13FTY-2226-SM-L36Z9],breast,tissue: breast,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427326,RRBS data from noncancer kidney tissue [GTEX-13NYB-1726-SM-L3734],kidney,tissue: kidney,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427327,RRBS data from noncancer kidney tissue [GTEX-13O1R-2526-SM-L372G],kidney,tissue: kidney,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427328,RRBS data from noncancer esophagus tissue [GTEX-13OVJ-1226-SM-L371D],esophagus,tissue: esophagus,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427329,RRBS data from noncancer ovary tissue [GTEX-13OVJ-2426-SM-L36WN],ovary,tissue: ovary,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427330,RRBS data from noncancer blood vessel tissue [GTEX-13OW6-1526-SM-L374I],blood vessel,tissue: blood vessel,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427331,RRBS data from noncancer muscle tissue [GTEX-13SLW-0326-SM-L372J],muscle,tissue: muscle,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427332,RRBS data from noncancer heart tissue [GTEX-13SLW-0826-SM-L371M],heart,tissue: heart,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427333,RRBS data from noncancer skin tissue [GTEX-148VJ-0626-SM-L373X],skin,tissue: skin,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427334,RRBS data from noncancer esophagus tissue [GTEX-14E7W-1926-SM-L3758],esophagus,tissue: esophagus,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427335,RRBS data from noncancer blood vessel tissue [GTEX-14H4A-0526-SM-L374E],blood vessel,tissue: blood vessel,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427336,RRBS data from noncancer adrenal gland tissue [GTEX-14JG6-0126-SM-L371W],adrenal gland,tissue: adrenal gland,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427337,RRBS data from noncancer vagina tissue [GTEX-14JG6-0726-SM-L373I],vagina,tissue: vagina,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427338,RRBS data from noncancer small intestine tissue [GTEX-14PK6-1626-SM-L36XO],small intestine,tissue: small intestine,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427339,RRBS data from noncancer adipose tissue [GTEX-15DZA-0626-SM-L374F],adipose tissue,tissue: adipose tissue,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427340,RRBS data from noncancer esophagus tissue [GTEX-15ER7-2226-SM-L373D],esophagus,tissue: esophagus,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427341,RRBS data from noncancer spleen tissue [GTEX-15RIF-0526-SM-L36W8],spleen,tissue: spleen,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427342,RRBS data from noncancer blood vessel tissue [GTEX-16YQH-0826-SM-L374B],blood vessel,tissue: blood vessel,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427343,RRBS data from noncancer skin tissue [GTEX-17EVQ-0126-SM-L36Z8],skin,tissue: skin,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427344,RRBS data from noncancer breast tissue [GTEX-17EVQ-0426-SM-L373P],breast,tissue: breast,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427345,RRBS data from noncancer nerve tissue [GTEX-17EVQ-1026-SM-L36ZQ],nerve,tissue: nerve,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427346,RRBS data from noncancer vagina tissue [GTEX-18A7A-2826-SM-L372M],vagina,tissue: vagina,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427347,RRBS data from noncancer heart tissue [GTEX-S33H-0526-SM-L372D],heart,tissue: heart,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427348,RRBS data from noncancer esophagus tissue [GTEX-T2IS-0826-SM-L3716],esophagus,tissue: esophagus,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427349,RRBS data from noncancer ovary tissue [GTEX-T2IS-2026-SM-L36WJ],ovary,tissue: ovary,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427350,RRBS data from noncancer uterus tissue [GTEX-T2IS-2226-SM-L36WR],uterus,tissue: uterus,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427351,RRBS data from noncancer blood vessel tissue [GTEX-T5JC-0226-SM-L3717],blood vessel,tissue: blood vessel,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427352,RRBS data from noncancer cervix uteri tissue [GTEX-T5JW-0726-SM-L36UR],cervix uteri,tissue: cervix uteri,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427353,RRBS data from noncancer fallopian tube tissue [GTEX-T6MO-1026-SM-L36XH],fallopian tube,tissue: fallopian tube,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427354,RRBS data from noncancer blood vessel tissue [GTEX-U3ZN-0526-SM-L374Y],blood vessel,tissue: blood vessel,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427355,RRBS data from noncancer bladder tissue [GTEX-U3ZN-1226-SM-L36XL],bladder,tissue: bladder,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427356,RRBS data from noncancer nerve tissue [GTEX-WHSE-1026-SM-L36ZS],nerve,tissue: nerve,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427357,RRBS data from noncancer blood vessel tissue [GTEX-WZTO-1126-SM-L373F],blood vessel,tissue: blood vessel,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427358,RRBS data from noncancer heart tissue [GTEX-YFC4-0426-SM-L372T],heart,tissue: heart,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427359,RRBS data from noncancer spleen tissue [GTEX-ZTTD-1726-SM-L36VT],spleen,tissue: spleen,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427360,RRBS data from noncancer kidney tissue [GTEX-ZYT6-2226-SM-L373K],kidney,tissue: kidney,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427361,RRBS data from noncancer skin tissue [GTEX-ZYT6-2326-SM-L372E],skin,tissue: skin,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427362,RRBS data from noncancer blood vessel tissue [GTEX-1128S-0326-SM-L3769],blood vessel,tissue: blood vessel,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427363,RRBS data from noncancer esophagus tissue [GTEX-11DXY-1426-SM-L3762],esophagus,tissue: esophagus,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427364,RRBS data from noncancer pituitary tissue [GTEX-11DYG-3126-SM-L372U],pituitary,tissue: pituitary,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427365,RRBS data from noncancer uterus tissue [GTEX-11EM3-1926-SM-L36XE],uterus,tissue: uterus,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427366,RRBS data from noncancer uterus tissue [GTEX-11EMC-1826-SM-L36XF],uterus,tissue: uterus,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427367,RRBS data from noncancer salivary gland tissue [GTEX-11EMC-2526-SM-L375M],salivary gland,tissue: salivary gland,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427368,RRBS data from noncancer adrenal gland tissue [GTEX-11EQ9-0126-SM-L372A],adrenal gland,tissue: adrenal gland,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427369,RRBS data from noncancer spleen tissue [GTEX-11EQ9-0426-SM-L36XK],spleen,tissue: spleen,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427370,RRBS data from noncancer prostate tissue [GTEX-11EQ9-1726-SM-L373C],prostate,tissue: prostate,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427371,RRBS data from noncancer breast tissue [GTEX-11EQ9-1826-SM-L374V],breast,tissue: breast,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427372,RRBS data from noncancer esophagus tissue [GTEX-11GS4-1426-SM-L374S],esophagus,tissue: esophagus,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427373,RRBS data from noncancer breast tissue [GTEX-11GS4-2126-SM-L3751],breast,tissue: breast,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427374,RRBS data from noncancer blood vessel tissue [GTEX-11GSP-1126-SM-L375R],blood vessel,tissue: blood vessel,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427375,RRBS data from noncancer heart tissue [GTEX-11GSP-1226-SM-L3768],heart,tissue: heart,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427376,RRBS data from noncancer skin tissue [GTEX-11GSP-2326-SM-L375E],skin,tissue: skin,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427377,RRBS data from noncancer muscle tissue [GTEX-11NV4-0326-SM-L374N],muscle,tissue: muscle,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427378,RRBS data from noncancer esophagus tissue [GTEX-11P82-0526-SM-L375U],esophagus,tissue: esophagus,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427379,RRBS data from noncancer skin tissue [GTEX-11ZUS-2626-SM-L375V],skin,tissue: skin,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427380,RRBS data from noncancer ovary tissue [GTEX-11ZVC-1426-SM-L36XC],ovary,tissue: ovary,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427381,RRBS data from noncancer heart tissue [GTEX-1212Z-0626-SM-L375X],heart,tissue: heart,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427382,RRBS data from noncancer esophagus tissue [GTEX-12WSD-1926-SM-L375S],esophagus,tissue: esophagus,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427383,RRBS data from noncancer adipose tissue [GTEX-12ZZX-0226-SM-L374M],adipose tissue,tissue: adipose tissue,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427384,RRBS data from noncancer nerve tissue [GTEX-132NY-0526-SM-L3761],nerve,tissue: nerve,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427385,RRBS data from noncancer adrenal gland tissue [GTEX-132NY-2226-SM-L372O],adrenal gland,tissue: adrenal gland,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427386,RRBS data from noncancer esophagus tissue [GTEX-13OVJ-1426-SM-L375A],esophagus,tissue: esophagus,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427387,RRBS data from noncancer esophagus tissue [GTEX-13OVL-1926-SM-L374J],esophagus,tissue: esophagus,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427388,RRBS data from noncancer adipose tissue [GTEX-13OW6-2426-SM-L36Y7],adipose tissue,tissue: adipose tissue,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427389,RRBS data from noncancer nerve tissue [GTEX-13S7M-0426-SM-L375Y],nerve,tissue: nerve,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427390,RRBS data from noncancer breast tissue [GTEX-13SLX-2326-SM-L3754],breast,tissue: breast,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427391,RRBS data from noncancer heart tissue [GTEX-13VXT-1126-SM-L374X],heart,tissue: heart,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427392,RRBS data from noncancer thyroid tissue [GTEX-145MH-0426-SM-L373M],thyroid,tissue: thyroid,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427393,RRBS data from noncancer nerve tissue [GTEX-145MH-1426-SM-L375B],nerve,tissue: nerve,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427394,RRBS data from noncancer testis tissue [GTEX-145MH-2326-SM-L3752],testis,tissue: testis,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427395,RRBS data from noncancer pituitary tissue [GTEX-145MH-3126-SM-L372B],pituitary,tissue: pituitary,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427396,RRBS data from noncancer adipose tissue [GTEX-14BMV-1626-SM-L375L],adipose tissue,tissue: adipose tissue,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427397,RRBS data from noncancer skin tissue [GTEX-14C39-1726-SM-L375J],skin,tissue: skin,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427398,RRBS data from noncancer heart tissue [GTEX-14E7W-1226-SM-L3753],heart,tissue: heart,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427399,RRBS data from noncancer ovary tissue [GTEX-14JG6-0626-SM-L36X4],ovary,tissue: ovary,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427400,RRBS data from noncancer small intestine tissue [GTEX-14PJN-0826-SM-L371Q],small intestine,tissue: small intestine,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427401,RRBS data from noncancer spleen tissue [GTEX-15CHQ-1226-SM-L3718],spleen,tissue: spleen,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427402,RRBS data from noncancer esophagus tissue [GTEX-15D1Q-1526-SM-L375P],esophagus,tissue: esophagus,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427403,RRBS data from noncancer vagina tissue [GTEX-15UF6-2126-SM-L371T],vagina,tissue: vagina,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427404,RRBS data from noncancer blood vessel tissue [GTEX-17EVQ-1126-SM-L374U],blood vessel,tissue: blood vessel,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427405,RRBS data from noncancer muscle tissue [GTEX-17EVQ-1226-SM-L374G],muscle,tissue: muscle,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427406,RRBS data from noncancer pituitary tissue [GTEX-17EVQ-2926-SM-L371J],pituitary,tissue: pituitary,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427407,RRBS data from noncancer blood vessel tissue [GTEX-17F9Y-1426-SM-L3764],blood vessel,tissue: blood vessel,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427408,RRBS data from noncancer vagina tissue [GTEX-17F9Y-2326-SM-L374A],vagina,tissue: vagina,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427409,RRBS data from noncancer blood vessel tissue [GTEX-17HII-1126-SM-L375N],blood vessel,tissue: blood vessel,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427410,RRBS data from noncancer blood vessel tissue [GTEX-18A7A-0526-SM-L374T],blood vessel,tissue: blood vessel,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427411,RRBS data from noncancer kidney tissue [GTEX-1BAJH-1826-SM-L373Y],kidney,tissue: kidney,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427412,RRBS data from noncancer small intestine tissue [GTEX-1BAJH-2526-SM-L371N],small intestine,tissue: small intestine,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427413,RRBS data from noncancer esophagus tissue [GTEX-1EWIQ-1526-SM-L3743],esophagus,tissue: esophagus,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427414,RRBS data from noncancer cervix uteri tissue [GTEX-S32W-1526-SM-L373U],cervix uteri,tissue: cervix uteri,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427415,RRBS data from noncancer cervix uteri tissue [GTEX-S32W-1626-SM-L3763],cervix uteri,tissue: cervix uteri,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427416,RRBS data from noncancer bladder tissue [GTEX-SE5C-1026-SM-L3765],bladder,tissue: bladder,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427417,RRBS data from noncancer kidney tissue [GTEX-T5JC-1526-SM-L36VS],kidney,tissue: kidney,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427418,RRBS data from noncancer adipose tissue [GTEX-TKQ1-1126-SM-L375D],adipose tissue,tissue: adipose tissue,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427419,RRBS data from noncancer heart tissue [GTEX-U3ZN-1426-SM-L375C],heart,tissue: heart,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427420,RRBS data from noncancer heart tissue [GTEX-WZTO-1226-SM-L375T],heart,tissue: heart,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427421,RRBS data from noncancer adipose tissue [GTEX-Y111-0226-SM-L3746],adipose tissue,tissue: adipose tissue,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427422,RRBS data from noncancer breast tissue [GTEX-YFC4-1426-SM-L373T],breast,tissue: breast,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427423,RRBS data from noncancer vagina tissue [GTEX-YFC4-2926-SM-L374R],vagina,tissue: vagina,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427424,RRBS data from noncancer pancreas tissue [GTEX-ZAB4-1726-SM-L373V],pancreas,tissue: pancreas,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427425,RRBS data from noncancer muscle tissue [GTEX-ZWKS-0326-SM-L375I],muscle,tissue: muscle,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427426,RRBS data from noncancer blood vessel tissue [GTEX-ZYT6-1526-SM-L375F],blood vessel,tissue: blood vessel,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427427,RRBS data from noncancer nerve tissue [GTEX-111FC-0526-SM-L36U8],nerve,tissue: nerve,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427428,RRBS data from noncancer adipose tissue [GTEX-11EMC-2826-SM-L36Y4],adipose tissue,tissue: adipose tissue,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427429,RRBS data from noncancer small intestine tissue [GTEX-11EQ9-1326-SM-L36VN],small intestine,tissue: small intestine,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427430,RRBS data from noncancer heart tissue [GTEX-11GS4-0426-SM-L36YA],heart,tissue: heart,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427431,RRBS data from noncancer muscle tissue [GTEX-11GSP-2726-SM-L36Y1],muscle,tissue: muscle,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427432,RRBS data from noncancer esophagus tissue [GTEX-11NUK-1326-SM-L36VB],esophagus,tissue: esophagus,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427433,RRBS data from noncancer esophagus gast junc tissue [GTEX-11P82-0426-SM-L36YY],esophagus gast junc,tissue: esophagus gast junc,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427434,RRBS data from noncancer esophagus muscularis tissue [GTEX-11P82-0626-SM-L3715],esophagus muscularis,tissue: esophagus muscularis,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427435,RRBS data from noncancer heart tissue [GTEX-11TUW-1026-SM-L36UF],heart,tissue: heart,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427436,RRBS data from noncancer blood vessel tissue [GTEX-11UD2-0826-SM-L36ZL],blood vessel,tissue: blood vessel,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427437,RRBS data from noncancer salivary gland tissue [GTEX-11WQK-2926-SM-L36U9],salivary gland,tissue: salivary gland,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427438,RRBS data from noncancer spleen tissue [GTEX-12WSD-1726-SM-L36UK],spleen,tissue: spleen,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427439,RRBS data from noncancer muscle tissue [GTEX-1313W-0526-SM-L36Z6],muscle,tissue: muscle,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427440,RRBS data from noncancer heart tissue [GTEX-1313W-1426-SM-L36YV],heart,tissue: heart,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427441,RRBS data from noncancer heart tissue [GTEX-131XH-0226-SM-L36YM],heart,tissue: heart,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427442,RRBS data from noncancer prostate tissue [GTEX-132NY-2826-SM-L36UM],prostate,tissue: prostate,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427443,RRBS data from noncancer adipose tissue [GTEX-139D8-1626-SM-L36V1],adipose tissue,tissue: adipose tissue,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427444,RRBS data from noncancer ovary tissue [GTEX-139D8-2426-SM-L36VW],ovary,tissue: ovary,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427445,RRBS data from noncancer esophagus tissue [GTEX-13NYB-0826-SM-L36YS],esophagus,tissue: esophagus,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427446,RRBS data from noncancer adipose tissue [GTEX-13OVJ-0326-SM-L36Y5],adipose tissue,tissue: adipose tissue,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427447,RRBS data from noncancer kidney tissue [GTEX-13OVL-1826-SM-L36UB],kidney,tissue: kidney,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427448,RRBS data from noncancer blood vessel tissue [GTEX-13OW8-1626-SM-L36UA],blood vessel,tissue: blood vessel,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427449,RRBS data from noncancer blood vessel tissue [GTEX-13PLJ-0526-SM-L371C],blood vessel,tissue: blood vessel,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427450,RRBS data from noncancer breast tissue [GTEX-13SLW-2526-SM-L36UE],breast,tissue: breast,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427451,RRBS data from noncancer blood vessel tissue [GTEX-13X6J-1326-SM-L36YZ],blood vessel,tissue: blood vessel,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427452,RRBS data from noncancer skin tissue [GTEX-145MH-2826-SM-L36UO],skin,tissue: skin,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427453,RRBS data from noncancer small intestine tissue [GTEX-148VJ-2226-SM-L36V9],small intestine,tissue: small intestine,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427454,RRBS data from noncancer kidney tissue [GTEX-14C39-2126-SM-L36VG],kidney,tissue: kidney,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427455,RRBS data from noncancer heart atrial tissue [GTEX-14E7W-1126-SM-L36YR],heart atrial,tissue: heart atrial,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427456,RRBS data from noncancer vagina tissue [GTEX-14PJM-2926-SM-L36Y8],vagina,tissue: vagina,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427457,RRBS data from noncancer pancreas tissue [GTEX-15ER7-1326-SM-L36WW],pancreas,tissue: pancreas,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427458,RRBS data from noncancer breast tissue [GTEX-15ER7-1626-SM-L36VY],breast,tissue: breast,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427459,RRBS data from noncancer vagina tissue [GTEX-15ER7-2526-SM-L36VI],vagina,tissue: vagina,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427460,RRBS data from noncancer spleen tissue [GTEX-16XZY-0126-SM-L36U7],spleen,tissue: spleen,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427461,RRBS data from noncancer pituitary tissue [GTEX-16YQH-3126-SM-L36VP],pituitary,tissue: pituitary,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427462,RRBS data from noncancer adipose tissue [GTEX-1BAJH-0426-SM-L36XS],adipose tissue,tissue: adipose tissue,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427463,RRBS data from noncancer heart tissue [GTEX-1E1VI-1426-SM-L36YG],heart,tissue: heart,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427464,RRBS data from noncancer nerve tissue [GTEX-1EWIQ-0426-SM-L36XX],nerve,tissue: nerve,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427465,RRBS data from noncancer esophagus tissue [GTEX-S33H-0826-SM-L36VM],esophagus,tissue: esophagus,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427466,RRBS data from noncancer cervix uteri endocervix tissue [GTEX-S341-1326-SM-L36WA],cervix uteri endocervix,tissue: cervix uteri endocervix,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427467,RRBS data from noncancer bladder tissue [GTEX-SNOS-0526-SM-L36UQ],bladder,tissue: bladder,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427468,RRBS data from noncancer vagina tissue [GTEX-T2IS-1926-SM-L36WT],vagina,tissue: vagina,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427469,RRBS data from noncancer breast tissue [GTEX-T5JC-2126-SM-L36YE],breast,tissue: breast,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427470,RRBS data from noncancer blood vessel coronary tissue [GTEX-U3ZN-0426-SM-L36U5],blood vessel coronary,tissue: blood vessel coronary,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427471,RRBS data from noncancer vagina tissue [GTEX-U3ZN-0926-SM-L36UI],vagina,tissue: vagina,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427472,RRBS data from noncancer nerve tissue [GTEX-U8XE-0526-SM-L36XZ],nerve,tissue: nerve,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427473,RRBS data from noncancer esophagus tissue [GTEX-U8XE-1326-SM-L36V2],esophagus,tissue: esophagus,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427474,RRBS data from noncancer testis tissue [GTEX-WK11-0326-SM-L36WX],testis,tissue: testis,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427475,RRBS data from noncancer pituitary tissue [GTEX-WZTO-3026-SM-L36W3],pituitary,tissue: pituitary,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427476,RRBS data from noncancer adrenal gland tissue [GTEX-XQ3S-1726-SM-L36XA],adrenal gland,tissue: adrenal gland,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427477,RRBS data from noncancer blood vessel tissue [GTEX-XUZC-0626-SM-L3733],blood vessel,tissue: blood vessel,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427478,RRBS data from noncancer skin exposed tissue [GTEX-Y111-0126-SM-L36V5],skin exposed,tissue: skin exposed,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427479,RRBS data from noncancer esophagus muscularis tissue [GTEX-Y111-1726-SM-L36Z4],esophagus muscularis,tissue: esophagus muscularis,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427480,RRBS data from noncancer uterus tissue [GTEX-YFC4-2826-SM-L36VD],uterus,tissue: uterus,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427481,RRBS data from noncancer skin tissue [GTEX-ZVTK-0226-SM-L36YD],skin,tissue: skin,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427482,RRBS data from noncancer thyroid tissue [GTEX-ZVZQ-0626-SM-L36UY],thyroid,tissue: thyroid,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427483,RRBS data from noncancer colon tissue [GTEX-117XS-2226-SM-L36NV],colon,tissue: colon,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427484,RRBS data from noncancer liver tissue [GTEX-11DXY-0526-SM-L372W],liver,tissue: liver,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427485,RRBS data from noncancer stom tissue [GTEX-11EM3-1026-SM-L36VA],stom,tissue: stom,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427486,RRBS data from noncancer colon tissue [GTEX-11EM3-1626-SM-L371G],colon,tissue: colon,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427487,RRBS data from noncancer lung tissue [GTEX-11EQ9-0226-SM-L36RD],lung,tissue: lung,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427488,RRBS data from noncancer liver tissue [GTEX-11EQ9-0526-SM-L373L],liver,tissue: liver,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427489,RRBS data from noncancer stom tissue [GTEX-11EQ9-1226-SM-L36OE],stom,tissue: stom,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427490,RRBS data from noncancer liver tissue [GTEX-11NUK-1226-SM-L36UG],liver,tissue: liver,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427491,RRBS data from noncancer colon tissue [GTEX-11P7K-1826-SM-L36ZZ],colon,tissue: colon,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427492,RRBS data from noncancer stom tissue [GTEX-11P82-0726-SM-L3755],stom,tissue: stom,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427493,RRBS data from noncancer colon tissue [GTEX-11P82-1026-SM-L3744],colon,tissue: colon,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427494,RRBS data from noncancer colon tissue [GTEX-11TT1-0926-SM-L36PA],colon,tissue: colon,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427495,RRBS data from noncancer liver tissue [GTEX-11TT1-1726-SM-L3712],liver,tissue: liver,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427496,RRBS data from noncancer lung tissue [GTEX-11ZUS-0126-SM-L36VV],lung,tissue: lung,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427497,RRBS data from noncancer liver tissue [GTEX-11ZUS-2526-SM-L371K],liver,tissue: liver,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427498,RRBS data from noncancer liver tissue [GTEX-11ZVC-0726-SM-L36UW],liver,tissue: liver,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427499,RRBS data from noncancer lung tissue [GTEX-12WSD-0826-SM-L374Z],lung,tissue: lung,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427500,RRBS data from noncancer liver tissue [GTEX-12WSD-1426-SM-L372H],liver,tissue: liver,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427501,RRBS data from noncancer lung tissue [GTEX-12WSE-0826-SM-L36O1],lung,tissue: lung,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427502,RRBS data from noncancer colon tissue [GTEX-12ZZZ-2426-SM-L371S],colon,tissue: colon,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427503,RRBS data from noncancer lung tissue [GTEX-132NY-1226-SM-L372I],lung,tissue: lung,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427504,RRBS data from noncancer colon tissue [GTEX-132NY-2726-SM-L374L],colon,tissue: colon,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427505,RRBS data from noncancer stom tissue [GTEX-139D8-2326-SM-L372Z],stom,tissue: stom,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427506,RRBS data from noncancer colon tissue [GTEX-139D8-2926-SM-L36UL],colon,tissue: colon,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427507,RRBS data from noncancer liver tissue [GTEX-13OVJ-1026-SM-L36R6],liver,tissue: liver,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427508,RRBS data from noncancer colon tissue [GTEX-13OVJ-1826-SM-L371X],colon,tissue: colon,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427509,RRBS data from noncancer colon tissue [GTEX-13OW6-2126-SM-L36T4],colon,tissue: colon,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427510,RRBS data from noncancer lung tissue [GTEX-13SLW-1226-SM-L371Y],lung,tissue: lung,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427511,RRBS data from noncancer colon tissue [GTEX-13SLW-2826-SM-L373O],colon,tissue: colon,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427512,RRBS data from noncancer lung tissue [GTEX-145MH-0626-SM-L36P9],lung,tissue: lung,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427513,RRBS data from noncancer colon tissue [GTEX-145MH-2726-SM-L373J],colon,tissue: colon,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427514,RRBS data from noncancer stom tissue [GTEX-145MN-1326-SM-L36UX],stom,tissue: stom,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427515,RRBS data from noncancer colon tissue [GTEX-147GR-2726-SM-L36VO],colon,tissue: colon,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427516,RRBS data from noncancer colon tissue [GTEX-14BIN-3026-SM-L36UJ],colon,tissue: colon,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427517,RRBS data from noncancer stom tissue [GTEX-14BMV-2226-SM-L36RX],stom,tissue: stom,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427518,RRBS data from noncancer colon tissue [GTEX-14BMV-2426-SM-L36NA],colon,tissue: colon,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427519,RRBS data from noncancer colon tissue [GTEX-14C39-1926-SM-L36W5],colon,tissue: colon,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427520,RRBS data from noncancer colon tissue [GTEX-14E6E-1526-SM-L36RT],colon,tissue: colon,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427521,RRBS data from noncancer lung tissue [GTEX-14E7W-1326-SM-L36OP],lung,tissue: lung,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427522,RRBS data from noncancer colon tissue [GTEX-14ICL-1226-SM-L36TL],colon,tissue: colon,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427523,RRBS data from noncancer colon tissue [GTEX-14JG6-1726-SM-L375H],colon,tissue: colon,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427524,RRBS data from noncancer colon tissue [GTEX-14PK6-1726-SM-L36XI],colon,tissue: colon,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427525,RRBS data from noncancer lung tissue [GTEX-15ER7-0926-SM-L36WB],lung,tissue: lung,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427526,RRBS data from noncancer colon tissue [GTEX-15ER7-2826-SM-L36Z5],colon,tissue: colon,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427527,RRBS data from noncancer stom tissue [GTEX-15G19-1526-SM-L36V3],stom,tissue: stom,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427528,RRBS data from noncancer colon tissue [GTEX-15RJE-2226-SM-L36UD],colon,tissue: colon,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427529,RRBS data from noncancer colon tissue [GTEX-15SHU-2526-SM-L36QG],colon,tissue: colon,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427530,RRBS data from noncancer colon tissue [GTEX-15UF6-2726-SM-L3742],colon,tissue: colon,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427531,RRBS data from noncancer lung tissue [GTEX-17EVQ-1526-SM-L36NU],lung,tissue: lung,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427532,RRBS data from noncancer colon tissue [GTEX-17EVQ-1826-SM-L36PT],colon,tissue: colon,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427533,RRBS data from noncancer liver tissue [GTEX-17F96-1226-SM-L3767],liver,tissue: liver,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427534,RRBS data from noncancer stom tissue [GTEX-17HII-2426-SM-L36UT],stom,tissue: stom,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427535,RRBS data from noncancer stom tissue [GTEX-17MF6-2126-SM-L373R],stom,tissue: stom,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427536,RRBS data from noncancer colon tissue [GTEX-17MF6-2426-SM-L375G],colon,tissue: colon,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427537,RRBS data from noncancer colon tissue [GTEX-183WM-2526-SM-L3723],colon,tissue: colon,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427538,RRBS data from noncancer stom tissue [GTEX-18A7A-2726-SM-L36PN],stom,tissue: stom,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427539,RRBS data from noncancer stom tissue [GTEX-1A8G6-1426-SM-L36S9],stom,tissue: stom,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427540,RRBS data from noncancer colon tissue [GTEX-1BAJH-2326-SM-L36TR],colon,tissue: colon,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427541,RRBS data from noncancer liver tissue [GTEX-O5YT-0826-SM-L374D],liver,tissue: liver,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427542,RRBS data from noncancer lung tissue [GTEX-RNOR-0726-SM-L36SP],lung,tissue: lung,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427543,RRBS data from noncancer lung tissue [GTEX-RWSA-1126-SM-L375O],lung,tissue: lung,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427544,RRBS data from noncancer lung tissue [GTEX-T5JC-0826-SM-L36WU],lung,tissue: lung,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427545,RRBS data from noncancer stom tissue [GTEX-T5JC-1926-SM-L36O4],stom,tissue: stom,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427546,RRBS data from noncancer lung tissue [GTEX-WZTO-0426-SM-L36WD],lung,tissue: lung,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427547,RRBS data from noncancer stom tissue [GTEX-WZTO-2126-SM-L36X8],stom,tissue: stom,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427548,RRBS data from noncancer lung tissue [GTEX-Y111-1026-SM-L36RM],lung,tissue: lung,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427549,RRBS data from noncancer lung tissue [GTEX-YFC4-1126-SM-L3766],lung,tissue: lung,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427550,RRBS data from noncancer liver tissue [GTEX-YFC4-1526-SM-L36P4],liver,tissue: liver,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427551,RRBS data from noncancer colon tissue [GTEX-ZAB4-2426-SM-L3713],colon,tissue: colon,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427552,RRBS data from noncancer stom tissue [GTEX-ZVT3-2126-SM-L36QF],stom,tissue: stom,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427553,RRBS data from noncancer liver tissue [GTEX-ZYT6-0626-SM-L36OT],liver,tissue: liver,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427554,RRBS data from noncancer thyroid tissue [GTEX-111FC-1026-SM-L36N8],thyroid,tissue: thyroid,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427555,RRBS data from noncancer spleen tissue [GTEX-111FC-1326-SM-L36PD],spleen,tissue: spleen,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427556,RRBS data from noncancer testis tissue [GTEX-111FC-1926-SM-L36PB],testis,tissue: testis,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427557,RRBS data from noncancer small intestine tissue [GTEX-111YS-1426-SM-L36OH],small intestine,tissue: small intestine,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427558,RRBS data from noncancer uterus tissue [GTEX-113JC-2226-SM-L36OI],uterus,tissue: uterus,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427559,RRBS data from noncancer small intestine tissue [GTEX-1192X-2526-SM-L36PQ],small intestine,tissue: small intestine,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427560,RRBS data from noncancer adrenal gland tissue [GTEX-11DXY-1626-SM-L36Q6],adrenal gland,tissue: adrenal gland,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427561,RRBS data from noncancer thyroid tissue [GTEX-11EQ9-0626-SM-L36PZ],thyroid,tissue: thyroid,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427562,RRBS data from noncancer pancreas tissue [GTEX-11EQ9-1026-SM-L36PX],pancreas,tissue: pancreas,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427563,RRBS data from noncancer salivary gland tissue [GTEX-11EQ9-2026-SM-L36NO],salivary gland,tissue: salivary gland,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427564,RRBS data from noncancer ovary tissue [GTEX-11GSP-0226-SM-L36OR],ovary,tissue: ovary,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427565,RRBS data from noncancer uterus tissue [GTEX-11P81-1626-SM-L36OS],uterus,tissue: uterus,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427566,RRBS data from noncancer testis tissue [GTEX-11P82-1526-SM-L36NM],testis,tissue: testis,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427567,RRBS data from noncancer uterus tissue [GTEX-11ZTS-2326-SM-L36QS],uterus,tissue: uterus,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427568,RRBS data from noncancer prostate tissue [GTEX-11ZUS-2126-SM-L36NS],prostate,tissue: prostate,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427569,RRBS data from noncancer testis tissue [GTEX-11ZUS-2726-SM-L36OK],testis,tissue: testis,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427570,RRBS data from noncancer pancreas tissue [GTEX-12WSD-1626-SM-L36OY],pancreas,tissue: pancreas,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427571,RRBS data from noncancer spleen tissue [GTEX-12WSK-0126-SM-L36OW],spleen,tissue: spleen,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427572,RRBS data from noncancer skin tissue [GTEX-12ZZX-2426-SM-L36QW],skin,tissue: skin,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427573,RRBS data from noncancer ovary tissue [GTEX-1313W-2726-SM-L36NE],ovary,tissue: ovary,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427574,RRBS data from noncancer uterus tissue [GTEX-1313W-2826-SM-L36PP],uterus,tissue: uterus,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427575,RRBS data from noncancer pancreas tissue [GTEX-13FTX-1226-SM-L36OG],pancreas,tissue: pancreas,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427576,RRBS data from noncancer pancreas tissue [GTEX-13O1R-1826-SM-L36PE],pancreas,tissue: pancreas,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427577,RRBS data from noncancer skin tissue [GTEX-13OVJ-0126-SM-L36O5],skin,tissue: skin,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427578,RRBS data from noncancer thyroid tissue [GTEX-13OVJ-0626-SM-L36NW],thyroid,tissue: thyroid,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427579,RRBS data from noncancer salivary gland tissue [GTEX-13OVK-1826-SM-L36PF],salivary gland,tissue: salivary gland,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427580,RRBS data from noncancer adrenal gland tissue [GTEX-13OW7-2726-SM-L36ND],adrenal gland,tissue: adrenal gland,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427581,RRBS data from noncancer pancreas tissue [GTEX-13SLX-1326-SM-L36QX],pancreas,tissue: pancreas,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427582,RRBS data from noncancer adrenal gland tissue [GTEX-147F4-2526-SM-L36NY],adrenal gland,tissue: adrenal gland,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427583,RRBS data from noncancer esophagus tissue [GTEX-148VJ-1026-SM-L36PJ],esophagus,tissue: esophagus,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427584,RRBS data from noncancer spleen tissue [GTEX-14BMU-0426-SM-L36OL],spleen,tissue: spleen,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427585,RRBS data from noncancer vagina tissue [GTEX-14BMU-1926-SM-L36NB],vagina,tissue: vagina,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427586,RRBS data from noncancer testis tissue [GTEX-14E7W-0726-SM-L36QY],testis,tissue: testis,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427587,RRBS data from noncancer thyroid tissue [GTEX-14E7W-0926-SM-L36QT],thyroid,tissue: thyroid,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427588,RRBS data from noncancer skin tissue [GTEX-14JG1-1526-SM-L36OD],skin,tissue: skin,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427589,RRBS data from noncancer spleen tissue [GTEX-15DYW-1426-SM-L36OA],spleen,tissue: spleen,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427590,RRBS data from noncancer esophagus tissue [GTEX-15ER7-2126-SM-L36NC],esophagus,tissue: esophagus,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427591,RRBS data from noncancer uterus tissue [GTEX-15ER7-2426-SM-L36N9],uterus,tissue: uterus,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427592,RRBS data from noncancer vagina tissue [GTEX-15SHU-2926-SM-L36PK],vagina,tissue: vagina,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427593,RRBS data from noncancer skin tissue [GTEX-16YQH-0126-SM-L36OO],skin,tissue: skin,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427594,RRBS data from noncancer esophagus tissue [GTEX-17EVQ-1926-SM-L36OF],esophagus,tissue: esophagus,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427595,RRBS data from noncancer pancreas tissue [GTEX-17MF6-1426-SM-L36Q1],pancreas,tissue: pancreas,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427596,RRBS data from noncancer salivary gland tissue [GTEX-17MFQ-1626-SM-L36QN],salivary gland,tissue: salivary gland,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427597,RRBS data from noncancer fallopian tube tissue [GTEX-OHPK-2326-SM-L36QV],fallopian tube,tissue: fallopian tube,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427598,RRBS data from noncancer thyroid tissue [GTEX-RWSA-0826-SM-L36OU],thyroid,tissue: thyroid,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427599,RRBS data from noncancer testis tissue [GTEX-RWSA-2426-SM-L36QK],testis,tissue: testis,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427600,RRBS data from noncancer fallopian tube tissue [GTEX-S32W-1326-SM-L36Q3],fallopian tube,tissue: fallopian tube,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427601,RRBS data from noncancer adrenal gland tissue [GTEX-S33H-1326-SM-L36O6],adrenal gland,tissue: adrenal gland,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427602,RRBS data from noncancer prostate tissue [GTEX-S33H-1826-SM-L36QQ],prostate,tissue: prostate,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427603,RRBS data from noncancer fallopian tube tissue [GTEX-S341-0826-SM-L36P3],fallopian tube,tissue: fallopian tube,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427604,RRBS data from noncancer cervix uteri tissue [GTEX-S341-1126-SM-L36O8],cervix uteri,tissue: cervix uteri,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427605,RRBS data from noncancer bladder tissue [GTEX-S4Q7-0926-SM-L36QE],bladder,tissue: bladder,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427606,RRBS data from noncancer cervix uteri tissue [GTEX-S4UY-1426-SM-L36O9],cervix uteri,tissue: cervix uteri,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427607,RRBS data from noncancer fallopian tube tissue [GTEX-SE5C-0926-SM-L36PH],fallopian tube,tissue: fallopian tube,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427608,RRBS data from noncancer skin tissue [GTEX-T5JC-0426-SM-L36QR],skin,tissue: skin,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427609,RRBS data from noncancer cervix uteri tissue [GTEX-TML8-0726-SM-L36Q7],cervix uteri,tissue: cervix uteri,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427610,RRBS data from noncancer breast tissue [GTEX-U3ZN-1926-SM-L36QA],breast,tissue: breast,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427611,RRBS data from noncancer heart tissue [GTEX-VJWN-1026-SM-L36OJ],heart,tissue: heart,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427612,RRBS data from noncancer skin tissue [GTEX-WZTO-0126-SM-L36P8],skin,tissue: skin,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427613,RRBS data from noncancer muscle tissue [GTEX-WZTO-0826-SM-L36OB],muscle,tissue: muscle,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427614,RRBS data from noncancer nerve tissue [GTEX-WZTO-1026-SM-L36QL],nerve,tissue: nerve,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427615,RRBS data from noncancer esophagus musc tissue [GTEX-WZTO-1526-SM-L36OZ],esophagus musc,tissue: esophagus musc,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427616,RRBS data from noncancer esophagus gast junc tissue [GTEX-WZTO-1726-SM-L36Q4],esophagus gast junc,tissue: esophagus gast junc,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427617,RRBS data from noncancer skin tissue [GTEX-XQ3S-1426-SM-L36PL],skin,tissue: skin,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427618,RRBS data from noncancer skin tissue [GTEX-Y111-0626-SM-L36Q9],skin,tissue: skin,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427619,RRBS data from noncancer small intestine tissue [GTEX-Y111-2226-SM-L36NJ],small intestine,tissue: small intestine,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427620,RRBS data from noncancer testis tissue [GTEX-Z93S-1726-SM-L36OQ],testis,tissue: testis,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427621,RRBS data from noncancer salivary gland tissue [GTEX-ZA64-1726-SM-L36QU],salivary gland,tissue: salivary gland,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427622,RRBS data from noncancer kidney tissue [GTEX-ZC5H-1726-SM-L36NL],kidney,tissue: kidney,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427623,RRBS data from noncancer salivary gland tissue [GTEX-ZP4G-1926-SM-L36PY],salivary gland,tissue: salivary gland,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427624,RRBS data from noncancer adrenal gland tissue [GTEX-ZUA1-1926-SM-L36QH],adrenal gland,tissue: adrenal gland,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427625,RRBS data from noncancer testis tissue [GTEX-ZUA1-2726-SM-L36NH],testis,tissue: testis,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427626,RRBS data from noncancer testis tissue [GTEX-ZYT6-2726-SM-L36QD],testis,tissue: testis,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427627,RRBS data from noncancer prostate tissue [GTEX-111FC-2026-SM-L36SI],prostate,tissue: prostate,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427628,RRBS data from noncancer pituitary tissue [GTEX-113JC-2826-SM-L36S3],pituitary,tissue: pituitary,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427629,RRBS data from noncancer adrenal gland tissue [GTEX-11EM3-0326-SM-L36TH],adrenal gland,tissue: adrenal gland,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427630,RRBS data from noncancer ovary tissue [GTEX-11EM3-1726-SM-L36RR],ovary,tissue: ovary,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427631,RRBS data from noncancer ovary tissue [GTEX-11EMC-1726-SM-L36TF],ovary,tissue: ovary,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427632,RRBS data from noncancer breast tissue [GTEX-11EMC-2026-SM-L36R1],breast,tissue: breast,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427633,RRBS data from noncancer esophagus tissue [GTEX-11EQ9-0926-SM-L36TI],esophagus,tissue: esophagus,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427634,RRBS data from noncancer testis tissue [GTEX-11EQ9-1926-SM-L36RF],testis,tissue: testis,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427635,RRBS data from noncancer pancreas tissue [GTEX-11GSP-0426-SM-L36TQ],pancreas,tissue: pancreas,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427636,RRBS data from noncancer spleen tissue [GTEX-11P7K-0426-SM-L36SJ],spleen,tissue: spleen,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427637,RRBS data from noncancer adipose tissue [GTEX-11P7K-0826-SM-L36T9],adipose tissue,tissue: adipose tissue,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427638,RRBS data from noncancer spleen tissue [GTEX-11P81-1326-SM-L36TX],spleen,tissue: spleen,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427639,RRBS data from noncancer salivary gland tissue [GTEX-11TUW-2426-SM-L36R5],salivary gland,tissue: salivary gland,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427640,RRBS data from noncancer ovary tissue [GTEX-11VI4-1026-SM-L36RC],ovary,tissue: ovary,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427641,RRBS data from noncancer small intestine tissue [GTEX-11VI4-1626-SM-L36SC],small intestine,tissue: small intestine,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427642,RRBS data from noncancer small intestine tissue [GTEX-11XUK-1426-SM-L36R4],small intestine,tissue: small intestine,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427643,RRBS data from noncancer pituitary tissue [GTEX-11ZUS-3026-SM-L36RE],pituitary,tissue: pituitary,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427644,RRBS data from noncancer skin tissue [GTEX-12126-0826-SM-L36TS],skin,tissue: skin,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427645,RRBS data from noncancer blood vessel tissue [GTEX-12C56-0226-SM-L36TJ],blood vessel,tissue: blood vessel,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427646,RRBS data from noncancer uterus tissue [GTEX-12WSD-2826-SM-L36S4],uterus,tissue: uterus,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427647,RRBS data from noncancer thyroid tissue [GTEX-12WSE-1226-SM-L36RB],thyroid,tissue: thyroid,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427648,RRBS data from noncancer spleen tissue [GTEX-12WSN-0126-SM-L36R9],spleen,tissue: spleen,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427649,RRBS data from noncancer esophagus tissue [GTEX-12ZZX-1326-SM-L36TM],esophagus,tissue: esophagus,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427650,RRBS data from noncancer ovary tissue [GTEX-12ZZX-2026-SM-L36S7],ovary,tissue: ovary,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427651,RRBS data from noncancer uterus tissue [GTEX-12ZZX-2126-SM-L36RI],uterus,tissue: uterus,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427652,RRBS data from noncancer kidney tissue [GTEX-13112-2126-SM-L36S6],kidney,tissue: kidney,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427653,RRBS data from noncancer salivary gland tissue [GTEX-131XH-2626-SM-L36TE],salivary gland,tissue: salivary gland,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427654,RRBS data from noncancer pituitary tissue [GTEX-13OVJ-2626-SM-L36TP],pituitary,tissue: pituitary,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427655,RRBS data from noncancer salivary gland tissue [GTEX-13OVL-2926-SM-L36RU],salivary gland,tissue: salivary gland,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427656,RRBS data from noncancer breast tissue [GTEX-145MF-2226-SM-L36SS],breast,tissue: breast,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427657,RRBS data from noncancer kidney tissue [GTEX-145MN-0326-SM-L36RL],kidney,tissue: kidney,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427658,RRBS data from noncancer thyroid tissue [GTEX-148VJ-0726-SM-L36RO],thyroid,tissue: thyroid,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427659,RRBS data from noncancer pituitary tissue [GTEX-148VJ-2926-SM-L36RV],pituitary,tissue: pituitary,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427660,RRBS data from noncancer prostate tissue [GTEX-14ABY-0726-SM-L36TG],prostate,tissue: prostate,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427661,RRBS data from noncancer pancreas tissue [GTEX-14C39-1026-SM-L36R8],pancreas,tissue: pancreas,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427662,RRBS data from noncancer small intestine tissue [GTEX-14C39-1826-SM-L36RN],small intestine,tissue: small intestine,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427663,RRBS data from noncancer pituitary tissue [GTEX-14E7W-3126-SM-L36SB],pituitary,tissue: pituitary,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427664,RRBS data from noncancer pancreas tissue [GTEX-14PJM-2126-SM-L36RH],pancreas,tissue: pancreas,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427665,RRBS data from noncancer kidney tissue [GTEX-15DYW-2026-SM-L36R7],kidney,tissue: kidney,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427666,RRBS data from noncancer adipose tissue [GTEX-15ER7-1026-SM-L36U2],adipose tissue,tissue: adipose tissue,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427667,RRBS data from noncancer adrenal gland tissue [GTEX-15ER7-1126-SM-L36SG],adrenal gland,tissue: adrenal gland,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427668,RRBS data from noncancer pituitary tissue [GTEX-15ER7-3226-SM-L36RZ],pituitary,tissue: pituitary,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427669,RRBS data from noncancer blood vessel tissue [GTEX-15RJ7-0526-SM-L36SW],blood vessel,tissue: blood vessel,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427670,RRBS data from noncancer esophagus tissue [GTEX-15SHU-1526-SM-L36TA],esophagus,tissue: esophagus,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427671,RRBS data from noncancer adipose tissue [GTEX-15SHU-2326-SM-L36T3],adipose tissue,tissue: adipose tissue,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427672,RRBS data from noncancer ovary tissue [GTEX-15UF6-2026-SM-L36RA],ovary,tissue: ovary,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427673,RRBS data from noncancer esophagus gast junc tissue [GTEX-17EVQ-1726-SM-L36SM],esophagus gast junc,tissue: esophagus gast junc,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427674,RRBS data from noncancer spleen tissue [GTEX-17F96-1426-SM-L36RY],spleen,tissue: spleen,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427675,RRBS data from noncancer adipose tissue [GTEX-183FY-0326-SM-L36T7],adipose tissue,tissue: adipose tissue,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427676,RRBS data from noncancer salivary gland tissue [GTEX-1AMEY-1126-SM-L36RJ],salivary gland,tissue: salivary gland,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427677,RRBS data from noncancer prostate tissue [GTEX-RWSA-2026-SM-L36ST],prostate,tissue: prostate,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427678,RRBS data from noncancer bladder tissue [GTEX-S32W-1126-SM-L36TD],bladder,tissue: bladder,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427679,RRBS data from noncancer pancreas tissue [GTEX-S33H-1226-SM-L36S8],pancreas,tissue: pancreas,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427680,RRBS data from noncancer fallopian tube tissue [GTEX-T5JW-0326-SM-L36RS],fallopian tube,tissue: fallopian tube,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427681,RRBS data from noncancer cervix uteri tissue [GTEX-T6MO-1426-SM-L36SD],cervix uteri,tissue: cervix uteri,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427682,RRBS data from noncancer uterus tissue [GTEX-TMMY-2226-SM-L36RG],uterus,tissue: uterus,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427683,RRBS data from noncancer cervix uteri tissue [GTEX-TSE9-2826-SM-L36SR],cervix uteri,tissue: cervix uteri,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427684,RRBS data from noncancer cervix uteri tissue [GTEX-U3ZN-1626-SM-L36TV],cervix uteri,tissue: cervix uteri,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427685,RRBS data from noncancer skin tissue [GTEX-U8XE-0226-SM-L36SO],skin,tissue: skin,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427686,RRBS data from noncancer pancreas tissue [GTEX-U8XE-2026-SM-L36R2],pancreas,tissue: pancreas,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427687,RRBS data from noncancer esophagus tissue [GTEX-WHSE-1426-SM-L36SQ],esophagus,tissue: esophagus,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427688,RRBS data from noncancer blood vessel tissue [GTEX-XPT6-0426-SM-L36SV],blood vessel,tissue: blood vessel,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427689,RRBS data from noncancer esophagus tissue [GTEX-XQ3S-1026-SM-L36TN],esophagus,tissue: esophagus,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427690,RRBS data from noncancer testis tissue [GTEX-XQ3S-2726-SM-L36S5],testis,tissue: testis,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427691,RRBS data from noncancer esophagus tissue [GTEX-Y111-1626-SM-L36S2],esophagus,tissue: esophagus,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427692,RRBS data from noncancer thyroid tissue [GTEX-Y111-1926-SM-L36SA],thyroid,tissue: thyroid,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427693,RRBS data from noncancer esophagus tissue [GTEX-YFC4-1226-SM-L36TZ],esophagus,tissue: esophagus,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427694,RRBS data from noncancer ovary tissue [GTEX-YFC4-2726-SM-L36R3],ovary,tissue: ovary,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427695,RRBS data from noncancer prostate tissue [GTEX-ZUA1-2826-SM-L36RW],prostate,tissue: prostate,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427696,RRBS data from noncancer testis tissue [GTEX-ZVTK-0126-SM-L36S1],testis,tissue: testis,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427697,RRBS data from noncancer vagina tissue [GTEX-ZXES-0626-SM-L36RK],vagina,tissue: vagina,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427698,RRBS data from noncancer thyroid tissue [GTEX-ZYT6-0426-SM-L36QZ],thyroid,tissue: thyroid,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427699,RRBS data from noncancer esophagus tissue [GTEX-ZYT6-1226-SM-L36SN],esophagus,tissue: esophagus,GPL24676,Tumour tissue,Unverified,UNVERIFIED,GSE233417
+GSM7427700,RRBS data from noncancer WBC [WBC-RRBS-465],WBC,tissue: WBC,GPL24676,Peripheral blood leukocyte DNA,Unverified,UNVERIFIED,GSE233417
+GSM7427701,RRBS data from noncancer WBC [WBC-RRBS-466],WBC,tissue: WBC,GPL24676,Peripheral blood leukocyte DNA,Unverified,UNVERIFIED,GSE233417
+GSM7427702,RRBS data from noncancer WBC [WBC-RRBS-467],WBC,tissue: WBC,GPL24676,Peripheral blood leukocyte DNA,Unverified,UNVERIFIED,GSE233417
+GSM7427703,RRBS data from noncancer WBC [WBC-RRBS-468],WBC,tissue: WBC,GPL24676,Peripheral blood leukocyte DNA,Unverified,UNVERIFIED,GSE233417
+GSM7427704,RRBS data from noncancer WBC [WBC-RRBS-469],WBC,tissue: WBC,GPL24676,Peripheral blood leukocyte DNA,Unverified,UNVERIFIED,GSE233417
+GSM7427705,RRBS data from noncancer WBC [WBC-RRBS-470],WBC,tissue: WBC,GPL24676,Peripheral blood leukocyte DNA,Unverified,UNVERIFIED,GSE233417
+GSM7427706,RRBS data from noncancer WBC [WBC-RRBS-471],WBC,tissue: WBC,GPL24676,Peripheral blood leukocyte DNA,Unverified,UNVERIFIED,GSE233417
+GSM7427707,RRBS data from noncancer WBC [WBC-RRBS-472],WBC,tissue: WBC,GPL24676,Peripheral blood leukocyte DNA,Unverified,UNVERIFIED,GSE233417
+GSM7427708,RRBS data from noncancer WBC [WBC-RRBS-473],WBC,tissue: WBC,GPL24676,Peripheral blood leukocyte DNA,Unverified,UNVERIFIED,GSE233417
+GSM7427709,RRBS data from noncancer WBC [WBC-RRBS-474],WBC,tissue: WBC,GPL24676,Peripheral blood leukocyte DNA,Unverified,UNVERIFIED,GSE233417
+GSM7427710,RRBS data from noncancer WBC [WBC-RRBS-475],WBC,tissue: WBC,GPL24676,Peripheral blood leukocyte DNA,Unverified,UNVERIFIED,GSE233417
+GSM7427711,RRBS data from noncancer WBC [WBC-RRBS-476],WBC,tissue: WBC,GPL24676,Peripheral blood leukocyte DNA,Unverified,UNVERIFIED,GSE233417
+GSM7427712,RRBS data from noncancer WBC [WBC-RRBS-477],WBC,tissue: WBC,GPL24676,Peripheral blood leukocyte DNA,Unverified,UNVERIFIED,GSE233417
+GSM7427713,RRBS data from noncancer WBC [WBC-RRBS-478],WBC,tissue: WBC,GPL24676,Peripheral blood leukocyte DNA,Unverified,UNVERIFIED,GSE233417
+GSM7427714,RRBS data from noncancer WBC [WBC-RRBS-479],WBC,tissue: WBC,GPL24676,Peripheral blood leukocyte DNA,Unverified,UNVERIFIED,GSE233417
+GSM7427715,RRBS data from noncancer WBC [WBC-RRBS-480],WBC,tissue: WBC,GPL24676,Peripheral blood leukocyte DNA,Unverified,UNVERIFIED,GSE233417
+GSM7427716,RRBS data from noncancer WBC [WBC-RRBS-481],WBC,tissue: WBC,GPL24676,Peripheral blood leukocyte DNA,Unverified,UNVERIFIED,GSE233417
+GSM7427717,RRBS data from noncancer WBC [WBC-RRBS-482],WBC,tissue: WBC,GPL24676,Peripheral blood leukocyte DNA,Unverified,UNVERIFIED,GSE233417
+GSM7427718,RRBS data from noncancer WBC [WBC-RRBS-483],WBC,tissue: WBC,GPL24676,Peripheral blood leukocyte DNA,Unverified,UNVERIFIED,GSE233417
+GSM7427719,RRBS data from noncancer WBC [WBC-RRBS-484],WBC,tissue: WBC,GPL24676,Peripheral blood leukocyte DNA,Unverified,UNVERIFIED,GSE233417
+GSM7427720,RRBS data from noncancer WBC [WBC-RRBS-485],WBC,tissue: WBC,GPL24676,Peripheral blood leukocyte DNA,Unverified,UNVERIFIED,GSE233417
+GSM7427721,RRBS data from noncancer WBC [WBC-RRBS-486],WBC,tissue: WBC,GPL24676,Peripheral blood leukocyte DNA,Unverified,UNVERIFIED,GSE233417
+GSM7427722,RRBS data from noncancer WBC [WBC-RRBS-487],WBC,tissue: WBC,GPL24676,Peripheral blood leukocyte DNA,Unverified,UNVERIFIED,GSE233417
+GSM7427723,RRBS data from noncancer WBC [WBC-RRBS-488],WBC,tissue: WBC,GPL24676,Peripheral blood leukocyte DNA,Unverified,UNVERIFIED,GSE233417
+GSM7427724,RRBS data from noncancer WBC [WBC-RRBS-489],WBC,tissue: WBC,GPL24676,Peripheral blood leukocyte DNA,Unverified,UNVERIFIED,GSE233417
+GSM7427725,RRBS data from noncancer WBC [WBC-RRBS-490],WBC,tissue: WBC,GPL24676,Peripheral blood leukocyte DNA,Unverified,UNVERIFIED,GSE233417
+GSM7427726,RRBS data from noncancer WBC [WBC-RRBS-491],WBC,tissue: WBC,GPL24676,Peripheral blood leukocyte DNA,Unverified,UNVERIFIED,GSE233417
+GSM7427727,RRBS data from noncancer WBC [WBC-RRBS-492],WBC,tissue: WBC,GPL24676,Peripheral blood leukocyte DNA,Unverified,UNVERIFIED,GSE233417
+GSM7427728,RRBS data from noncancer WBC [WBC-RRBS-493],WBC,tissue: WBC,GPL24676,Peripheral blood leukocyte DNA,Unverified,UNVERIFIED,GSE233417
+GSM7427729,RRBS data from noncancer WBC [WBC-RRBS-494],WBC,tissue: WBC,GPL24676,Peripheral blood leukocyte DNA,Unverified,UNVERIFIED,GSE233417
+GSM7427730,RRBS data from noncancer WBC [WBC-RRBS-495],WBC,tissue: WBC,GPL24676,Peripheral blood leukocyte DNA,Unverified,UNVERIFIED,GSE233417
+GSM7427731,RRBS data from noncancer WBC [WBC-RRBS-496],WBC,tissue: WBC,GPL24676,Peripheral blood leukocyte DNA,Unverified,UNVERIFIED,GSE233417
+GSM7427734,RRBS data from noncancer WBC [WBC-RRBS-497],WBC,tissue: WBC,GPL24676,Peripheral blood leukocyte DNA,Unverified,UNVERIFIED,GSE233417
+GSM7427737,RRBS data from noncancer WBC [WBC-RRBS-498],WBC,tissue: WBC,GPL24676,Peripheral blood leukocyte DNA,Unverified,UNVERIFIED,GSE233417
+GSM7427738,RRBS data from noncancer WBC [WBC-RRBS-499],WBC,tissue: WBC,GPL24676,Peripheral blood leukocyte DNA,Unverified,UNVERIFIED,GSE233417
+GSM7427739,RRBS data from noncancer WBC [WBC-RRBS-500],WBC,tissue: WBC,GPL24676,Peripheral blood leukocyte DNA,Unverified,UNVERIFIED,GSE233417
+GSM7427740,RRBS data from noncancer WBC [WBC-RRBS-501],WBC,tissue: WBC,GPL24676,Peripheral blood leukocyte DNA,Unverified,UNVERIFIED,GSE233417
+GSM7427741,RRBS data from noncancer WBC [WBC-RRBS-502],WBC,tissue: WBC,GPL24676,Peripheral blood leukocyte DNA,Unverified,UNVERIFIED,GSE233417
+GSM7427742,RRBS data from noncancer WBC [WBC-RRBS-503],WBC,tissue: WBC,GPL24676,Peripheral blood leukocyte DNA,Unverified,UNVERIFIED,GSE233417
+GSM7427743,RRBS data from noncancer WBC [WBC-RRBS-504],WBC,tissue: WBC,GPL24676,Peripheral blood leukocyte DNA,Unverified,UNVERIFIED,GSE233417
+GSM7427744,RRBS data from noncancer WBC [WBC-RRBS-505],WBC,tissue: WBC,GPL24676,Peripheral blood leukocyte DNA,Unverified,UNVERIFIED,GSE233417
+GSM7427745,RRBS data from noncancer WBC [WBC-RRBS-506],WBC,tissue: WBC,GPL24676,Peripheral blood leukocyte DNA,Unverified,UNVERIFIED,GSE233417
+GSM7427746,RRBS data from noncancer WBC [WBC-RRBS-507],WBC,tissue: WBC,GPL24676,Peripheral blood leukocyte DNA,Unverified,UNVERIFIED,GSE233417
+GSM7427747,RRBS data from noncancer WBC [WBC-RRBS-508],WBC,tissue: WBC,GPL24676,Peripheral blood leukocyte DNA,Unverified,UNVERIFIED,GSE233417
+GSM7427748,RRBS data from noncancer WBC [WBC-RRBS-509],WBC,tissue: WBC,GPL24676,Peripheral blood leukocyte DNA,Unverified,UNVERIFIED,GSE233417
+GSM7427749,RRBS data from noncancer WBC [WBC-RRBS-510],WBC,tissue: WBC,GPL24676,Peripheral blood leukocyte DNA,Unverified,UNVERIFIED,GSE233417
+GSM7427750,RRBS data from noncancer WBC [WBC-RRBS-511],WBC,tissue: WBC,GPL24676,Peripheral blood leukocyte DNA,Unverified,UNVERIFIED,GSE233417
+GSM7427751,RRBS data from noncancer WBC [WBC-RRBS-512],WBC,tissue: WBC,GPL24676,Peripheral blood leukocyte DNA,Unverified,UNVERIFIED,GSE233417
+GSM7427752,RRBS data from noncancer WBC [WBC-RRBS-513],WBC,tissue: WBC,GPL24676,Peripheral blood leukocyte DNA,Unverified,UNVERIFIED,GSE233417
+GSM7427753,RRBS data from noncancer WBC [WBC-RRBS-514],WBC,tissue: WBC,GPL24676,Peripheral blood leukocyte DNA,Unverified,UNVERIFIED,GSE233417
+GSM7427754,RRBS data from noncancer WBC [WBC-RRBS-515],WBC,tissue: WBC,GPL24676,Peripheral blood leukocyte DNA,Unverified,UNVERIFIED,GSE233417
+GSM7427755,RRBS data from noncancer WBC [WBC-RRBS-516],WBC,tissue: WBC,GPL24676,Peripheral blood leukocyte DNA,Unverified,UNVERIFIED,GSE233417
+GSM7427756,RRBS data from noncancer WBC [WBC-RRBS-517],WBC,tissue: WBC,GPL24676,Peripheral blood leukocyte DNA,Unverified,UNVERIFIED,GSE233417
+GSM7427757,RRBS data from noncancer WBC [WBC-RRBS-518],WBC,tissue: WBC,GPL24676,Peripheral blood leukocyte DNA,Unverified,UNVERIFIED,GSE233417
+GSM7427758,RRBS data from noncancer WBC [WBC-RRBS-519],WBC,tissue: WBC,GPL24676,Peripheral blood leukocyte DNA,Unverified,UNVERIFIED,GSE233417
+GSM7427759,RRBS data from noncancer WBC [WBC-RRBS-520],WBC,tissue: WBC,GPL24676,Peripheral blood leukocyte DNA,Unverified,UNVERIFIED,GSE233417
+GSM7427760,RRBS data from noncancer WBC [WBC-RRBS-521],WBC,tissue: WBC,GPL24676,Peripheral blood leukocyte DNA,Unverified,UNVERIFIED,GSE233417

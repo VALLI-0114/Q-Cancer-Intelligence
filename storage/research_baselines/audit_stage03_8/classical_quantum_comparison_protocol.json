@@ -1,0 +1,15 @@
+{
+  "consistent_elements": [
+    "dataset",
+    "sample_ids",
+    "outer_5_fold_cv",
+    "seed=42",
+    "metrics",
+    "oof_evaluation"
+  ],
+  "models_compared": [
+    "Classical RBF SVM",
+    "Quantum Fidelity-Kernel SVM"
+  ],
+  "claim_restriction": "Do not claim quantum advantage from simulator results."
+}

@@ -1,0 +1,9 @@
+{
+  "total_samples": 48,
+  "material_counts": {
+    "Prostate cancer tissue (FFPE)": 23,
+    "Pre-neoplastic prostate tissue (FFPE)": 12,
+    "Benign prostate tissue (FFPE)": 10,
+    "Peripheral blood / whole blood": 3
+  }
+}

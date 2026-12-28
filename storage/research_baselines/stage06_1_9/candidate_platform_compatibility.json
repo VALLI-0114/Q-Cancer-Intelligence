@@ -1,0 +1,64 @@
+{
+  "platforms": [
+    {
+      "accession": "GSE122126",
+      "platforms": "GPL13534;GPL21145",
+      "gpl21145_compatible": true
+    },
+    {
+      "accession": "GSE233417",
+      "platforms": "GPL24676",
+      "gpl21145_compatible": false
+    },
+    {
+      "accession": "GSE337858",
+      "platforms": "GPL21145",
+      "gpl21145_compatible": true
+    },
+    {
+      "accession": "GSE349373",
+      "platforms": "GPL21145",
+      "gpl21145_compatible": true
+    },
+    {
+      "accession": "GSE342177",
+      "platforms": "GPL34284",
+      "gpl21145_compatible": false
+    },
+    {
+      "accession": "GSE314062",
+      "platforms": "GPL24676",
+      "gpl21145_compatible": false
+    },
+    {
+      "accession": "GSE301266",
+      "platforms": "GPL16791",
+      "gpl21145_compatible": false
+    },
+    {
+      "accession": "GSE327701",
+      "platforms": "GPL24676",
+      "gpl21145_compatible": false
+    },
+    {
+      "accession": "GSE320041",
+      "platforms": "GPL34281",
+      "gpl21145_compatible": false
+    },
+    {
+      "accession": "GSE320040",
+      "platforms": "GPL24676",
+      "gpl21145_compatible": false
+    },
+    {
+      "accession": "GSE320038",
+      "platforms": "GPL24676",
+      "gpl21145_compatible": false
+    },
+    {
+      "accession": "GSE307129",
+      "platforms": "GPL24676",
+      "gpl21145_compatible": false
+    }
+  ]
+}

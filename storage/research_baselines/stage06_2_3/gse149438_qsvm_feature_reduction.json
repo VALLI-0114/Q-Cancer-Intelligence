@@ -1,0 +1,12 @@
+{
+  "methods": [
+    "pca",
+    "selectkbest"
+  ],
+  "dimensions": [
+    2,
+    4,
+    6,
+    8
+  ]
+}

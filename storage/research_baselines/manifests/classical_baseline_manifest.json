@@ -1,0 +1,19 @@
+{
+  "project": "Q-Cancer Intelligence",
+  "stage": "03.7",
+  "datasets": {
+    "GSE214344": {
+      "samples": 12,
+      "folds": 5,
+      "metrics_file": "C:\\Q Cancer\\q-cancer-intelligence\\storage\\research_baselines\\GSE214344\\validated_metrics.json"
+    },
+    "GSE148663": {
+      "samples": 32,
+      "folds": 5,
+      "metrics_file": "C:\\Q Cancer\\q-cancer-intelligence\\storage\\research_baselines\\GSE148663\\validated_metrics.json"
+    }
+  },
+  "environment_dir": "C:\\Q Cancer\\q-cancer-intelligence\\storage\\research_baselines\\environment",
+  "model_artifact_manifest": "C:\\Q Cancer\\q-cancer-intelligence\\storage\\research_baselines\\manifests\\model_artifact_manifest.json",
+  "stage04_readiness": "READY_FOR_QSVM_EXPLORATORY_BENCHMARK"
+}

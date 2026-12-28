@@ -1,0 +1,5 @@
+{
+  "stage": "08",
+  "status": "NO_APPROVED_EXTERNAL_VALIDATION_COHORT",
+  "reason": "Zero external cohorts passed all 6 mandatory criteria (biological material, verified cancer & healthy-control labels, participant independence, platform compatibility, data accessibility, research permissions)."
+}

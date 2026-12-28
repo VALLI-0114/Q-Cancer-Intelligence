@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Q-Cancer Intelligence - Stage 01 Dataset Validation Report</title>
+  <style>
+    body { font-family: Segoe UI, Arial, sans-serif; margin: 28px; color: #222; }
+    table { border-collapse: collapse; width: 100%; margin-top: 16px; }
+    th, td { border: 1px solid #ccc; padding: 8px 10px; text-align: left; }
+    th { background: #f4f6f8; }
+    code { background: #f1f1f1; padding: 2px 5px; border-radius: 3px; }
+  </style>
+</head>
+<body>
+  <h1>Q-Cancer Intelligence &mdash; Stage 01 Dataset Validation Report</h1>
+  <p>Automated GEO Dataset Acquisition, Metadata Extraction &amp; Data-Quality Validation.</p>
+  <table>
+    <thead>
+      <tr>
+        <th>Accession</th><th>Category</th><th>Samples</th><th>Downloaded</th>
+        <th>Validation</th><th>Research Suitability</th><th>Label Distribution</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>GSE148663</strong></td><td>Breast cancer</td><td>32</td><td>3 (649.92 MB)</td><td>PASSED</td><td><code>READY_FOR_BINARY_CLASSIFICATION</code></td><td><div style='display:flex;width:180px;height:14px;background:#eee;border-radius:3px;overflow:hidden;'><div style='width:68.8%;background:#d9534f;' title='Cancer: 22'></div><div style='width:31.2%;background:#5cb85c;' title='Healthy: 10'></div><div style='width:0.0%;background:#f0ad4e;' title='Unverified: 0'></div></div><small>C:22 H:10 U:0</small></td></tr>
+    </tbody>
+  </table>
+  <h2>Dataset Details &amp; Warnings</h2>
+  <section style='border:1px solid #ddd;padding:14px;margin:14px 0;border-radius:6px;'><h3>GSE148663 &mdash; READY_FOR_BINARY_CLASSIFICATION</h3><p><strong>Validation:</strong> PASSED | <strong>Total Size:</strong> 649.92 MB | <strong>Samples:</strong> 32</p><p><strong>Warnings:</strong></p><ul><li>None</li></ul></section>
+</body>
+</html>

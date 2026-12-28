@@ -1,0 +1,4 @@
+{
+  "selection_bias_warning": "Stage 04 evaluated 16 configurations per dataset without nested outer-CV selection; comparisons are exploratory only.",
+  "gse214344_warning": "N=12 cohort has high variance; do not treat any single configuration as optimal."
+}

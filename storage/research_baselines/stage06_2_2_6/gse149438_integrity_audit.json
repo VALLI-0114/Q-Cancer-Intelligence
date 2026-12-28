@@ -1,0 +1,6 @@
+{
+  "all_300_gsms_accounted": true,
+  "features_115_consistent": true,
+  "seed_42_used": "PASS",
+  "pipeline_leakage_free": "PASS (SimpleImputer -> StandardScaler -> SelectKBest inside CV)"
+}

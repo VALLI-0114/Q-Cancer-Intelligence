@@ -1,0 +1,22 @@
+{
+  "geo_accession": "GSE214344",
+  "total_samples": 12,
+  "sample_type_distribution": {
+    "Plasma-derived cfDNA": 12
+  },
+  "verified_label_distribution": {
+    "Cancer": 7,
+    "Healthy control": 5
+  },
+  "platforms": {
+    "GPL21145": {
+      "platform_id": "GPL21145",
+      "title": "Infinium MethylationEPIC",
+      "technology": "oligonucleotide beads",
+      "organism": "Homo sapiens"
+    }
+  },
+  "sra_relations": [
+    "BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA885036"
+  ]
+}

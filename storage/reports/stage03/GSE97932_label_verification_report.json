@@ -1,0 +1,9 @@
+{
+  "geo_accession": "GSE97932",
+  "total_samples": 654,
+  "verified_labels": {
+    "Unverified": 654
+  },
+  "supervised_classification_justified": false,
+  "reason": "GEO sample characteristics only state 'sample type: cell-free DNA' with no cancer/control labels or PubMed reference."
+}

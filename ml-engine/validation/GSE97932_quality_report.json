@@ -1,0 +1,151 @@
+{
+  "geo_accession": "GSE97932",
+  "validation_status": "PASSED",
+  "research_suitability": "REQUIRES_LABEL_VERIFICATION",
+  "file_integrity": [
+    {
+      "file_name": "GSE97932_family.soft.gz",
+      "size_bytes": 26270,
+      "sha256": "e82f4c5e98c6355a1bf7833f75ef9b4748c1840ab43eb51570c08817ac7d16eb",
+      "gzip_valid": true,
+      "checksum_matches_manifest": null
+    },
+    {
+      "file_name": "GSE97932_KangZhang_et.all_2017_processed_LUNC_data.txt.gz",
+      "size_bytes": 1230007,
+      "sha256": "4ecd337890960a78d8471989f7ef6adc16b32109994af8e92f2a3b5fa025e61d",
+      "gzip_valid": true,
+      "checksum_matches_manifest": true
+    },
+    {
+      "file_name": "GSE97932_series_matrix.txt.gz",
+      "size_bytes": 20251,
+      "sha256": "dcf432a29c96f7466c0252c6be108b6b68f785fe9eaa312ffee548453289fc5a",
+      "gzip_valid": true,
+      "checksum_matches_manifest": true
+    }
+  ],
+  "metadata_quality": {
+    "metadata_exists": true,
+    "total_samples": 654,
+    "missing_sample_ids": 0,
+    "duplicate_sample_ids": 0,
+    "unknown_sample_types": 0,
+    "unverified_labels": 654,
+    "cancer_samples": 0,
+    "healthy_control_samples": 0,
+    "sample_type_distribution": {
+      "Serum-derived DNA": 654
+    },
+    "label_distribution": {
+      "Unverified": 654
+    }
+  },
+  "inspections": [
+    {
+      "file_name": "GSE97932_family.soft.gz",
+      "file_extension": ".soft.gz",
+      "file_size_bytes": 26270,
+      "file_format": "GEO_SOFT",
+      "num_rows": 0,
+      "num_columns": 0,
+      "missing_values": 0,
+      "duplicate_rows": 0,
+      "column_names": [],
+      "dtypes": {},
+      "notes": "Binary/archive/SOFT file; verified without tabular parsing"
+    },
+    {
+      "file_name": "GSE97932_KangZhang_et.all_2017_processed_LUNC_data.txt.gz",
+      "file_extension": ".all_2017_processed_LUNC_data.txt.gz",
+      "file_size_bytes": 1230007,
+      "file_format": "TSV_OR_TXT",
+      "num_rows": 654,
+      "num_columns": 889,
+      "missing_values": 146320,
+      "duplicate_rows": 0,
+      "column_names": [
+        "Unnamed: 0",
+        "10-1016060",
+        "10-1024446",
+        "10-1024447",
+        "10-1029869",
+        "10-1029870",
+        "10-1035345",
+        "10-1035346",
+        "10-1044179",
+        "10-1055270",
+        "10-1188921",
+        "10-1188922",
+        "10-1205149",
+        "10-1263395",
+        "10-1263970",
+        "10-1268270",
+        "10-1308448",
+        "10-1308449",
+        "10-1337770",
+        "10-1337771"
+      ],
+      "dtypes": {
+        "Unnamed: 0": "object",
+        "10-1016060": "float64",
+        "10-1024446": "float64",
+        "10-1024447": "float64",
+        "10-1029869": "float64",
+        "10-1029870": "float64",
+        "10-1035345": "float64",
+        "10-1035346": "float64",
+        "10-1044179": "float64",
+        "10-1055270": "float64",
+        "10-1188921": "float64",
+        "10-1188922": "float64",
+        "10-1205149": "float64",
+        "10-1263395": "float64",
+        "10-1263970": "float64",
+        "10-1268270": "float64",
+        "10-1308448": "float64",
+        "10-1308449": "float64",
+        "10-1337770": "float64",
+        "10-1337771": "float64"
+      },
+      "notes": "Inspected up to 5000 rows"
+    },
+    {
+      "file_name": "GSE97932_series_matrix.txt.gz",
+      "file_extension": ".txt.gz",
+      "file_size_bytes": 20251,
+      "file_format": "GEO_SERIES_MATRIX",
+      "num_rows": 0,
+      "num_columns": 655,
+      "missing_values": 0,
+      "duplicate_rows": 0,
+      "column_names": [
+        "ID_REF",
+        "GSM2581301",
+        "GSM2581302",
+        "GSM2581303",
+        "GSM2581304",
+        "GSM2581305",
+        "GSM2581306",
+        "GSM2581307",
+        "GSM2581308",
+        "GSM2581309",
+        "GSM2581310",
+        "GSM2581311",
+        "GSM2581312",
+        "GSM2581313",
+        "GSM2581314",
+        "GSM2581315",
+        "GSM2581316",
+        "GSM2581317",
+        "GSM2581318",
+        "GSM2581319"
+      ],
+      "dtypes": {},
+      "notes": "Series matrix table: 0 probes/features x 654 samples"
+    }
+  ],
+  "warnings": [
+    "654 samples have unverified disease labels"
+  ]
+}

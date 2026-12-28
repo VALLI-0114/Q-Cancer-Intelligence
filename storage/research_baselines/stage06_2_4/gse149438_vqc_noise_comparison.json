@@ -1,0 +1,3 @@
+{
+  "note": "Noiseless Statevector simulation; noisy VQC training omitted to respect resource budget."
+}

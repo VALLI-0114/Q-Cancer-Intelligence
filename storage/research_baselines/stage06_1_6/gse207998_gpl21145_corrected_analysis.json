@@ -1,0 +1,44 @@
+{
+  "samples": 71,
+  "features": 2000,
+  "missing_rate": 0.0,
+  "pca_explained_variance_ratio": [
+    0.1648,
+    0.1154,
+    0.0541,
+    0.0476,
+    0.0397,
+    0.0318,
+    0.0268,
+    0.0208,
+    0.0189,
+    0.018
+  ],
+  "pca_cumulative_variance": 0.5379,
+  "clustering": {
+    "kmeans_k2": {
+      "n_clusters": 2,
+      "silhouette": 0.6658,
+      "davies_bouldin": 0.2316,
+      "calinski_harabasz": 14.9896
+    },
+    "kmeans_k3": {
+      "n_clusters": 3,
+      "silhouette": 0.2077,
+      "davies_bouldin": 1.2518,
+      "calinski_harabasz": 17.2741
+    },
+    "hierarchical_k2": {
+      "n_clusters": 2,
+      "silhouette": 0.6658,
+      "davies_bouldin": 0.2316,
+      "calinski_harabasz": 14.9896
+    },
+    "dbscan": {
+      "n_clusters": 0,
+      "silhouette": null,
+      "davies_bouldin": null,
+      "calinski_harabasz": null
+    }
+  }
+}

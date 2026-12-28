@@ -1,0 +1,60 @@
+{
+  "registry_sha256": "c64aba59ef94ddded5f023a3a8f7dc19a47d81f8b1b8acc010418ffa1cea3e41",
+  "candidates": [
+    {
+      "accession": "GSE279542",
+      "material": "Plasma-derived cfDNA",
+      "samples": 20,
+      "cancer": 14,
+      "healthy": 0,
+      "unverified": 6,
+      "platform": "GEO_cfDNA",
+      "decision": "CONDITIONAL_REVIEW_REQUIRED",
+      "missing": "Verified healthy controls"
+    },
+    {
+      "accession": "GSE122126",
+      "material": "Plasma-derived cfDNA (64/101)",
+      "samples": 101,
+      "cancer": 15,
+      "healthy": 0,
+      "unverified": 86,
+      "platform": "GPL13534;GPL21145",
+      "decision": "CONDITIONAL_REVIEW_REQUIRED",
+      "missing": "Publication-supplement label reconciliation"
+    },
+    {
+      "accession": "GSE316251",
+      "material": "Plasma-derived cfDNA",
+      "samples": 8,
+      "cancer": 0,
+      "healthy": 2,
+      "unverified": 6,
+      "platform": "GEO_cfDNA",
+      "decision": "CONDITIONAL_REVIEW_REQUIRED",
+      "missing": "Verified cancer labels & sufficient sample size"
+    },
+    {
+      "accession": "GSE327701",
+      "material": "Plasma cfDNA (86) + Tumour tissue (102)",
+      "samples": 188,
+      "cancer": 188,
+      "healthy": 0,
+      "unverified": 0,
+      "platform": "GPL24676",
+      "decision": "NOT_ELIGIBLE",
+      "missing": "0 healthy controls"
+    },
+    {
+      "accession": "GSE314062",
+      "material": "Plasma-derived cfDNA",
+      "samples": 5,
+      "cancer": 0,
+      "healthy": 0,
+      "unverified": 5,
+      "platform": "GPL24676",
+      "decision": "NOT_ELIGIBLE",
+      "missing": "Unverified labels & N=5 too small"
+    }
+  ]
+}

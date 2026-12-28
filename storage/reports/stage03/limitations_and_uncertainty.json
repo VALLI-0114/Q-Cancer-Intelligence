@@ -1,0 +1,8 @@
+{
+  "GSE214344": "Very small cohort (N=12: 7 Cancer, 5 Healthy control); exploratory only, high variance.",
+  "GSE148663": "Small exploratory cohort (N=32: 22 Cancer, 10 Healthy control); leukocyte DNA, not plasma cfDNA.",
+  "excluded": [
+    "GSE207998 (no healthy controls)",
+    "GSE97932 (unverified labels)"
+  ]
+}

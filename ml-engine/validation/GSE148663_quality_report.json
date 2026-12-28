@@ -1,0 +1,150 @@
+{
+  "geo_accession": "GSE148663",
+  "validation_status": "PASSED",
+  "research_suitability": "READY_FOR_BINARY_CLASSIFICATION",
+  "file_integrity": [
+    {
+      "file_name": "GSE148663_family.soft.gz",
+      "size_bytes": 279204534,
+      "sha256": "0323148e64b769995a28830d83b876951a6aa82347a5f109abddd230a83f77c0",
+      "gzip_valid": true,
+      "checksum_matches_manifest": true
+    },
+    {
+      "file_name": "GSE148663_intensities.csv.gz",
+      "size_bytes": 272402804,
+      "sha256": "b0a12d135c7e4067a4687ace10e7d5a10e3c52d34c9abd2bc49ee0d37975ffab",
+      "gzip_valid": true,
+      "checksum_matches_manifest": true
+    },
+    {
+      "file_name": "GSE148663_series_matrix.txt.gz",
+      "size_bytes": 129880407,
+      "sha256": "cf33898df4ea007221cd678468c353f365f9c97d6a33a12c2f083858e4653941",
+      "gzip_valid": true,
+      "checksum_matches_manifest": true
+    }
+  ],
+  "metadata_quality": {
+    "metadata_exists": true,
+    "total_samples": 32,
+    "missing_sample_ids": 0,
+    "duplicate_sample_ids": 0,
+    "unknown_sample_types": 0,
+    "unverified_labels": 0,
+    "cancer_samples": 22,
+    "healthy_control_samples": 10,
+    "sample_type_distribution": {
+      "Peripheral blood leukocyte DNA": 32
+    },
+    "label_distribution": {
+      "Cancer": 22,
+      "Healthy control": 10
+    }
+  },
+  "inspections": [
+    {
+      "file_name": "GSE148663_family.soft.gz",
+      "file_extension": ".soft.gz",
+      "file_size_bytes": 279204534,
+      "file_format": "GEO_SOFT",
+      "num_rows": 0,
+      "num_columns": 0,
+      "missing_values": 0,
+      "duplicate_rows": 0,
+      "column_names": [],
+      "dtypes": {},
+      "notes": "Binary/archive/SOFT file; verified without tabular parsing"
+    },
+    {
+      "file_name": "GSE148663_intensities.csv.gz",
+      "file_extension": ".csv.gz",
+      "file_size_bytes": 272402804,
+      "file_format": "CSV",
+      "num_rows": 5000,
+      "num_columns": 97,
+      "missing_values": 0,
+      "duplicate_rows": 0,
+      "column_names": [
+        "ID_REF",
+        "Patient1 Unmethylated signal",
+        "Patient1 Methylated signal",
+        "Patient1 Detection Pval",
+        "Patient2 Unmethylated signal",
+        "Patient2 Methylated signal",
+        "Patient2 Detection Pval",
+        "Patient3 Unmethylated signal",
+        "Patient3 Methylated signal",
+        "Patient3 Detection Pval",
+        "Patient4 Unmethylated signal",
+        "Patient4 Methylated signal",
+        "Patient4 Detection Pval",
+        "Patient5 Unmethylated signal",
+        "Patient5 Methylated signal",
+        "Patient5 Detection Pval",
+        "Patient6 Unmethylated signal",
+        "Patient6 Methylated signal",
+        "Patient6 Detection Pval",
+        "Patient7 Unmethylated signal"
+      ],
+      "dtypes": {
+        "ID_REF": "object",
+        "Patient1 Unmethylated signal": "float64",
+        "Patient1 Methylated signal": "float64",
+        "Patient1 Detection Pval": "float64",
+        "Patient2 Unmethylated signal": "float64",
+        "Patient2 Methylated signal": "float64",
+        "Patient2 Detection Pval": "float64",
+        "Patient3 Unmethylated signal": "float64",
+        "Patient3 Methylated signal": "float64",
+        "Patient3 Detection Pval": "float64",
+        "Patient4 Unmethylated signal": "float64",
+        "Patient4 Methylated signal": "float64",
+        "Patient4 Detection Pval": "float64",
+        "Patient5 Unmethylated signal": "float64",
+        "Patient5 Methylated signal": "float64",
+        "Patient5 Detection Pval": "float64",
+        "Patient6 Unmethylated signal": "float64",
+        "Patient6 Methylated signal": "float64",
+        "Patient6 Detection Pval": "float64",
+        "Patient7 Unmethylated signal": "float64"
+      },
+      "notes": "Inspected up to 5000 rows"
+    },
+    {
+      "file_name": "GSE148663_series_matrix.txt.gz",
+      "file_extension": ".txt.gz",
+      "file_size_bytes": 129880407,
+      "file_format": "GEO_SERIES_MATRIX",
+      "num_rows": 485512,
+      "num_columns": 33,
+      "missing_values": 0,
+      "duplicate_rows": 0,
+      "column_names": [
+        "ID_REF",
+        "GSM4476325",
+        "GSM4476326",
+        "GSM4476327",
+        "GSM4476328",
+        "GSM4476329",
+        "GSM4476330",
+        "GSM4476331",
+        "GSM4476332",
+        "GSM4476333",
+        "GSM4476334",
+        "GSM4476335",
+        "GSM4476336",
+        "GSM4476337",
+        "GSM4476338",
+        "GSM4476339",
+        "GSM4476340",
+        "GSM4476341",
+        "GSM4476342",
+        "GSM4476343"
+      ],
+      "dtypes": {},
+      "notes": "Series matrix table: 485512 probes/features x 32 samples"
+    }
+  ],
+  "warnings": []
+}

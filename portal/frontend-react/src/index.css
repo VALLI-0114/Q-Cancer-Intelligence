@@ -1,0 +1,29 @@
+:root {
+  --color-primary: #7041A6;
+  --color-primary-dark: #4B2878;
+  --color-secondary: #8B5CC7;
+  --color-lavender: #B99AE8;
+  --color-light-lavender: #E9DDF8;
+  --color-background: #F5F0FB;
+  --color-surface: #FFFFFF;
+  --color-soft-surface: #FBF9FE;
+  --color-text: #30233D;
+  --color-text-secondary: #72667D;
+  --color-border: #E8DFF0;
+  --font-family: "Times New Roman", Times, serif;
+}
+
+* {
+  font-family: "Times New Roman", Times, serif !important;
+}
+
+body {
+  margin: 0;
+  background-color: #F5F0FB;
+  color: #30233D;
+  font-family: "Times New Roman", Times, serif;
+}
+
+button, input, select, textarea {
+  font-family: "Times New Roman", Times, serif;
+}

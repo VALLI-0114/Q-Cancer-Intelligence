@@ -1,0 +1,16 @@
+{
+  "best_vqc": {
+    "model": "vqc_pca_2q",
+    "accuracy": 0.8433,
+    "balanced_accuracy": 0.498,
+    "precision": 0.8462,
+    "sensitivity": 0.9961,
+    "specificity": 0.0,
+    "f1_score": 0.915,
+    "roc_auc": 0.3748,
+    "runtime_sec": 41.1107
+  },
+  "best_classical_balanced_acc": 0.6973,
+  "best_qsvm_balanced_acc": 0.7211,
+  "recommendation": "NO_MEANINGFUL_VQC_IMPROVEMENT_OBSERVED"
+}

@@ -1,0 +1,51 @@
+{
+  "cross_dataset_merging_allowed": false,
+  "reason": "Datasets differ in biological sample origin (Tumour tissue, Peripheral blood leukocyte DNA, Serum-derived DNA, Plasma-derived cfDNA) and assay platforms (GPL16791, GPL13534, GPL21145).",
+  "datasets": [
+    {
+      "geo_accession": "GSE97932",
+      "sample_types": [
+        "Serum-derived DNA"
+      ],
+      "platforms": [
+        "GPL16791"
+      ],
+      "suitable_for_binary_supervised_ml": false,
+      "compatibility_note": "654 Serum-derived DNA samples; labels unverified in GEO. Do not use for supervised ML until labels are verified."
+    },
+    {
+      "geo_accession": "GSE207998",
+      "sample_types": [
+        "Tumour tissue"
+      ],
+      "platforms": [
+        "GPL13534",
+        "GPL21145"
+      ],
+      "suitable_for_binary_supervised_ml": false,
+      "compatibility_note": "123 Tumour tissue samples; 0 healthy controls. Keep separate; requires control cohort for binary classification."
+    },
+    {
+      "geo_accession": "GSE148663",
+      "sample_types": [
+        "Peripheral blood leukocyte DNA"
+      ],
+      "platforms": [
+        "GPL13534"
+      ],
+      "suitable_for_binary_supervised_ml": true,
+      "compatibility_note": "32 Peripheral blood leukocyte DNA samples (22 Cancer, 10 Healthy control). Suitable as small exploratory leukocyte dataset; do not mix with plasma cfDNA."
+    },
+    {
+      "geo_accession": "GSE214344",
+      "sample_types": [
+        "Plasma-derived cfDNA"
+      ],
+      "platforms": [
+        "GPL21145"
+      ],
+      "suitable_for_binary_supervised_ml": true,
+      "compatibility_note": "12 Plasma-derived cfDNA samples (7 Cancer, 5 Healthy control). Suitable for exploratory binary classification with strict small-cohort warning."
+    }
+  ]
+}

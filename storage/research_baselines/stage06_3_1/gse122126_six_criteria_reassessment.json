@@ -1,0 +1,12 @@
+{
+  "accession": "GSE122126",
+  "criteria": {
+    "1_biological_material": "PARTIAL (64 PLASMA_CFDNA, 36 UNKNOWN, 1 LEUKOCYTE_DNA)",
+    "2_clinical_labels": "FAIL ({'UNKNOWN': 86, 'CANCER': 15})",
+    "3_participant_independence": "UNKNOWN",
+    "4_measurement_compatibility": "PASS (GPL21145 / GPL13534)",
+    "5_data_accessibility": "PASS (GEO)",
+    "6_research_permissions": "UNKNOWN"
+  },
+  "decision": "CONDITIONAL_REVIEW_REQUIRED"
+}

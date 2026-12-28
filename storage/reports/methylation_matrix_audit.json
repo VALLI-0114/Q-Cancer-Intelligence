@@ -1,0 +1,29 @@
+{
+  "method": "Header and schema inspection of downloaded GEO matrices",
+  "datasets": {
+    "GSE97932": {
+      "file": "GSE97932_KangZhang_et.all_2017_processed_LUNC_data.txt.gz",
+      "format": "Processed methylation haplotype/CpG matrix (654 samples x 888 features)",
+      "beta_formula_applicable": false,
+      "reason": "Already processed ratios in [0, 1]; not raw M/U intensities."
+    },
+    "GSE207998": {
+      "file": "GSE207998_arrayProcessed450k.txt.gz / EPIC",
+      "format": "Processed 450K & EPIC array matrices + Signal450k",
+      "beta_formula_applicable": true,
+      "reason": "Signal450k provides M/U intensities; processed files provide beta values."
+    },
+    "GSE148663": {
+      "file": "GSE148663_intensities.csv.gz",
+      "format": "Illumina 450K methylated/unmethylated intensities + series matrix",
+      "beta_formula_applicable": true,
+      "reason": "Beta = M / (M + U + 100) applicable to M and U intensity columns."
+    },
+    "GSE214344": {
+      "file": "GSE214344_MatrixSignalGEO.txt.gz",
+      "format": "Illumina EPIC signal matrix (37 cols: ID_REF + 12 x [Unmethylated, Methylated, Detection Pval])",
+      "beta_formula_applicable": true,
+      "reason": "Beta = M / (M + U + 100) verified on M and U signal columns."
+    }
+  }
+}

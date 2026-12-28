@@ -1,0 +1,50 @@
+[
+  {
+    "filename": "GSE207998_series_matrix.txt.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE207nnn/GSE207998/matrix/GSE207998_series_matrix.txt.gz",
+    "category": "series_matrix",
+    "priority": 1,
+    "download_recommended": true,
+    "notes": "Official GEO Series Matrix file"
+  },
+  {
+    "filename": "GSE207998_RAW.tar",
+    "url": "ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE207nnn/GSE207998/suppl/GSE207998_RAW.tar",
+    "category": "raw_idat",
+    "priority": 3,
+    "download_recommended": false,
+    "notes": "Raw binary/archive IDAT data; recorded for availability (Priority 3)"
+  },
+  {
+    "filename": "GSE207998_arrayProcessed450k.txt.gz",
+    "url": "ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE207nnn/GSE207998/suppl/GSE207998_arrayProcessed450k.txt.gz",
+    "category": "processed_matrix",
+    "priority": 1,
+    "download_recommended": true,
+    "notes": "Processed methylation/expression matrix or signal file (Priority 1)"
+  },
+  {
+    "filename": "GSE207998_arrayProcessedEPIC.txt.gz",
+    "url": "ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE207nnn/GSE207998/suppl/GSE207998_arrayProcessedEPIC.txt.gz",
+    "category": "processed_matrix",
+    "priority": 1,
+    "download_recommended": true,
+    "notes": "Processed methylation/expression matrix or signal file (Priority 1)"
+  },
+  {
+    "filename": "GSE207998_arraySignal450k.txt.gz",
+    "url": "ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE207nnn/GSE207998/suppl/GSE207998_arraySignal450k.txt.gz",
+    "category": "processed_matrix",
+    "priority": 1,
+    "download_recommended": true,
+    "notes": "Processed methylation/expression matrix or signal file (Priority 1)"
+  },
+  {
+    "filename": "GSE207998_arraySignalEPIC.txt.gz",
+    "url": "ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE207nnn/GSE207998/suppl/GSE207998_arraySignalEPIC.txt.gz",
+    "category": "processed_matrix",
+    "priority": 1,
+    "download_recommended": true,
+    "notes": "Processed methylation/expression matrix or signal file (Priority 1)"
+  }
+]

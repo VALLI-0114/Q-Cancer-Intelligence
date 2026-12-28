@@ -1,0 +1,31 @@
+{
+  "n_splits": 5,
+  "seed": 42,
+  "folds": [
+    {
+      "fold": 0,
+      "train_count": 240,
+      "test_count": 60
+    },
+    {
+      "fold": 1,
+      "train_count": 240,
+      "test_count": 60
+    },
+    {
+      "fold": 2,
+      "train_count": 240,
+      "test_count": 60
+    },
+    {
+      "fold": 3,
+      "train_count": 240,
+      "test_count": 60
+    },
+    {
+      "fold": 4,
+      "train_count": 240,
+      "test_count": 60
+    }
+  ]
+}

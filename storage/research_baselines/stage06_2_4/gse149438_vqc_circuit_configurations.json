@@ -1,0 +1,6 @@
+{
+  "architectures": [
+    "VQC-2Q (4 params)",
+    "VQC-4Q (8 params)"
+  ]
+}

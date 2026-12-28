@@ -1,0 +1,4 @@
+accession,gsm_count,label_counts,sample_types,qualification,overlap_status
+GSE157272,48,"{'Cancer': 23, 'Unverified': 15, 'Healthy control': 10}",{'Tumour tissue': 48},VERIFIED_ELIGIBLE,NO_OVERLAP_EVIDENCE_FOUND
+GSE122126,101,"{'Unverified': 86, 'Cancer': 15}","{'Plasma-derived cfDNA': 64, 'Unknown': 36, 'Peripheral blood leukocyte DNA': 1}",LABELS_NOT_VERIFIED,NO_OVERLAP_EVIDENCE_FOUND
+GSE233417,521,{'Unverified': 521},"{'Tumour tissue': 464, 'Peripheral blood leukocyte DNA': 57}",LABELS_NOT_VERIFIED,NO_OVERLAP_EVIDENCE_FOUND

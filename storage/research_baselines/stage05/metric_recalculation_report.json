@@ -1,0 +1,486 @@
+{
+  "GSE148663": {
+    "basic_angle_pca_2q": {
+      "accuracy": 0.5938,
+      "balanced_accuracy": 0.5136,
+      "precision": 0.6957,
+      "sensitivity": 0.7273,
+      "specificity": 0.3,
+      "f1_score": 0.7111,
+      "confusion_matrix": {
+        "tn": 3,
+        "fp": 7,
+        "fn": 6,
+        "tp": 16
+      },
+      "roc_auc": 0.45
+    },
+    "basic_angle_pca_4q": {
+      "accuracy": 0.6875,
+      "balanced_accuracy": 0.6636,
+      "precision": 0.8,
+      "sensitivity": 0.7273,
+      "specificity": 0.6,
+      "f1_score": 0.7619,
+      "confusion_matrix": {
+        "tn": 6,
+        "fp": 4,
+        "fn": 6,
+        "tp": 16
+      },
+      "roc_auc": 0.7727
+    },
+    "basic_angle_pca_6q": {
+      "accuracy": 0.7188,
+      "balanced_accuracy": 0.7409,
+      "precision": 0.8824,
+      "sensitivity": 0.6818,
+      "specificity": 0.8,
+      "f1_score": 0.7692,
+      "confusion_matrix": {
+        "tn": 8,
+        "fp": 2,
+        "fn": 7,
+        "tp": 15
+      },
+      "roc_auc": 0.7455
+    },
+    "basic_angle_pca_8q": {
+      "accuracy": 0.75,
+      "balanced_accuracy": 0.7636,
+      "precision": 0.8889,
+      "sensitivity": 0.7273,
+      "specificity": 0.8,
+      "f1_score": 0.8,
+      "confusion_matrix": {
+        "tn": 8,
+        "fp": 2,
+        "fn": 6,
+        "tp": 16
+      },
+      "roc_auc": 0.7455
+    },
+    "basic_angle_selectkbest_2q": {
+      "accuracy": 0.625,
+      "balanced_accuracy": 0.5364,
+      "precision": 0.7083,
+      "sensitivity": 0.7727,
+      "specificity": 0.3,
+      "f1_score": 0.7391,
+      "confusion_matrix": {
+        "tn": 3,
+        "fp": 7,
+        "fn": 5,
+        "tp": 17
+      },
+      "roc_auc": 0.7
+    },
+    "basic_angle_selectkbest_4q": {
+      "accuracy": 0.6875,
+      "balanced_accuracy": 0.6091,
+      "precision": 0.75,
+      "sensitivity": 0.8182,
+      "specificity": 0.4,
+      "f1_score": 0.7826,
+      "confusion_matrix": {
+        "tn": 4,
+        "fp": 6,
+        "fn": 4,
+        "tp": 18
+      },
+      "roc_auc": 0.7545
+    },
+    "basic_angle_selectkbest_6q": {
+      "accuracy": 0.7812,
+      "balanced_accuracy": 0.7318,
+      "precision": 0.8261,
+      "sensitivity": 0.8636,
+      "specificity": 0.6,
+      "f1_score": 0.8444,
+      "confusion_matrix": {
+        "tn": 6,
+        "fp": 4,
+        "fn": 3,
+        "tp": 19
+      },
+      "roc_auc": 0.8136
+    },
+    "basic_angle_selectkbest_8q": {
+      "accuracy": 0.6562,
+      "balanced_accuracy": 0.5864,
+      "precision": 0.7391,
+      "sensitivity": 0.7727,
+      "specificity": 0.4,
+      "f1_score": 0.7556,
+      "confusion_matrix": {
+        "tn": 4,
+        "fp": 6,
+        "fn": 5,
+        "tp": 17
+      },
+      "roc_auc": 0.7682
+    },
+    "entangling_angle_pca_2q": {
+      "accuracy": 0.5938,
+      "balanced_accuracy": 0.5409,
+      "precision": 0.7143,
+      "sensitivity": 0.6818,
+      "specificity": 0.4,
+      "f1_score": 0.6977,
+      "confusion_matrix": {
+        "tn": 4,
+        "fp": 6,
+        "fn": 7,
+        "tp": 15
+      },
+      "roc_auc": 0.4136
+    },
+    "entangling_angle_pca_4q": {
+      "accuracy": 0.7188,
+      "balanced_accuracy": 0.7409,
+      "precision": 0.8824,
+      "sensitivity": 0.6818,
+      "specificity": 0.8,
+      "f1_score": 0.7692,
+      "confusion_matrix": {
+        "tn": 8,
+        "fp": 2,
+        "fn": 7,
+        "tp": 15
+      },
+      "roc_auc": 0.7864
+    },
+    "entangling_angle_pca_6q": {
+      "accuracy": 0.7188,
+      "balanced_accuracy": 0.7136,
+      "precision": 0.8421,
+      "sensitivity": 0.7273,
+      "specificity": 0.7,
+      "f1_score": 0.7805,
+      "confusion_matrix": {
+        "tn": 7,
+        "fp": 3,
+        "fn": 6,
+        "tp": 16
+      },
+      "roc_auc": 0.75
+    },
+    "entangling_angle_pca_8q": {
+      "accuracy": 0.75,
+      "balanced_accuracy": 0.7364,
+      "precision": 0.85,
+      "sensitivity": 0.7727,
+      "specificity": 0.7,
+      "f1_score": 0.8095,
+      "confusion_matrix": {
+        "tn": 7,
+        "fp": 3,
+        "fn": 5,
+        "tp": 17
+      },
+      "roc_auc": 0.7409
+    },
+    "entangling_angle_selectkbest_2q": {
+      "accuracy": 0.6875,
+      "balanced_accuracy": 0.6364,
+      "precision": 0.7727,
+      "sensitivity": 0.7727,
+      "specificity": 0.5,
+      "f1_score": 0.7727,
+      "confusion_matrix": {
+        "tn": 5,
+        "fp": 5,
+        "fn": 5,
+        "tp": 17
+      },
+      "roc_auc": 0.7182
+    },
+    "entangling_angle_selectkbest_4q": {
+      "accuracy": 0.7188,
+      "balanced_accuracy": 0.6318,
+      "precision": 0.76,
+      "sensitivity": 0.8636,
+      "specificity": 0.4,
+      "f1_score": 0.8085,
+      "confusion_matrix": {
+        "tn": 4,
+        "fp": 6,
+        "fn": 3,
+        "tp": 19
+      },
+      "roc_auc": 0.7273
+    },
+    "entangling_angle_selectkbest_6q": {
+      "accuracy": 0.7812,
+      "balanced_accuracy": 0.7318,
+      "precision": 0.8261,
+      "sensitivity": 0.8636,
+      "specificity": 0.6,
+      "f1_score": 0.8444,
+      "confusion_matrix": {
+        "tn": 6,
+        "fp": 4,
+        "fn": 3,
+        "tp": 19
+      },
+      "roc_auc": 0.8227
+    },
+    "entangling_angle_selectkbest_8q": {
+      "accuracy": 0.7188,
+      "balanced_accuracy": 0.6864,
+      "precision": 0.8095,
+      "sensitivity": 0.7727,
+      "specificity": 0.6,
+      "f1_score": 0.7907,
+      "confusion_matrix": {
+        "tn": 6,
+        "fp": 4,
+        "fn": 5,
+        "tp": 17
+      },
+      "roc_auc": 0.7455
+    }
+  },
+  "GSE214344": {
+    "basic_angle_pca_2q": {
+      "accuracy": 0.5,
+      "balanced_accuracy": 0.5429,
+      "precision": 0.6667,
+      "sensitivity": 0.2857,
+      "specificity": 0.8,
+      "f1_score": 0.4,
+      "confusion_matrix": {
+        "tn": 4,
+        "fp": 1,
+        "fn": 5,
+        "tp": 2
+      },
+      "roc_auc": 0.1429
+    },
+    "basic_angle_pca_4q": {
+      "accuracy": 0.5833,
+      "balanced_accuracy": 0.6143,
+      "precision": 0.75,
+      "sensitivity": 0.4286,
+      "specificity": 0.8,
+      "f1_score": 0.5455,
+      "confusion_matrix": {
+        "tn": 4,
+        "fp": 1,
+        "fn": 4,
+        "tp": 3
+      },
+      "roc_auc": 0.2571
+    },
+    "basic_angle_pca_6q": {
+      "accuracy": 0.4167,
+      "balanced_accuracy": 0.4143,
+      "precision": 0.5,
+      "sensitivity": 0.4286,
+      "specificity": 0.4,
+      "f1_score": 0.4615,
+      "confusion_matrix": {
+        "tn": 2,
+        "fp": 3,
+        "fn": 4,
+        "tp": 3
+      },
+      "roc_auc": 0.6571
+    },
+    "basic_angle_pca_8q": {
+      "accuracy": 0.3333,
+      "balanced_accuracy": 0.3143,
+      "precision": 0.4286,
+      "sensitivity": 0.4286,
+      "specificity": 0.2,
+      "f1_score": 0.4286,
+      "confusion_matrix": {
+        "tn": 1,
+        "fp": 4,
+        "fn": 4,
+        "tp": 3
+      },
+      "roc_auc": 0.6857
+    },
+    "basic_angle_selectkbest_2q": {
+      "accuracy": 0.1667,
+      "balanced_accuracy": 0.1429,
+      "precision": 0.2857,
+      "sensitivity": 0.2857,
+      "specificity": 0.0,
+      "f1_score": 0.2857,
+      "confusion_matrix": {
+        "tn": 0,
+        "fp": 5,
+        "fn": 5,
+        "tp": 2
+      },
+      "roc_auc": 0.1143
+    },
+    "basic_angle_selectkbest_4q": {
+      "accuracy": 0.25,
+      "balanced_accuracy": 0.2143,
+      "precision": 0.375,
+      "sensitivity": 0.4286,
+      "specificity": 0.0,
+      "f1_score": 0.4,
+      "confusion_matrix": {
+        "tn": 0,
+        "fp": 5,
+        "fn": 4,
+        "tp": 3
+      },
+      "roc_auc": 0.2
+    },
+    "basic_angle_selectkbest_6q": {
+      "accuracy": 0.3333,
+      "balanced_accuracy": 0.3143,
+      "precision": 0.4286,
+      "sensitivity": 0.4286,
+      "specificity": 0.2,
+      "f1_score": 0.4286,
+      "confusion_matrix": {
+        "tn": 1,
+        "fp": 4,
+        "fn": 4,
+        "tp": 3
+      },
+      "roc_auc": 0.3714
+    },
+    "basic_angle_selectkbest_8q": {
+      "accuracy": 0.25,
+      "balanced_accuracy": 0.2143,
+      "precision": 0.375,
+      "sensitivity": 0.4286,
+      "specificity": 0.0,
+      "f1_score": 0.4,
+      "confusion_matrix": {
+        "tn": 0,
+        "fp": 5,
+        "fn": 4,
+        "tp": 3
+      },
+      "roc_auc": 0.3143
+    },
+    "entangling_angle_pca_2q": {
+      "accuracy": 0.4167,
+      "balanced_accuracy": 0.4429,
+      "precision": 0.5,
+      "sensitivity": 0.2857,
+      "specificity": 0.6,
+      "f1_score": 0.3636,
+      "confusion_matrix": {
+        "tn": 3,
+        "fp": 2,
+        "fn": 5,
+        "tp": 2
+      },
+      "roc_auc": 0.1429
+    },
+    "entangling_angle_pca_4q": {
+      "accuracy": 0.4167,
+      "balanced_accuracy": 0.4143,
+      "precision": 0.5,
+      "sensitivity": 0.4286,
+      "specificity": 0.4,
+      "f1_score": 0.4615,
+      "confusion_matrix": {
+        "tn": 2,
+        "fp": 3,
+        "fn": 4,
+        "tp": 3
+      },
+      "roc_auc": 0.2857
+    },
+    "entangling_angle_pca_6q": {
+      "accuracy": 0.4167,
+      "balanced_accuracy": 0.3857,
+      "precision": 0.5,
+      "sensitivity": 0.5714,
+      "specificity": 0.2,
+      "f1_score": 0.5333,
+      "confusion_matrix": {
+        "tn": 1,
+        "fp": 4,
+        "fn": 3,
+        "tp": 4
+      },
+      "roc_auc": 0.5571
+    },
+    "entangling_angle_pca_8q": {
+      "accuracy": 0.5833,
+      "balanced_accuracy": 0.5571,
+      "precision": 0.625,
+      "sensitivity": 0.7143,
+      "specificity": 0.4,
+      "f1_score": 0.6667,
+      "confusion_matrix": {
+        "tn": 2,
+        "fp": 3,
+        "fn": 2,
+        "tp": 5
+      },
+      "roc_auc": 0.4857
+    },
+    "entangling_angle_selectkbest_2q": {
+      "accuracy": 0.25,
+      "balanced_accuracy": 0.2429,
+      "precision": 0.3333,
+      "sensitivity": 0.2857,
+      "specificity": 0.2,
+      "f1_score": 0.3077,
+      "confusion_matrix": {
+        "tn": 1,
+        "fp": 4,
+        "fn": 5,
+        "tp": 2
+      },
+      "roc_auc": 0.1429
+    },
+    "entangling_angle_selectkbest_4q": {
+      "accuracy": 0.25,
+      "balanced_accuracy": 0.2143,
+      "precision": 0.375,
+      "sensitivity": 0.4286,
+      "specificity": 0.0,
+      "f1_score": 0.4,
+      "confusion_matrix": {
+        "tn": 0,
+        "fp": 5,
+        "fn": 4,
+        "tp": 3
+      },
+      "roc_auc": 0.2
+    },
+    "entangling_angle_selectkbest_6q": {
+      "accuracy": 0.3333,
+      "balanced_accuracy": 0.3143,
+      "precision": 0.4286,
+      "sensitivity": 0.4286,
+      "specificity": 0.2,
+      "f1_score": 0.4286,
+      "confusion_matrix": {
+        "tn": 1,
+        "fp": 4,
+        "fn": 4,
+        "tp": 3
+      },
+      "roc_auc": 0.3714
+    },
+    "entangling_angle_selectkbest_8q": {
+      "accuracy": 0.3333,
+      "balanced_accuracy": 0.2857,
+      "precision": 0.4444,
+      "sensitivity": 0.5714,
+      "specificity": 0.0,
+      "f1_score": 0.5,
+      "confusion_matrix": {
+        "tn": 0,
+        "fp": 5,
+        "fn": 3,
+        "tp": 4
+      },
+      "roc_auc": 0.4286
+    }
+  }
+}

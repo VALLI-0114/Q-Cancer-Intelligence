@@ -1,0 +1,5 @@
+model,n_qubits,trainable_params,runtime_sec
+vqc_selectkbest_2q,2,4,31.8163
+vqc_pca_2q,2,4,41.1107
+vqc_selectkbest_4q,4,8,126.711
+vqc_pca_4q,4,8,91.278

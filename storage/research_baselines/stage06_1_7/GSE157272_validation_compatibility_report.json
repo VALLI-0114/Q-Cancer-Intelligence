@@ -1,0 +1,5 @@
+{
+  "tissue_validation_eligibility": "NOT_ELIGIBLE",
+  "plasma_cfdna_compatibility": "INCOMPATIBLE",
+  "reason": "GSE157272 is a prostate cancer FFPE tissue (+3 blood) cohort with benign prostate tissue controls, not breast/lung cancer or plasma cfDNA."
+}

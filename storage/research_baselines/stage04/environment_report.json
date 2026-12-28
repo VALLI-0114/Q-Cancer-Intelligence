@@ -1,0 +1,18 @@
+{
+  "python_version": "3.10.9",
+  "os": "Windows-10-10.0.26300-SP0",
+  "qiskit_version": "2.5.2",
+  "numpy_version": "2.2.6",
+  "scipy_version": "1.15.3",
+  "scikit_learn_version": "1.7.2",
+  "statevector_simulator_available": true,
+  "supported_operations": [
+    "RX",
+    "RY",
+    "RZ",
+    "CX",
+    "Statevector_fidelity"
+  ],
+  "real_quantum_hardware_used": false,
+  "reproducibility_seed": 42
+}

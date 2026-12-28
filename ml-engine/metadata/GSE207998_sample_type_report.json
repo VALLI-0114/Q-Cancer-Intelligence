@@ -1,0 +1,27 @@
+{
+  "geo_accession": "GSE207998",
+  "total_samples": 123,
+  "sample_type_distribution": {
+    "Tumour tissue": 123
+  },
+  "verified_label_distribution": {
+    "Cancer": 123
+  },
+  "platforms": {
+    "GPL13534": {
+      "platform_id": "GPL13534",
+      "title": "Illumina HumanMethylation450 BeadChip (HumanMethylation450_15017482)",
+      "technology": "oligonucleotide beads",
+      "organism": "Homo sapiens"
+    },
+    "GPL21145": {
+      "platform_id": "GPL21145",
+      "title": "Infinium MethylationEPIC",
+      "technology": "oligonucleotide beads",
+      "organism": "Homo sapiens"
+    }
+  },
+  "sra_relations": [
+    "BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA857984"
+  ]
+}

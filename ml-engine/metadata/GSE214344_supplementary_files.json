@@ -1,0 +1,26 @@
+[
+  {
+    "filename": "GSE214344_series_matrix.txt.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE214nnn/GSE214344/matrix/GSE214344_series_matrix.txt.gz",
+    "category": "series_matrix",
+    "priority": 1,
+    "download_recommended": true,
+    "notes": "Official GEO Series Matrix file"
+  },
+  {
+    "filename": "GSE214344_MatrixSignalGEO.txt.gz",
+    "url": "ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE214nnn/GSE214344/suppl/GSE214344_MatrixSignalGEO.txt.gz",
+    "category": "processed_matrix",
+    "priority": 1,
+    "download_recommended": true,
+    "notes": "Processed methylation/expression matrix or signal file (Priority 1)"
+  },
+  {
+    "filename": "GSE214344_RAW.tar",
+    "url": "ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE214nnn/GSE214344/suppl/GSE214344_RAW.tar",
+    "category": "raw_idat",
+    "priority": 3,
+    "download_recommended": false,
+    "notes": "Raw binary/archive IDAT data; recorded for availability (Priority 3)"
+  }
+]

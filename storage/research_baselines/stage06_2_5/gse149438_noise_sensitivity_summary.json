@@ -1,0 +1,15 @@
+{
+  "qsvm_noise": {
+    "illustrative_noise": {
+      "depol_prob": 0.05,
+      "readout_err": 0.05,
+      "frobenius_deviation": 94.548718,
+      "symmetric": true,
+      "min_eigenvalue": -0.0,
+      "psd_within_tol": true
+    },
+    "fold0_noisy_acc": 0.5333
+  },
+  "normalized_frobenius_per_sample": 0.394,
+  "max_element_diff": 0.4365
+}

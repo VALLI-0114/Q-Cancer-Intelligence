@@ -1,0 +1,32 @@
+{
+  "datasets": [
+    {
+      "geo_accession": "GSE148663",
+      "dataset_title": "DNA methylation of leukocytes from sporadic breast cancer patients and healthy controls in Latin American population",
+      "cancer_category": "Breast cancer",
+      "total_geo_samples": 32,
+      "downloaded_file_count": 3,
+      "total_downloaded_size_bytes": 681487745,
+      "total_downloaded_size_human": "649.92 MB",
+      "available_file_formats": [
+        "CSV",
+        "GEO_SERIES_MATRIX",
+        "GEO_SOFT"
+      ],
+      "sample_types": {
+        "Peripheral blood leukocyte DNA": 32
+      },
+      "verified_cancer_sample_count": 22,
+      "verified_healthy_control_count": 10,
+      "unknown_sample_count": 0,
+      "platforms": [
+        "GPL13534"
+      ],
+      "supplementary_file_count": 3,
+      "download_status": "COMPLETED",
+      "validation_status": "PASSED",
+      "research_suitability": "READY_FOR_BINARY_CLASSIFICATION",
+      "original_source_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE148663"
+    }
+  ]
+}

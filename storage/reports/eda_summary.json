@@ -1,0 +1,16 @@
+{
+  "GSE97932": {
+    "rows_samples": 654,
+    "cols_features": 888,
+    "missing_rate": 0.2519,
+    "value_min": 0.0,
+    "value_max": 1.0
+  },
+  "GSE214344": {
+    "sampled_probes": 50000,
+    "total_columns": 37,
+    "num_samples_in_matrix": 12,
+    "missing_values_in_sample": 0,
+    "mean_detection_pval": 0.3297
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "feature_maps": [
+    "basic_angle (RY)",
+    "entangling_angle (RY+CX+RZ)"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "qualified_cohorts": 0,
+  "candidates": [
+    {
+      "Accession": "GSE157272",
+      "Biological_sample_type": "Plasma cfDNA",
+      "Cancer_type": "UNKNOWN",
+      "Cancer_sample_count": "UNKNOWN",
+      "Healthy_control_count": "UNKNOWN",
+      "Platform": "GPL21145",
+      "Sample_level_label_verification": "LABELS_NOT_VERIFIED",
+      "Publication_verification": "UNVERIFIED",
+      "Data_availability": "NOT_DOWNLOADED",
+      "Existing_cohort_overlap_assessment": "UNKNOWN",
+      "External_validation_suitability": "NOT_QUALIFIED",
+      "Reason": "GSM-level metadata not yet retrieved"
+    },
+    {
+      "Accession": "GSE122126",
+      "Biological_sample_type": "Plasma cfDNA",
+      "Cancer_type": "UNKNOWN",
+      "Cancer_sample_count": "UNKNOWN",
+      "Healthy_control_count": "UNKNOWN",
+      "Platform": "GPL21145",
+      "Sample_level_label_verification": "LABELS_NOT_VERIFIED",
+      "Publication_verification": "UNVERIFIED",
+      "Data_availability": "NOT_DOWNLOADED",
+      "Existing_cohort_overlap_assessment": "UNKNOWN",
+      "External_validation_suitability": "NOT_QUALIFIED",
+      "Reason": "GSM-level metadata not yet retrieved"
+    },
+    {
+      "Accession": "GSE233417",
+      "Biological_sample_type": "UNKNOWN",
+      "Cancer_type": "UNKNOWN",
+      "Cancer_sample_count": "UNKNOWN",
+      "Healthy_control_count": "UNKNOWN",
+      "Platform": "GPL21145",
+      "Sample_level_label_verification": "INSUFFICIENT_METADATA",
+      "Publication_verification": "UNVERIFIED",
+      "Data_availability": "NOT_DOWNLOADED",
+      "Existing_cohort_overlap_assessment": "UNKNOWN",
+      "External_validation_suitability": "NOT_QUALIFIED",
+      "Reason": "Sample type and labels unverified"
+    }
+  ]
+}

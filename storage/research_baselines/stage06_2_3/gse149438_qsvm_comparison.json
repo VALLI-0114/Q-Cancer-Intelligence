@@ -1,0 +1,15 @@
+{
+  "best_qsvm": {
+    "model": "basic_angle_selectkbest_2q",
+    "accuracy": 0.6633,
+    "balanced_accuracy": 0.7211,
+    "precision": 0.9474,
+    "sensitivity": 0.6378,
+    "specificity": 0.8043,
+    "f1_score": 0.7624,
+    "roc_auc": 0.7302,
+    "runtime_sec": 0.4072
+  },
+  "best_classical_balanced_acc": 0.6973,
+  "recommendation": "QUANTUM_RESULTS_WORTH_FURTHER_INVESTIGATION"
+}

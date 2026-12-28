@@ -1,0 +1,4 @@
+{
+  "dataset": "N=300 (254 Cancer, 46 Normal), participant independence unverified",
+  "methods": "Simulator-only, moderate feature stability (Jaccard 0.40), VQC class collapse"
+}

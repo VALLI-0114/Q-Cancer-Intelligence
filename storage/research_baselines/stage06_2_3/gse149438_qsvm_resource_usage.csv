@@ -1,0 +1,17 @@
+model,n_qubits,depth,gate_counts,runtime_sec
+basic_angle_pca_2q,2,1,{'ry': 2},0.4781
+entangling_angle_pca_2q,2,3,"{'ry': 2, 'rz': 2, 'cx': 1}",0.6752
+basic_angle_selectkbest_2q,2,1,{'ry': 2},0.4072
+entangling_angle_selectkbest_2q,2,3,"{'ry': 2, 'rz': 2, 'cx': 1}",0.6757
+basic_angle_pca_4q,4,1,{'ry': 4},0.7472
+entangling_angle_pca_4q,4,5,"{'ry': 4, 'rz': 4, 'cx': 3}",1.1072
+basic_angle_selectkbest_4q,4,1,{'ry': 4},0.9119
+entangling_angle_selectkbest_4q,4,5,"{'ry': 4, 'rz': 4, 'cx': 3}",3.475
+basic_angle_pca_6q,6,1,{'ry': 6},3.5083
+entangling_angle_pca_6q,6,7,"{'ry': 6, 'rz': 6, 'cx': 5}",4.4078
+basic_angle_selectkbest_6q,6,1,{'ry': 6},1.8119
+entangling_angle_selectkbest_6q,6,7,"{'ry': 6, 'rz': 6, 'cx': 5}",3.0709
+basic_angle_pca_8q,8,1,{'ry': 8},1.9741
+entangling_angle_pca_8q,8,9,"{'ry': 8, 'rz': 8, 'cx': 7}",5.16
+basic_angle_selectkbest_8q,8,1,{'ry': 8},1.5861
+entangling_angle_selectkbest_8q,8,9,"{'ry': 8, 'rz': 8, 'cx': 7}",2.8491

@@ -1,0 +1,14 @@
+{
+  "geo_accession": "GSE97932",
+  "total_samples": 654,
+  "duplicate_sample_ids": 0,
+  "sample_type_distribution": {
+    "Serum-derived DNA": 654
+  },
+  "verified_label_distribution": {
+    "Unverified": 654
+  },
+  "platforms": [
+    "GPL16791"
+  ]
+}

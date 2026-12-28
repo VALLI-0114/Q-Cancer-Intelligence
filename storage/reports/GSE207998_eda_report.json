@@ -1,0 +1,15 @@
+{
+  "geo_accession": "GSE207998",
+  "total_samples": 123,
+  "duplicate_sample_ids": 0,
+  "sample_type_distribution": {
+    "Tumour tissue": 123
+  },
+  "verified_label_distribution": {
+    "Cancer": 123
+  },
+  "platforms": [
+    "GPL13534",
+    "GPL21145"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "geo_accession": "GSE214344",
+  "total_samples": 12,
+  "duplicate_sample_ids": 0,
+  "sample_type_distribution": {
+    "Plasma-derived cfDNA": 12
+  },
+  "verified_label_distribution": {
+    "Cancer": 7,
+    "Healthy control": 5
+  },
+  "platforms": [
+    "GPL21145"
+  ]
+}

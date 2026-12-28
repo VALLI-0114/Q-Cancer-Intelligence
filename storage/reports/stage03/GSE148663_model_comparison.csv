@@ -1,0 +1,5 @@
+model,accuracy,balanced_accuracy,precision,sensitivity,specificity,f1_score,roc_auc
+logistic_regression,0.8438,0.7773,0.84,0.9545,0.6,0.8936,0.8773
+linear_svm,0.8438,0.7773,0.84,0.9545,0.6,0.8936,0.8909
+rbf_svm,0.8125,0.7545,0.8333,0.9091,0.6,0.8696,0.8227
+random_forest,0.6562,0.5045,0.6897,0.9091,0.1,0.7843,0.7659

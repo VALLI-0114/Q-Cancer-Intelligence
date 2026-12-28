@@ -1,0 +1,61 @@
+{
+  "method": "Direct inspection of extracted GEO metadata CSVs",
+  "datasets": {
+    "GSE97932": {
+      "inspected_file": "C:\\Q Cancer\\q-cancer-intelligence\\ml-engine\\metadata\\GSE97932_metadata.csv",
+      "total_samples": 654,
+      "sample_types": {
+        "Serum-derived DNA": 654
+      },
+      "verified_labels": {
+        "Unverified": 654
+      },
+      "publication_references": [],
+      "duplicate_sample_ids": 0
+    },
+    "GSE207998": {
+      "inspected_file": "C:\\Q Cancer\\q-cancer-intelligence\\ml-engine\\metadata\\GSE207998_metadata.csv",
+      "total_samples": 123,
+      "sample_types": {
+        "Tumour tissue": 123
+      },
+      "verified_labels": {
+        "Cancer": 123
+      },
+      "publication_references": [
+        36305646
+      ],
+      "duplicate_sample_ids": 0
+    },
+    "GSE148663": {
+      "inspected_file": "C:\\Q Cancer\\q-cancer-intelligence\\ml-engine\\metadata\\GSE148663_metadata.csv",
+      "total_samples": 32,
+      "sample_types": {
+        "Peripheral blood leukocyte DNA": 32
+      },
+      "verified_labels": {
+        "Cancer": 22,
+        "Healthy control": 10
+      },
+      "publication_references": [
+        33145876
+      ],
+      "duplicate_sample_ids": 0
+    },
+    "GSE214344": {
+      "inspected_file": "C:\\Q Cancer\\q-cancer-intelligence\\ml-engine\\metadata\\GSE214344_metadata.csv",
+      "total_samples": 12,
+      "sample_types": {
+        "Plasma-derived cfDNA": 12
+      },
+      "verified_labels": {
+        "Cancer": 7,
+        "Healthy control": 5
+      },
+      "publication_references": [
+        36393855
+      ],
+      "duplicate_sample_ids": 0
+    }
+  }
+}

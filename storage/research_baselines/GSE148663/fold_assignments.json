@@ -1,0 +1,245 @@
+{
+  "dataset_accession": "GSE148663",
+  "n_splits": 5,
+  "stratification": "StratifiedKFold",
+  "patient_grouping": "1:1 sample-to-patient mapping",
+  "random_seed": 42,
+  "identical_folds_across_models": true,
+  "folds": [
+    {
+      "fold": 0,
+      "train_sample_ids": [
+        "GSM4476326",
+        "GSM4476327",
+        "GSM4476329",
+        "GSM4476330",
+        "GSM4476331",
+        "GSM4476332",
+        "GSM4476335",
+        "GSM4476336",
+        "GSM4476337",
+        "GSM4476338",
+        "GSM4476340",
+        "GSM4476341",
+        "GSM4476342",
+        "GSM4476343",
+        "GSM4476344",
+        "GSM4476345",
+        "GSM4476346",
+        "GSM4476347",
+        "GSM4476348",
+        "GSM4476349",
+        "GSM4476350",
+        "GSM4476351",
+        "GSM4476352",
+        "GSM4476353",
+        "GSM4476355"
+      ],
+      "validation_sample_ids": [
+        "GSM4476325",
+        "GSM4476328",
+        "GSM4476333",
+        "GSM4476334",
+        "GSM4476339",
+        "GSM4476354",
+        "GSM4476356"
+      ],
+      "train_class_counts": {
+        "cancer": 17,
+        "control": 8
+      },
+      "val_class_counts": {
+        "cancer": 5,
+        "control": 2
+      }
+    },
+    {
+      "fold": 1,
+      "train_sample_ids": [
+        "GSM4476325",
+        "GSM4476326",
+        "GSM4476328",
+        "GSM4476329",
+        "GSM4476331",
+        "GSM4476332",
+        "GSM4476333",
+        "GSM4476334",
+        "GSM4476335",
+        "GSM4476336",
+        "GSM4476337",
+        "GSM4476338",
+        "GSM4476339",
+        "GSM4476341",
+        "GSM4476343",
+        "GSM4476344",
+        "GSM4476345",
+        "GSM4476347",
+        "GSM4476349",
+        "GSM4476350",
+        "GSM4476351",
+        "GSM4476352",
+        "GSM4476354",
+        "GSM4476355",
+        "GSM4476356"
+      ],
+      "validation_sample_ids": [
+        "GSM4476327",
+        "GSM4476330",
+        "GSM4476340",
+        "GSM4476342",
+        "GSM4476346",
+        "GSM4476348",
+        "GSM4476353"
+      ],
+      "train_class_counts": {
+        "cancer": 17,
+        "control": 8
+      },
+      "val_class_counts": {
+        "cancer": 5,
+        "control": 2
+      }
+    },
+    {
+      "fold": 2,
+      "train_sample_ids": [
+        "GSM4476325",
+        "GSM4476327",
+        "GSM4476328",
+        "GSM4476329",
+        "GSM4476330",
+        "GSM4476331",
+        "GSM4476333",
+        "GSM4476334",
+        "GSM4476335",
+        "GSM4476337",
+        "GSM4476338",
+        "GSM4476339",
+        "GSM4476340",
+        "GSM4476341",
+        "GSM4476342",
+        "GSM4476344",
+        "GSM4476345",
+        "GSM4476346",
+        "GSM4476348",
+        "GSM4476349",
+        "GSM4476350",
+        "GSM4476351",
+        "GSM4476352",
+        "GSM4476353",
+        "GSM4476354",
+        "GSM4476356"
+      ],
+      "validation_sample_ids": [
+        "GSM4476326",
+        "GSM4476332",
+        "GSM4476336",
+        "GSM4476343",
+        "GSM4476347",
+        "GSM4476355"
+      ],
+      "train_class_counts": {
+        "cancer": 18,
+        "control": 8
+      },
+      "val_class_counts": {
+        "cancer": 4,
+        "control": 2
+      }
+    },
+    {
+      "fold": 3,
+      "train_sample_ids": [
+        "GSM4476325",
+        "GSM4476326",
+        "GSM4476327",
+        "GSM4476328",
+        "GSM4476330",
+        "GSM4476331",
+        "GSM4476332",
+        "GSM4476333",
+        "GSM4476334",
+        "GSM4476336",
+        "GSM4476337",
+        "GSM4476339",
+        "GSM4476340",
+        "GSM4476341",
+        "GSM4476342",
+        "GSM4476343",
+        "GSM4476345",
+        "GSM4476346",
+        "GSM4476347",
+        "GSM4476348",
+        "GSM4476351",
+        "GSM4476352",
+        "GSM4476353",
+        "GSM4476354",
+        "GSM4476355",
+        "GSM4476356"
+      ],
+      "validation_sample_ids": [
+        "GSM4476329",
+        "GSM4476335",
+        "GSM4476338",
+        "GSM4476344",
+        "GSM4476349",
+        "GSM4476350"
+      ],
+      "train_class_counts": {
+        "cancer": 18,
+        "control": 8
+      },
+      "val_class_counts": {
+        "cancer": 4,
+        "control": 2
+      }
+    },
+    {
+      "fold": 4,
+      "train_sample_ids": [
+        "GSM4476325",
+        "GSM4476326",
+        "GSM4476327",
+        "GSM4476328",
+        "GSM4476329",
+        "GSM4476330",
+        "GSM4476332",
+        "GSM4476333",
+        "GSM4476334",
+        "GSM4476335",
+        "GSM4476336",
+        "GSM4476338",
+        "GSM4476339",
+        "GSM4476340",
+        "GSM4476342",
+        "GSM4476343",
+        "GSM4476344",
+        "GSM4476346",
+        "GSM4476347",
+        "GSM4476348",
+        "GSM4476349",
+        "GSM4476350",
+        "GSM4476353",
+        "GSM4476354",
+        "GSM4476355",
+        "GSM4476356"
+      ],
+      "validation_sample_ids": [
+        "GSM4476331",
+        "GSM4476337",
+        "GSM4476341",
+        "GSM4476345",
+        "GSM4476351",
+        "GSM4476352"
+      ],
+      "train_class_counts": {
+        "cancer": 18,
+        "control": 8
+      },
+      "val_class_counts": {
+        "cancer": 4,
+        "control": 2
+      }
+    }
+  ]
+}

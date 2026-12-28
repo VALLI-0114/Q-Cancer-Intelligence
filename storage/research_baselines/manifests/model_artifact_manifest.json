@@ -1,0 +1,60 @@
+{
+  "models": [
+    {
+      "file": "GSE148663_linear_svm.joblib",
+      "sha256": "20d42b5bad62b5d0139b3364313148935cf3489d6c5cd176ceb162463b02b1ca",
+      "dataset_accession": "GSE148663",
+      "model_name": "linear_svm",
+      "n_features_in": 5000
+    },
+    {
+      "file": "GSE148663_logistic_regression.joblib",
+      "sha256": "92cd735debc4b56c25fcf9ec7d21746e6cc77f79ed1b583628d5cd35901fa795",
+      "dataset_accession": "GSE148663",
+      "model_name": "logistic_regression",
+      "n_features_in": 5000
+    },
+    {
+      "file": "GSE148663_random_forest.joblib",
+      "sha256": "f5209ef9bd8d011829b0ee2419ce98987c57ed5d859aeeb0f48fb31d5eaf4b38",
+      "dataset_accession": "GSE148663",
+      "model_name": "random_forest",
+      "n_features_in": 5000
+    },
+    {
+      "file": "GSE148663_rbf_svm.joblib",
+      "sha256": "fbd010bc661aae2e3796bf7f262a881d21819d18834c76641b956f4956092ac2",
+      "dataset_accession": "GSE148663",
+      "model_name": "rbf_svm",
+      "n_features_in": 5000
+    },
+    {
+      "file": "GSE214344_linear_svm.joblib",
+      "sha256": "19a914b548e011219de7793b517374421d724c40cdc4475ce5dc449c5ce3ed4b",
+      "dataset_accession": "GSE214344",
+      "model_name": "linear_svm",
+      "n_features_in": 1890
+    },
+    {
+      "file": "GSE214344_logistic_regression.joblib",
+      "sha256": "a25cd5acffe2a1d7b989c6a8d66b395ee846c098b0a9a8723b875d6c417dda20",
+      "dataset_accession": "GSE214344",
+      "model_name": "logistic_regression",
+      "n_features_in": 1890
+    },
+    {
+      "file": "GSE214344_random_forest.joblib",
+      "sha256": "df8359b0a189d77b4e2ad6750dd6bab3377706a022bde04b8447171ef5811e97",
+      "dataset_accession": "GSE214344",
+      "model_name": "random_forest",
+      "n_features_in": 1890
+    },
+    {
+      "file": "GSE214344_rbf_svm.joblib",
+      "sha256": "8dbb76d72607817463faa08fadbd48536b5e496780e173d7086b4ebae2112403",
+      "dataset_accession": "GSE214344",
+      "model_name": "rbf_svm",
+      "n_features_in": 1890
+    }
+  ]
+}

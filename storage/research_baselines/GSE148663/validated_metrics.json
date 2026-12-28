@@ -1,0 +1,70 @@
+{
+  "dataset_accession": "GSE148663",
+  "positive_class": "1 (Cancer)",
+  "negative_class": "0 (Healthy control)",
+  "aggregation_method": "Aggregated out-of-fold predictions",
+  "threshold": 0.5,
+  "roc_auc_input": "predict_proba[:, 1]",
+  "recalculated_metrics": {
+    "linear_svm": {
+      "accuracy": 0.8438,
+      "balanced_accuracy": 0.7773,
+      "precision": 0.84,
+      "sensitivity": 0.9545,
+      "specificity": 0.6,
+      "f1_score": 0.8936,
+      "confusion_matrix": {
+        "tn": 6,
+        "fp": 4,
+        "fn": 1,
+        "tp": 21
+      },
+      "roc_auc": 0.8909
+    },
+    "logistic_regression": {
+      "accuracy": 0.8438,
+      "balanced_accuracy": 0.7773,
+      "precision": 0.84,
+      "sensitivity": 0.9545,
+      "specificity": 0.6,
+      "f1_score": 0.8936,
+      "confusion_matrix": {
+        "tn": 6,
+        "fp": 4,
+        "fn": 1,
+        "tp": 21
+      },
+      "roc_auc": 0.8773
+    },
+    "random_forest": {
+      "accuracy": 0.6562,
+      "balanced_accuracy": 0.5045,
+      "precision": 0.6897,
+      "sensitivity": 0.9091,
+      "specificity": 0.1,
+      "f1_score": 0.7843,
+      "confusion_matrix": {
+        "tn": 1,
+        "fp": 9,
+        "fn": 2,
+        "tp": 20
+      },
+      "roc_auc": 0.7659
+    },
+    "rbf_svm": {
+      "accuracy": 0.8125,
+      "balanced_accuracy": 0.7545,
+      "precision": 0.8333,
+      "sensitivity": 0.9091,
+      "specificity": 0.6,
+      "f1_score": 0.8696,
+      "confusion_matrix": {
+        "tn": 6,
+        "fp": 4,
+        "fn": 2,
+        "tp": 20
+      },
+      "roc_auc": 0.8227
+    }
+  }
+}

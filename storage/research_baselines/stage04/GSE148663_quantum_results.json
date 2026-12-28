@@ -1,0 +1,2646 @@
+{
+  "dataset": "GSE148663",
+  "results": {
+    "basic_angle_pca_2q": {
+      "metrics": {
+        "accuracy": 0.5938,
+        "balanced_accuracy": 0.5136,
+        "precision": 0.6957,
+        "sensitivity": 0.7273,
+        "specificity": 0.3,
+        "f1_score": 0.7111,
+        "confusion_matrix": {
+          "tn": 3,
+          "fp": 7,
+          "fn": 6,
+          "tp": 16
+        },
+        "roc_auc": 0.45,
+        "total_runtime_sec": 0.4969
+      },
+      "fold_details": [
+        {
+          "fold": 0,
+          "reduction": {
+            "method": "pca",
+            "explained_variance_ratio_sum": 0.3536
+          },
+          "circuit": {
+            "n_qubits": 2,
+            "circuit_type": "basic_angle",
+            "depth": 1,
+            "num_parameters": 2,
+            "gate_counts": {
+              "ry": 2
+            },
+            "entanglement": "none"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": -0.0,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.021
+          }
+        },
+        {
+          "fold": 1,
+          "reduction": {
+            "method": "pca",
+            "explained_variance_ratio_sum": 0.3981
+          },
+          "circuit": {
+            "n_qubits": 2,
+            "circuit_type": "basic_angle",
+            "depth": 1,
+            "num_parameters": 2,
+            "gate_counts": {
+              "ry": 2
+            },
+            "entanglement": "none"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": -0.0,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0262
+          }
+        },
+        {
+          "fold": 2,
+          "reduction": {
+            "method": "pca",
+            "explained_variance_ratio_sum": 0.3459
+          },
+          "circuit": {
+            "n_qubits": 2,
+            "circuit_type": "basic_angle",
+            "depth": 1,
+            "num_parameters": 2,
+            "gate_counts": {
+              "ry": 2
+            },
+            "entanglement": "none"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": -0.0,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0216
+          }
+        },
+        {
+          "fold": 3,
+          "reduction": {
+            "method": "pca",
+            "explained_variance_ratio_sum": 0.3772
+          },
+          "circuit": {
+            "n_qubits": 2,
+            "circuit_type": "basic_angle",
+            "depth": 1,
+            "num_parameters": 2,
+            "gate_counts": {
+              "ry": 2
+            },
+            "entanglement": "none"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": -0.0,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0227
+          }
+        },
+        {
+          "fold": 4,
+          "reduction": {
+            "method": "pca",
+            "explained_variance_ratio_sum": 0.3905
+          },
+          "circuit": {
+            "n_qubits": 2,
+            "circuit_type": "basic_angle",
+            "depth": 1,
+            "num_parameters": 2,
+            "gate_counts": {
+              "ry": 2
+            },
+            "entanglement": "none"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": -0.0,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0284
+          }
+        }
+      ]
+    },
+    "entangling_angle_pca_2q": {
+      "metrics": {
+        "accuracy": 0.5938,
+        "balanced_accuracy": 0.5409,
+        "precision": 0.7143,
+        "sensitivity": 0.6818,
+        "specificity": 0.4,
+        "f1_score": 0.6977,
+        "confusion_matrix": {
+          "tn": 4,
+          "fp": 6,
+          "fn": 7,
+          "tp": 15
+        },
+        "roc_auc": 0.4136,
+        "total_runtime_sec": 0.6079
+      },
+      "fold_details": [
+        {
+          "fold": 0,
+          "reduction": {
+            "method": "pca",
+            "explained_variance_ratio_sum": 0.3536
+          },
+          "circuit": {
+            "n_qubits": 2,
+            "circuit_type": "entangling_angle",
+            "depth": 3,
+            "num_parameters": 2,
+            "gate_counts": {
+              "ry": 2,
+              "rz": 2,
+              "cx": 1
+            },
+            "entanglement": "linear"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": -0.0,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0418
+          }
+        },
+        {
+          "fold": 1,
+          "reduction": {
+            "method": "pca",
+            "explained_variance_ratio_sum": 0.3981
+          },
+          "circuit": {
+            "n_qubits": 2,
+            "circuit_type": "entangling_angle",
+            "depth": 3,
+            "num_parameters": 2,
+            "gate_counts": {
+              "ry": 2,
+              "rz": 2,
+              "cx": 1
+            },
+            "entanglement": "linear"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": -0.0,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0484
+          }
+        },
+        {
+          "fold": 2,
+          "reduction": {
+            "method": "pca",
+            "explained_variance_ratio_sum": 0.3459
+          },
+          "circuit": {
+            "n_qubits": 2,
+            "circuit_type": "entangling_angle",
+            "depth": 3,
+            "num_parameters": 2,
+            "gate_counts": {
+              "ry": 2,
+              "rz": 2,
+              "cx": 1
+            },
+            "entanglement": "linear"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": -0.0,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0446
+          }
+        },
+        {
+          "fold": 3,
+          "reduction": {
+            "method": "pca",
+            "explained_variance_ratio_sum": 0.3772
+          },
+          "circuit": {
+            "n_qubits": 2,
+            "circuit_type": "entangling_angle",
+            "depth": 3,
+            "num_parameters": 2,
+            "gate_counts": {
+              "ry": 2,
+              "rz": 2,
+              "cx": 1
+            },
+            "entanglement": "linear"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": -0.0,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0354
+          }
+        },
+        {
+          "fold": 4,
+          "reduction": {
+            "method": "pca",
+            "explained_variance_ratio_sum": 0.3905
+          },
+          "circuit": {
+            "n_qubits": 2,
+            "circuit_type": "entangling_angle",
+            "depth": 3,
+            "num_parameters": 2,
+            "gate_counts": {
+              "ry": 2,
+              "rz": 2,
+              "cx": 1
+            },
+            "entanglement": "linear"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": -0.0,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0385
+          }
+        }
+      ]
+    },
+    "basic_angle_selectkbest_2q": {
+      "metrics": {
+        "accuracy": 0.625,
+        "balanced_accuracy": 0.5364,
+        "precision": 0.7083,
+        "sensitivity": 0.7727,
+        "specificity": 0.3,
+        "f1_score": 0.7391,
+        "confusion_matrix": {
+          "tn": 3,
+          "fp": 7,
+          "fn": 5,
+          "tp": 17
+        },
+        "roc_auc": 0.7,
+        "total_runtime_sec": 0.4707
+      },
+      "fold_details": [
+        {
+          "fold": 0,
+          "reduction": {
+            "method": "selectkbest",
+            "selected_indices": [
+              459,
+              2774
+            ]
+          },
+          "circuit": {
+            "n_qubits": 2,
+            "circuit_type": "basic_angle",
+            "depth": 1,
+            "num_parameters": 2,
+            "gate_counts": {
+              "ry": 2
+            },
+            "entanglement": "none"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": -0.0,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0273
+          }
+        },
+        {
+          "fold": 1,
+          "reduction": {
+            "method": "selectkbest",
+            "selected_indices": [
+              136,
+              664
+            ]
+          },
+          "circuit": {
+            "n_qubits": 2,
+            "circuit_type": "basic_angle",
+            "depth": 1,
+            "num_parameters": 2,
+            "gate_counts": {
+              "ry": 2
+            },
+            "entanglement": "none"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": -0.0,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0262
+          }
+        },
+        {
+          "fold": 2,
+          "reduction": {
+            "method": "selectkbest",
+            "selected_indices": [
+              2774,
+              4244
+            ]
+          },
+          "circuit": {
+            "n_qubits": 2,
+            "circuit_type": "basic_angle",
+            "depth": 1,
+            "num_parameters": 2,
+            "gate_counts": {
+              "ry": 2
+            },
+            "entanglement": "none"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": -0.0,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.026
+          }
+        },
+        {
+          "fold": 3,
+          "reduction": {
+            "method": "selectkbest",
+            "selected_indices": [
+              369,
+              4244
+            ]
+          },
+          "circuit": {
+            "n_qubits": 2,
+            "circuit_type": "basic_angle",
+            "depth": 1,
+            "num_parameters": 2,
+            "gate_counts": {
+              "ry": 2
+            },
+            "entanglement": "none"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": -0.0,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0222
+          }
+        },
+        {
+          "fold": 4,
+          "reduction": {
+            "method": "selectkbest",
+            "selected_indices": [
+              1882,
+              4244
+            ]
+          },
+          "circuit": {
+            "n_qubits": 2,
+            "circuit_type": "basic_angle",
+            "depth": 1,
+            "num_parameters": 2,
+            "gate_counts": {
+              "ry": 2
+            },
+            "entanglement": "none"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": -0.0,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0186
+          }
+        }
+      ]
+    },
+    "entangling_angle_selectkbest_2q": {
+      "metrics": {
+        "accuracy": 0.6875,
+        "balanced_accuracy": 0.6364,
+        "precision": 0.7727,
+        "sensitivity": 0.7727,
+        "specificity": 0.5,
+        "f1_score": 0.7727,
+        "confusion_matrix": {
+          "tn": 5,
+          "fp": 5,
+          "fn": 5,
+          "tp": 17
+        },
+        "roc_auc": 0.7182,
+        "total_runtime_sec": 0.5997
+      },
+      "fold_details": [
+        {
+          "fold": 0,
+          "reduction": {
+            "method": "selectkbest",
+            "selected_indices": [
+              459,
+              2774
+            ]
+          },
+          "circuit": {
+            "n_qubits": 2,
+            "circuit_type": "entangling_angle",
+            "depth": 3,
+            "num_parameters": 2,
+            "gate_counts": {
+              "ry": 2,
+              "rz": 2,
+              "cx": 1
+            },
+            "entanglement": "linear"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": -0.0,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0424
+          }
+        },
+        {
+          "fold": 1,
+          "reduction": {
+            "method": "selectkbest",
+            "selected_indices": [
+              136,
+              664
+            ]
+          },
+          "circuit": {
+            "n_qubits": 2,
+            "circuit_type": "entangling_angle",
+            "depth": 3,
+            "num_parameters": 2,
+            "gate_counts": {
+              "ry": 2,
+              "rz": 2,
+              "cx": 1
+            },
+            "entanglement": "linear"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": -0.0,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0428
+          }
+        },
+        {
+          "fold": 2,
+          "reduction": {
+            "method": "selectkbest",
+            "selected_indices": [
+              2774,
+              4244
+            ]
+          },
+          "circuit": {
+            "n_qubits": 2,
+            "circuit_type": "entangling_angle",
+            "depth": 3,
+            "num_parameters": 2,
+            "gate_counts": {
+              "ry": 2,
+              "rz": 2,
+              "cx": 1
+            },
+            "entanglement": "linear"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": -0.0,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0355
+          }
+        },
+        {
+          "fold": 3,
+          "reduction": {
+            "method": "selectkbest",
+            "selected_indices": [
+              369,
+              4244
+            ]
+          },
+          "circuit": {
+            "n_qubits": 2,
+            "circuit_type": "entangling_angle",
+            "depth": 3,
+            "num_parameters": 2,
+            "gate_counts": {
+              "ry": 2,
+              "rz": 2,
+              "cx": 1
+            },
+            "entanglement": "linear"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": -0.0,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0424
+          }
+        },
+        {
+          "fold": 4,
+          "reduction": {
+            "method": "selectkbest",
+            "selected_indices": [
+              1882,
+              4244
+            ]
+          },
+          "circuit": {
+            "n_qubits": 2,
+            "circuit_type": "entangling_angle",
+            "depth": 3,
+            "num_parameters": 2,
+            "gate_counts": {
+              "ry": 2,
+              "rz": 2,
+              "cx": 1
+            },
+            "entanglement": "linear"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": -0.0,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0528
+          }
+        }
+      ]
+    },
+    "basic_angle_pca_4q": {
+      "metrics": {
+        "accuracy": 0.6875,
+        "balanced_accuracy": 0.6636,
+        "precision": 0.8,
+        "sensitivity": 0.7273,
+        "specificity": 0.6,
+        "f1_score": 0.7619,
+        "confusion_matrix": {
+          "tn": 6,
+          "fp": 4,
+          "fn": 6,
+          "tp": 16
+        },
+        "roc_auc": 0.7727,
+        "total_runtime_sec": 0.7452
+      },
+      "fold_details": [
+        {
+          "fold": 0,
+          "reduction": {
+            "method": "pca",
+            "explained_variance_ratio_sum": 0.5054
+          },
+          "circuit": {
+            "n_qubits": 4,
+            "circuit_type": "basic_angle",
+            "depth": 1,
+            "num_parameters": 4,
+            "gate_counts": {
+              "ry": 4
+            },
+            "entanglement": "none"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": 0.0017103,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0463
+          }
+        },
+        {
+          "fold": 1,
+          "reduction": {
+            "method": "pca",
+            "explained_variance_ratio_sum": 0.5311
+          },
+          "circuit": {
+            "n_qubits": 4,
+            "circuit_type": "basic_angle",
+            "depth": 1,
+            "num_parameters": 4,
+            "gate_counts": {
+              "ry": 4
+            },
+            "entanglement": "none"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": 0.00032795,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0455
+          }
+        },
+        {
+          "fold": 2,
+          "reduction": {
+            "method": "pca",
+            "explained_variance_ratio_sum": 0.4811
+          },
+          "circuit": {
+            "n_qubits": 4,
+            "circuit_type": "basic_angle",
+            "depth": 1,
+            "num_parameters": 4,
+            "gate_counts": {
+              "ry": 4
+            },
+            "entanglement": "none"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": 0.00034824,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0449
+          }
+        },
+        {
+          "fold": 3,
+          "reduction": {
+            "method": "pca",
+            "explained_variance_ratio_sum": 0.514
+          },
+          "circuit": {
+            "n_qubits": 4,
+            "circuit_type": "basic_angle",
+            "depth": 1,
+            "num_parameters": 4,
+            "gate_counts": {
+              "ry": 4
+            },
+            "entanglement": "none"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": 0.00031801,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0448
+          }
+        },
+        {
+          "fold": 4,
+          "reduction": {
+            "method": "pca",
+            "explained_variance_ratio_sum": 0.5189
+          },
+          "circuit": {
+            "n_qubits": 4,
+            "circuit_type": "basic_angle",
+            "depth": 1,
+            "num_parameters": 4,
+            "gate_counts": {
+              "ry": 4
+            },
+            "entanglement": "none"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": 0.00077054,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0474
+          }
+        }
+      ]
+    },
+    "entangling_angle_pca_4q": {
+      "metrics": {
+        "accuracy": 0.7188,
+        "balanced_accuracy": 0.7409,
+        "precision": 0.8824,
+        "sensitivity": 0.6818,
+        "specificity": 0.8,
+        "f1_score": 0.7692,
+        "confusion_matrix": {
+          "tn": 8,
+          "fp": 2,
+          "fn": 7,
+          "tp": 15
+        },
+        "roc_auc": 0.7864,
+        "total_runtime_sec": 0.6391
+      },
+      "fold_details": [
+        {
+          "fold": 0,
+          "reduction": {
+            "method": "pca",
+            "explained_variance_ratio_sum": 0.5054
+          },
+          "circuit": {
+            "n_qubits": 4,
+            "circuit_type": "entangling_angle",
+            "depth": 5,
+            "num_parameters": 4,
+            "gate_counts": {
+              "ry": 4,
+              "rz": 4,
+              "cx": 3
+            },
+            "entanglement": "linear"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": 0.01028891,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0854
+          }
+        },
+        {
+          "fold": 1,
+          "reduction": {
+            "method": "pca",
+            "explained_variance_ratio_sum": 0.5311
+          },
+          "circuit": {
+            "n_qubits": 4,
+            "circuit_type": "entangling_angle",
+            "depth": 5,
+            "num_parameters": 4,
+            "gate_counts": {
+              "ry": 4,
+              "rz": 4,
+              "cx": 3
+            },
+            "entanglement": "linear"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": 0.00415257,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0737
+          }
+        },
+        {
+          "fold": 2,
+          "reduction": {
+            "method": "pca",
+            "explained_variance_ratio_sum": 0.4811
+          },
+          "circuit": {
+            "n_qubits": 4,
+            "circuit_type": "entangling_angle",
+            "depth": 5,
+            "num_parameters": 4,
+            "gate_counts": {
+              "ry": 4,
+              "rz": 4,
+              "cx": 3
+            },
+            "entanglement": "linear"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": 0.00811325,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0403
+          }
+        },
+        {
+          "fold": 3,
+          "reduction": {
+            "method": "pca",
+            "explained_variance_ratio_sum": 0.514
+          },
+          "circuit": {
+            "n_qubits": 4,
+            "circuit_type": "entangling_angle",
+            "depth": 5,
+            "num_parameters": 4,
+            "gate_counts": {
+              "ry": 4,
+              "rz": 4,
+              "cx": 3
+            },
+            "entanglement": "linear"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": 0.00326598,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0617
+          }
+        },
+        {
+          "fold": 4,
+          "reduction": {
+            "method": "pca",
+            "explained_variance_ratio_sum": 0.5189
+          },
+          "circuit": {
+            "n_qubits": 4,
+            "circuit_type": "entangling_angle",
+            "depth": 5,
+            "num_parameters": 4,
+            "gate_counts": {
+              "ry": 4,
+              "rz": 4,
+              "cx": 3
+            },
+            "entanglement": "linear"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": 0.00535357,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0483
+          }
+        }
+      ]
+    },
+    "basic_angle_selectkbest_4q": {
+      "metrics": {
+        "accuracy": 0.6875,
+        "balanced_accuracy": 0.6091,
+        "precision": 0.75,
+        "sensitivity": 0.8182,
+        "specificity": 0.4,
+        "f1_score": 0.7826,
+        "confusion_matrix": {
+          "tn": 4,
+          "fp": 6,
+          "fn": 4,
+          "tp": 18
+        },
+        "roc_auc": 0.7545,
+        "total_runtime_sec": 0.336
+      },
+      "fold_details": [
+        {
+          "fold": 0,
+          "reduction": {
+            "method": "selectkbest",
+            "selected_indices": [
+              459,
+              540,
+              2774,
+              4244
+            ]
+          },
+          "circuit": {
+            "n_qubits": 4,
+            "circuit_type": "basic_angle",
+            "depth": 1,
+            "num_parameters": 4,
+            "gate_counts": {
+              "ry": 4
+            },
+            "entanglement": "none"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": 0.00050796,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0352
+          }
+        },
+        {
+          "fold": 1,
+          "reduction": {
+            "method": "selectkbest",
+            "selected_indices": [
+              136,
+              664,
+              1145,
+              2081
+            ]
+          },
+          "circuit": {
+            "n_qubits": 4,
+            "circuit_type": "basic_angle",
+            "depth": 1,
+            "num_parameters": 4,
+            "gate_counts": {
+              "ry": 4
+            },
+            "entanglement": "none"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": 3.656e-05,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0252
+          }
+        },
+        {
+          "fold": 2,
+          "reduction": {
+            "method": "selectkbest",
+            "selected_indices": [
+              2029,
+              2641,
+              2774,
+              4244
+            ]
+          },
+          "circuit": {
+            "n_qubits": 4,
+            "circuit_type": "basic_angle",
+            "depth": 1,
+            "num_parameters": 4,
+            "gate_counts": {
+              "ry": 4
+            },
+            "entanglement": "none"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": 0.00032028,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0175
+          }
+        },
+        {
+          "fold": 3,
+          "reduction": {
+            "method": "selectkbest",
+            "selected_indices": [
+              369,
+              3784,
+              3807,
+              4244
+            ]
+          },
+          "circuit": {
+            "n_qubits": 4,
+            "circuit_type": "basic_angle",
+            "depth": 1,
+            "num_parameters": 4,
+            "gate_counts": {
+              "ry": 4
+            },
+            "entanglement": "none"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": 0.00035882,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0173
+          }
+        },
+        {
+          "fold": 4,
+          "reduction": {
+            "method": "selectkbest",
+            "selected_indices": [
+              529,
+              1882,
+              3807,
+              4244
+            ]
+          },
+          "circuit": {
+            "n_qubits": 4,
+            "circuit_type": "basic_angle",
+            "depth": 1,
+            "num_parameters": 4,
+            "gate_counts": {
+              "ry": 4
+            },
+            "entanglement": "none"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": 8.47e-05,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0168
+          }
+        }
+      ]
+    },
+    "entangling_angle_selectkbest_4q": {
+      "metrics": {
+        "accuracy": 0.7188,
+        "balanced_accuracy": 0.6318,
+        "precision": 0.76,
+        "sensitivity": 0.8636,
+        "specificity": 0.4,
+        "f1_score": 0.8085,
+        "confusion_matrix": {
+          "tn": 4,
+          "fp": 6,
+          "fn": 3,
+          "tp": 19
+        },
+        "roc_auc": 0.7273,
+        "total_runtime_sec": 0.4975
+      },
+      "fold_details": [
+        {
+          "fold": 0,
+          "reduction": {
+            "method": "selectkbest",
+            "selected_indices": [
+              459,
+              540,
+              2774,
+              4244
+            ]
+          },
+          "circuit": {
+            "n_qubits": 4,
+            "circuit_type": "entangling_angle",
+            "depth": 5,
+            "num_parameters": 4,
+            "gate_counts": {
+              "ry": 4,
+              "rz": 4,
+              "cx": 3
+            },
+            "entanglement": "linear"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": 0.00407645,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0471
+          }
+        },
+        {
+          "fold": 1,
+          "reduction": {
+            "method": "selectkbest",
+            "selected_indices": [
+              136,
+              664,
+              1145,
+              2081
+            ]
+          },
+          "circuit": {
+            "n_qubits": 4,
+            "circuit_type": "entangling_angle",
+            "depth": 5,
+            "num_parameters": 4,
+            "gate_counts": {
+              "ry": 4,
+              "rz": 4,
+              "cx": 3
+            },
+            "entanglement": "linear"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": 0.0001604,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0389
+          }
+        },
+        {
+          "fold": 2,
+          "reduction": {
+            "method": "selectkbest",
+            "selected_indices": [
+              2029,
+              2641,
+              2774,
+              4244
+            ]
+          },
+          "circuit": {
+            "n_qubits": 4,
+            "circuit_type": "entangling_angle",
+            "depth": 5,
+            "num_parameters": 4,
+            "gate_counts": {
+              "ry": 4,
+              "rz": 4,
+              "cx": 3
+            },
+            "entanglement": "linear"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": 0.00209747,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0668
+          }
+        },
+        {
+          "fold": 3,
+          "reduction": {
+            "method": "selectkbest",
+            "selected_indices": [
+              369,
+              3784,
+              3807,
+              4244
+            ]
+          },
+          "circuit": {
+            "n_qubits": 4,
+            "circuit_type": "entangling_angle",
+            "depth": 5,
+            "num_parameters": 4,
+            "gate_counts": {
+              "ry": 4,
+              "rz": 4,
+              "cx": 3
+            },
+            "entanglement": "linear"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": 0.00345779,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.045
+          }
+        },
+        {
+          "fold": 4,
+          "reduction": {
+            "method": "selectkbest",
+            "selected_indices": [
+              529,
+              1882,
+              3807,
+              4244
+            ]
+          },
+          "circuit": {
+            "n_qubits": 4,
+            "circuit_type": "entangling_angle",
+            "depth": 5,
+            "num_parameters": 4,
+            "gate_counts": {
+              "ry": 4,
+              "rz": 4,
+              "cx": 3
+            },
+            "entanglement": "linear"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": 0.00095054,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0503
+          }
+        }
+      ]
+    },
+    "basic_angle_pca_6q": {
+      "metrics": {
+        "accuracy": 0.7188,
+        "balanced_accuracy": 0.7409,
+        "precision": 0.8824,
+        "sensitivity": 0.6818,
+        "specificity": 0.8,
+        "f1_score": 0.7692,
+        "confusion_matrix": {
+          "tn": 8,
+          "fp": 2,
+          "fn": 7,
+          "tp": 15
+        },
+        "roc_auc": 0.7455,
+        "total_runtime_sec": 0.4192
+      },
+      "fold_details": [
+        {
+          "fold": 0,
+          "reduction": {
+            "method": "pca",
+            "explained_variance_ratio_sum": 0.577
+          },
+          "circuit": {
+            "n_qubits": 6,
+            "circuit_type": "basic_angle",
+            "depth": 1,
+            "num_parameters": 6,
+            "gate_counts": {
+              "ry": 6
+            },
+            "entanglement": "none"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": 0.01130869,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0249
+          }
+        },
+        {
+          "fold": 1,
+          "reduction": {
+            "method": "pca",
+            "explained_variance_ratio_sum": 0.5988
+          },
+          "circuit": {
+            "n_qubits": 6,
+            "circuit_type": "basic_angle",
+            "depth": 1,
+            "num_parameters": 6,
+            "gate_counts": {
+              "ry": 6
+            },
+            "entanglement": "none"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": 0.01121207,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0339
+          }
+        },
+        {
+          "fold": 2,
+          "reduction": {
+            "method": "pca",
+            "explained_variance_ratio_sum": 0.5543
+          },
+          "circuit": {
+            "n_qubits": 6,
+            "circuit_type": "basic_angle",
+            "depth": 1,
+            "num_parameters": 6,
+            "gate_counts": {
+              "ry": 6
+            },
+            "entanglement": "none"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": 0.01629162,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0415
+          }
+        },
+        {
+          "fold": 3,
+          "reduction": {
+            "method": "pca",
+            "explained_variance_ratio_sum": 0.5839
+          },
+          "circuit": {
+            "n_qubits": 6,
+            "circuit_type": "basic_angle",
+            "depth": 1,
+            "num_parameters": 6,
+            "gate_counts": {
+              "ry": 6
+            },
+            "entanglement": "none"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": 0.00653992,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0222
+          }
+        },
+        {
+          "fold": 4,
+          "reduction": {
+            "method": "pca",
+            "explained_variance_ratio_sum": 0.5873
+          },
+          "circuit": {
+            "n_qubits": 6,
+            "circuit_type": "basic_angle",
+            "depth": 1,
+            "num_parameters": 6,
+            "gate_counts": {
+              "ry": 6
+            },
+            "entanglement": "none"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": 0.00957524,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0221
+          }
+        }
+      ]
+    },
+    "entangling_angle_pca_6q": {
+      "metrics": {
+        "accuracy": 0.7188,
+        "balanced_accuracy": 0.7136,
+        "precision": 0.8421,
+        "sensitivity": 0.7273,
+        "specificity": 0.7,
+        "f1_score": 0.7805,
+        "confusion_matrix": {
+          "tn": 7,
+          "fp": 3,
+          "fn": 6,
+          "tp": 16
+        },
+        "roc_auc": 0.75,
+        "total_runtime_sec": 0.537
+      },
+      "fold_details": [
+        {
+          "fold": 0,
+          "reduction": {
+            "method": "pca",
+            "explained_variance_ratio_sum": 0.577
+          },
+          "circuit": {
+            "n_qubits": 6,
+            "circuit_type": "entangling_angle",
+            "depth": 7,
+            "num_parameters": 6,
+            "gate_counts": {
+              "ry": 6,
+              "rz": 6,
+              "cx": 5
+            },
+            "entanglement": "linear"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": 0.05321611,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.047
+          }
+        },
+        {
+          "fold": 1,
+          "reduction": {
+            "method": "pca",
+            "explained_variance_ratio_sum": 0.5988
+          },
+          "circuit": {
+            "n_qubits": 6,
+            "circuit_type": "entangling_angle",
+            "depth": 7,
+            "num_parameters": 6,
+            "gate_counts": {
+              "ry": 6,
+              "rz": 6,
+              "cx": 5
+            },
+            "entanglement": "linear"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": 0.04621102,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0457
+          }
+        },
+        {
+          "fold": 2,
+          "reduction": {
+            "method": "pca",
+            "explained_variance_ratio_sum": 0.5543
+          },
+          "circuit": {
+            "n_qubits": 6,
+            "circuit_type": "entangling_angle",
+            "depth": 7,
+            "num_parameters": 6,
+            "gate_counts": {
+              "ry": 6,
+              "rz": 6,
+              "cx": 5
+            },
+            "entanglement": "linear"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": 0.05807611,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0516
+          }
+        },
+        {
+          "fold": 3,
+          "reduction": {
+            "method": "pca",
+            "explained_variance_ratio_sum": 0.5839
+          },
+          "circuit": {
+            "n_qubits": 6,
+            "circuit_type": "entangling_angle",
+            "depth": 7,
+            "num_parameters": 6,
+            "gate_counts": {
+              "ry": 6,
+              "rz": 6,
+              "cx": 5
+            },
+            "entanglement": "linear"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": 0.041792,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0702
+          }
+        },
+        {
+          "fold": 4,
+          "reduction": {
+            "method": "pca",
+            "explained_variance_ratio_sum": 0.5873
+          },
+          "circuit": {
+            "n_qubits": 6,
+            "circuit_type": "entangling_angle",
+            "depth": 7,
+            "num_parameters": 6,
+            "gate_counts": {
+              "ry": 6,
+              "rz": 6,
+              "cx": 5
+            },
+            "entanglement": "linear"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": 0.03851623,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0603
+          }
+        }
+      ]
+    },
+    "basic_angle_selectkbest_6q": {
+      "metrics": {
+        "accuracy": 0.7812,
+        "balanced_accuracy": 0.7318,
+        "precision": 0.8261,
+        "sensitivity": 0.8636,
+        "specificity": 0.6,
+        "f1_score": 0.8444,
+        "confusion_matrix": {
+          "tn": 6,
+          "fp": 4,
+          "fn": 3,
+          "tp": 19
+        },
+        "roc_auc": 0.8136,
+        "total_runtime_sec": 0.3012
+      },
+      "fold_details": [
+        {
+          "fold": 0,
+          "reduction": {
+            "method": "selectkbest",
+            "selected_indices": [
+              459,
+              540,
+              1693,
+              2682,
+              2774,
+              4244
+            ]
+          },
+          "circuit": {
+            "n_qubits": 6,
+            "circuit_type": "basic_angle",
+            "depth": 1,
+            "num_parameters": 6,
+            "gate_counts": {
+              "ry": 6
+            },
+            "entanglement": "none"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": 0.01915719,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0195
+          }
+        },
+        {
+          "fold": 1,
+          "reduction": {
+            "method": "selectkbest",
+            "selected_indices": [
+              136,
+              664,
+              1145,
+              2081,
+              3147,
+              4244
+            ]
+          },
+          "circuit": {
+            "n_qubits": 6,
+            "circuit_type": "basic_angle",
+            "depth": 1,
+            "num_parameters": 6,
+            "gate_counts": {
+              "ry": 6
+            },
+            "entanglement": "none"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": 0.00266938,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0192
+          }
+        },
+        {
+          "fold": 2,
+          "reduction": {
+            "method": "selectkbest",
+            "selected_indices": [
+              136,
+              160,
+              2029,
+              2641,
+              2774,
+              4244
+            ]
+          },
+          "circuit": {
+            "n_qubits": 6,
+            "circuit_type": "basic_angle",
+            "depth": 1,
+            "num_parameters": 6,
+            "gate_counts": {
+              "ry": 6
+            },
+            "entanglement": "none"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": 0.00440782,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0194
+          }
+        },
+        {
+          "fold": 3,
+          "reduction": {
+            "method": "selectkbest",
+            "selected_indices": [
+              369,
+              1546,
+              1894,
+              3784,
+              3807,
+              4244
+            ]
+          },
+          "circuit": {
+            "n_qubits": 6,
+            "circuit_type": "basic_angle",
+            "depth": 1,
+            "num_parameters": 6,
+            "gate_counts": {
+              "ry": 6
+            },
+            "entanglement": "none"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": 0.00290049,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0246
+          }
+        },
+        {
+          "fold": 4,
+          "reduction": {
+            "method": "selectkbest",
+            "selected_indices": [
+              529,
+              1546,
+              1882,
+              3807,
+              3939,
+              4244
+            ]
+          },
+          "circuit": {
+            "n_qubits": 6,
+            "circuit_type": "basic_angle",
+            "depth": 1,
+            "num_parameters": 6,
+            "gate_counts": {
+              "ry": 6
+            },
+            "entanglement": "none"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": 0.00646946,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0265
+          }
+        }
+      ]
+    },
+    "entangling_angle_selectkbest_6q": {
+      "metrics": {
+        "accuracy": 0.7812,
+        "balanced_accuracy": 0.7318,
+        "precision": 0.8261,
+        "sensitivity": 0.8636,
+        "specificity": 0.6,
+        "f1_score": 0.8444,
+        "confusion_matrix": {
+          "tn": 6,
+          "fp": 4,
+          "fn": 3,
+          "tp": 19
+        },
+        "roc_auc": 0.8227,
+        "total_runtime_sec": 0.7364
+      },
+      "fold_details": [
+        {
+          "fold": 0,
+          "reduction": {
+            "method": "selectkbest",
+            "selected_indices": [
+              459,
+              540,
+              1693,
+              2682,
+              2774,
+              4244
+            ]
+          },
+          "circuit": {
+            "n_qubits": 6,
+            "circuit_type": "entangling_angle",
+            "depth": 7,
+            "num_parameters": 6,
+            "gate_counts": {
+              "ry": 6,
+              "rz": 6,
+              "cx": 5
+            },
+            "entanglement": "linear"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": 0.06198505,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0756
+          }
+        },
+        {
+          "fold": 1,
+          "reduction": {
+            "method": "selectkbest",
+            "selected_indices": [
+              136,
+              664,
+              1145,
+              2081,
+              3147,
+              4244
+            ]
+          },
+          "circuit": {
+            "n_qubits": 6,
+            "circuit_type": "entangling_angle",
+            "depth": 7,
+            "num_parameters": 6,
+            "gate_counts": {
+              "ry": 6,
+              "rz": 6,
+              "cx": 5
+            },
+            "entanglement": "linear"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": 0.00962475,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0653
+          }
+        },
+        {
+          "fold": 2,
+          "reduction": {
+            "method": "selectkbest",
+            "selected_indices": [
+              136,
+              160,
+              2029,
+              2641,
+              2774,
+              4244
+            ]
+          },
+          "circuit": {
+            "n_qubits": 6,
+            "circuit_type": "entangling_angle",
+            "depth": 7,
+            "num_parameters": 6,
+            "gate_counts": {
+              "ry": 6,
+              "rz": 6,
+              "cx": 5
+            },
+            "entanglement": "linear"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": 0.03093821,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.1454
+          }
+        },
+        {
+          "fold": 3,
+          "reduction": {
+            "method": "selectkbest",
+            "selected_indices": [
+              369,
+              1546,
+              1894,
+              3784,
+              3807,
+              4244
+            ]
+          },
+          "circuit": {
+            "n_qubits": 6,
+            "circuit_type": "entangling_angle",
+            "depth": 7,
+            "num_parameters": 6,
+            "gate_counts": {
+              "ry": 6,
+              "rz": 6,
+              "cx": 5
+            },
+            "entanglement": "linear"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": 0.01140957,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0715
+          }
+        },
+        {
+          "fold": 4,
+          "reduction": {
+            "method": "selectkbest",
+            "selected_indices": [
+              529,
+              1546,
+              1882,
+              3807,
+              3939,
+              4244
+            ]
+          },
+          "circuit": {
+            "n_qubits": 6,
+            "circuit_type": "entangling_angle",
+            "depth": 7,
+            "num_parameters": 6,
+            "gate_counts": {
+              "ry": 6,
+              "rz": 6,
+              "cx": 5
+            },
+            "entanglement": "linear"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": 0.0223073,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.1003
+          }
+        }
+      ]
+    },
+    "basic_angle_pca_8q": {
+      "metrics": {
+        "accuracy": 0.75,
+        "balanced_accuracy": 0.7636,
+        "precision": 0.8889,
+        "sensitivity": 0.7273,
+        "specificity": 0.8,
+        "f1_score": 0.8,
+        "confusion_matrix": {
+          "tn": 8,
+          "fp": 2,
+          "fn": 6,
+          "tp": 16
+        },
+        "roc_auc": 0.7455,
+        "total_runtime_sec": 0.7451
+      },
+      "fold_details": [
+        {
+          "fold": 0,
+          "reduction": {
+            "method": "pca",
+            "explained_variance_ratio_sum": 0.6402
+          },
+          "circuit": {
+            "n_qubits": 8,
+            "circuit_type": "basic_angle",
+            "depth": 1,
+            "num_parameters": 8,
+            "gate_counts": {
+              "ry": 8
+            },
+            "entanglement": "none"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": 0.04848391,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0763
+          }
+        },
+        {
+          "fold": 1,
+          "reduction": {
+            "method": "pca",
+            "explained_variance_ratio_sum": 0.6591
+          },
+          "circuit": {
+            "n_qubits": 8,
+            "circuit_type": "basic_angle",
+            "depth": 1,
+            "num_parameters": 8,
+            "gate_counts": {
+              "ry": 8
+            },
+            "entanglement": "none"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": 0.03431263,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0671
+          }
+        },
+        {
+          "fold": 2,
+          "reduction": {
+            "method": "pca",
+            "explained_variance_ratio_sum": 0.6186
+          },
+          "circuit": {
+            "n_qubits": 8,
+            "circuit_type": "basic_angle",
+            "depth": 1,
+            "num_parameters": 8,
+            "gate_counts": {
+              "ry": 8
+            },
+            "entanglement": "none"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": 0.04551311,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0514
+          }
+        },
+        {
+          "fold": 3,
+          "reduction": {
+            "method": "pca",
+            "explained_variance_ratio_sum": 0.6436
+          },
+          "circuit": {
+            "n_qubits": 8,
+            "circuit_type": "basic_angle",
+            "depth": 1,
+            "num_parameters": 8,
+            "gate_counts": {
+              "ry": 8
+            },
+            "entanglement": "none"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": 0.03409724,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0605
+          }
+        },
+        {
+          "fold": 4,
+          "reduction": {
+            "method": "pca",
+            "explained_variance_ratio_sum": 0.6488
+          },
+          "circuit": {
+            "n_qubits": 8,
+            "circuit_type": "basic_angle",
+            "depth": 1,
+            "num_parameters": 8,
+            "gate_counts": {
+              "ry": 8
+            },
+            "entanglement": "none"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": 0.04453372,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0939
+          }
+        }
+      ]
+    },
+    "entangling_angle_pca_8q": {
+      "metrics": {
+        "accuracy": 0.75,
+        "balanced_accuracy": 0.7364,
+        "precision": 0.85,
+        "sensitivity": 0.7727,
+        "specificity": 0.7,
+        "f1_score": 0.8095,
+        "confusion_matrix": {
+          "tn": 7,
+          "fp": 3,
+          "fn": 5,
+          "tp": 17
+        },
+        "roc_auc": 0.7409,
+        "total_runtime_sec": 0.9232
+      },
+      "fold_details": [
+        {
+          "fold": 0,
+          "reduction": {
+            "method": "pca",
+            "explained_variance_ratio_sum": 0.6402
+          },
+          "circuit": {
+            "n_qubits": 8,
+            "circuit_type": "entangling_angle",
+            "depth": 9,
+            "num_parameters": 8,
+            "gate_counts": {
+              "ry": 8,
+              "rz": 8,
+              "cx": 7
+            },
+            "entanglement": "linear"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": 0.15751508,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0868
+          }
+        },
+        {
+          "fold": 1,
+          "reduction": {
+            "method": "pca",
+            "explained_variance_ratio_sum": 0.6591
+          },
+          "circuit": {
+            "n_qubits": 8,
+            "circuit_type": "entangling_angle",
+            "depth": 9,
+            "num_parameters": 8,
+            "gate_counts": {
+              "ry": 8,
+              "rz": 8,
+              "cx": 7
+            },
+            "entanglement": "linear"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": 0.11145538,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0809
+          }
+        },
+        {
+          "fold": 2,
+          "reduction": {
+            "method": "pca",
+            "explained_variance_ratio_sum": 0.6186
+          },
+          "circuit": {
+            "n_qubits": 8,
+            "circuit_type": "entangling_angle",
+            "depth": 9,
+            "num_parameters": 8,
+            "gate_counts": {
+              "ry": 8,
+              "rz": 8,
+              "cx": 7
+            },
+            "entanglement": "linear"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": 0.12013139,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.1151
+          }
+        },
+        {
+          "fold": 3,
+          "reduction": {
+            "method": "pca",
+            "explained_variance_ratio_sum": 0.6436
+          },
+          "circuit": {
+            "n_qubits": 8,
+            "circuit_type": "entangling_angle",
+            "depth": 9,
+            "num_parameters": 8,
+            "gate_counts": {
+              "ry": 8,
+              "rz": 8,
+              "cx": 7
+            },
+            "entanglement": "linear"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": 0.10117215,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0909
+          }
+        },
+        {
+          "fold": 4,
+          "reduction": {
+            "method": "pca",
+            "explained_variance_ratio_sum": 0.6488
+          },
+          "circuit": {
+            "n_qubits": 8,
+            "circuit_type": "entangling_angle",
+            "depth": 9,
+            "num_parameters": 8,
+            "gate_counts": {
+              "ry": 8,
+              "rz": 8,
+              "cx": 7
+            },
+            "entanglement": "linear"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": 0.16504078,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0877
+          }
+        }
+      ]
+    },
+    "basic_angle_selectkbest_8q": {
+      "metrics": {
+        "accuracy": 0.6562,
+        "balanced_accuracy": 0.5864,
+        "precision": 0.7391,
+        "sensitivity": 0.7727,
+        "specificity": 0.4,
+        "f1_score": 0.7556,
+        "confusion_matrix": {
+          "tn": 4,
+          "fp": 6,
+          "fn": 5,
+          "tp": 17
+        },
+        "roc_auc": 0.7682,
+        "total_runtime_sec": 0.3374
+      },
+      "fold_details": [
+        {
+          "fold": 0,
+          "reduction": {
+            "method": "selectkbest",
+            "selected_indices": [
+              459,
+              540,
+              1693,
+              2682,
+              2705,
+              2774,
+              2958,
+              4244
+            ]
+          },
+          "circuit": {
+            "n_qubits": 8,
+            "circuit_type": "basic_angle",
+            "depth": 1,
+            "num_parameters": 8,
+            "gate_counts": {
+              "ry": 8
+            },
+            "entanglement": "none"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": 0.0550485,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0296
+          }
+        },
+        {
+          "fold": 1,
+          "reduction": {
+            "method": "selectkbest",
+            "selected_indices": [
+              136,
+              162,
+              664,
+              1145,
+              2081,
+              2110,
+              3147,
+              4244
+            ]
+          },
+          "circuit": {
+            "n_qubits": 8,
+            "circuit_type": "basic_angle",
+            "depth": 1,
+            "num_parameters": 8,
+            "gate_counts": {
+              "ry": 8
+            },
+            "entanglement": "none"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": 0.02186672,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0267
+          }
+        },
+        {
+          "fold": 2,
+          "reduction": {
+            "method": "selectkbest",
+            "selected_indices": [
+              136,
+              160,
+              2029,
+              2641,
+              2774,
+              2825,
+              3581,
+              4244
+            ]
+          },
+          "circuit": {
+            "n_qubits": 8,
+            "circuit_type": "basic_angle",
+            "depth": 1,
+            "num_parameters": 8,
+            "gate_counts": {
+              "ry": 8
+            },
+            "entanglement": "none"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": 0.05658004,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0253
+          }
+        },
+        {
+          "fold": 3,
+          "reduction": {
+            "method": "selectkbest",
+            "selected_indices": [
+              369,
+              1546,
+              1894,
+              3287,
+              3784,
+              3807,
+              4244,
+              4832
+            ]
+          },
+          "circuit": {
+            "n_qubits": 8,
+            "circuit_type": "basic_angle",
+            "depth": 1,
+            "num_parameters": 8,
+            "gate_counts": {
+              "ry": 8
+            },
+            "entanglement": "none"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": 0.03771093,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0275
+          }
+        },
+        {
+          "fold": 4,
+          "reduction": {
+            "method": "selectkbest",
+            "selected_indices": [
+              529,
+              1546,
+              1882,
+              3664,
+              3807,
+              3939,
+              4244,
+              4849
+            ]
+          },
+          "circuit": {
+            "n_qubits": 8,
+            "circuit_type": "basic_angle",
+            "depth": 1,
+            "num_parameters": 8,
+            "gate_counts": {
+              "ry": 8
+            },
+            "entanglement": "none"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": 0.02998965,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0381
+          }
+        }
+      ]
+    },
+    "entangling_angle_selectkbest_8q": {
+      "metrics": {
+        "accuracy": 0.7188,
+        "balanced_accuracy": 0.6864,
+        "precision": 0.8095,
+        "sensitivity": 0.7727,
+        "specificity": 0.6,
+        "f1_score": 0.7907,
+        "confusion_matrix": {
+          "tn": 6,
+          "fp": 4,
+          "fn": 5,
+          "tp": 17
+        },
+        "roc_auc": 0.7455,
+        "total_runtime_sec": 0.6486
+      },
+      "fold_details": [
+        {
+          "fold": 0,
+          "reduction": {
+            "method": "selectkbest",
+            "selected_indices": [
+              459,
+              540,
+              1693,
+              2682,
+              2705,
+              2774,
+              2958,
+              4244
+            ]
+          },
+          "circuit": {
+            "n_qubits": 8,
+            "circuit_type": "entangling_angle",
+            "depth": 9,
+            "num_parameters": 8,
+            "gate_counts": {
+              "ry": 8,
+              "rz": 8,
+              "cx": 7
+            },
+            "entanglement": "linear"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": 0.13176104,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0835
+          }
+        },
+        {
+          "fold": 1,
+          "reduction": {
+            "method": "selectkbest",
+            "selected_indices": [
+              136,
+              162,
+              664,
+              1145,
+              2081,
+              2110,
+              3147,
+              4244
+            ]
+          },
+          "circuit": {
+            "n_qubits": 8,
+            "circuit_type": "entangling_angle",
+            "depth": 9,
+            "num_parameters": 8,
+            "gate_counts": {
+              "ry": 8,
+              "rz": 8,
+              "cx": 7
+            },
+            "entanglement": "linear"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": 0.05772642,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0964
+          }
+        },
+        {
+          "fold": 2,
+          "reduction": {
+            "method": "selectkbest",
+            "selected_indices": [
+              136,
+              160,
+              2029,
+              2641,
+              2774,
+              2825,
+              3581,
+              4244
+            ]
+          },
+          "circuit": {
+            "n_qubits": 8,
+            "circuit_type": "entangling_angle",
+            "depth": 9,
+            "num_parameters": 8,
+            "gate_counts": {
+              "ry": 8,
+              "rz": 8,
+              "cx": 7
+            },
+            "entanglement": "linear"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": 0.1552064,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0778
+          }
+        },
+        {
+          "fold": 3,
+          "reduction": {
+            "method": "selectkbest",
+            "selected_indices": [
+              369,
+              1546,
+              1894,
+              3287,
+              3784,
+              3807,
+              4244,
+              4832
+            ]
+          },
+          "circuit": {
+            "n_qubits": 8,
+            "circuit_type": "entangling_angle",
+            "depth": 9,
+            "num_parameters": 8,
+            "gate_counts": {
+              "ry": 8,
+              "rz": 8,
+              "cx": 7
+            },
+            "entanglement": "linear"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": 0.08954204,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0693
+          }
+        },
+        {
+          "fold": 4,
+          "reduction": {
+            "method": "selectkbest",
+            "selected_indices": [
+              529,
+              1546,
+              1882,
+              3664,
+              3807,
+              3939,
+              4244,
+              4849
+            ]
+          },
+          "circuit": {
+            "n_qubits": 8,
+            "circuit_type": "entangling_angle",
+            "depth": 9,
+            "num_parameters": 8,
+            "gate_counts": {
+              "ry": 8,
+              "rz": 8,
+              "cx": 7
+            },
+            "entanglement": "linear"
+          },
+          "kernel_validation": {
+            "all_finite": true,
+            "symmetric": true,
+            "diagonal_approx_one": true,
+            "min_eigenvalue": 0.08682553,
+            "psd_within_tol": true,
+            "kernel_time_sec": 0.0843
+          }
+        }
+      ]
+    }
+  },
+  "skipped": []
+}

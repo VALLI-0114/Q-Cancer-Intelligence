@@ -1,0 +1,26 @@
+{
+  "study": "Stage 06.2.1.2 Cross-Platform Harmonization Feasibility: GSE149438 vs GSE214344",
+  "gse149438_profile": {
+    "platform": "GPL24676 (Illumina NovaSeq 6000 bisulfite sequencing)",
+    "total_gsms": 300,
+    "unique_alternate_ids": 300,
+    "cancer_samples": 254,
+    "normal_controls": 46,
+    "cancer_types": {"PDAC": 74, "ESCC": 48, "HCC": 43, "CRC": 40, "GC": 37, "EAC": 12}
+  },
+  "gse214344_profile": {
+    "platform": "GPL21145 (Illumina Infinium MethylationEPIC BeadChip)",
+    "total_gsms": 12,
+    "cancer_samples": 7,
+    "healthy_controls": 5,
+    "cancer_types": {"Luminal B breast cancer": 7}
+  },
+  "harmonization_assessment": {
+    "participant_uniqueness": "300/300 unique alternate IDs in GEO; 3-record difference vs publication (297) is due to 3 additional deposited samples.",
+    "feature_compatibility": "INCOMPATIBLE_DIRECTLY (sequencing genomic regions vs EPIC cg-probe IDs; requires BED/hg19-hg38 coordinate liftover and region-level aggregation).",
+    "measurement_compatibility": "DIFFERENT_ASSAY_DISTRIBUTIONS (bisulfite sequencing read-level methylation ratios vs array M/(M+U+100) beta values).",
+    "cancer_type_compatibility": "DIFFERENT_CANCER_TYPES (GI cancers vs Luminal B breast cancer).",
+    "final_determination": "SEPARATE_PLASMA_CFDNA_RESEARCH_EXPERIMENT_ONLY",
+    "supports_direct_gse214344_validation": false
+  }
+}

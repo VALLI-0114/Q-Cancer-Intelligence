@@ -1,0 +1,50 @@
+{
+  "models": [
+    {
+      "model": "logistic_regression",
+      "accuracy": 0.72,
+      "balanced_accuracy": 0.6566,
+      "precision": 0.9048,
+      "sensitivity": 0.748,
+      "specificity": 0.5652,
+      "f1_score": 0.819,
+      "roc_auc": 0.7534,
+      "family": "Classical"
+    },
+    {
+      "model": "linear_svm",
+      "accuracy": 0.7067,
+      "balanced_accuracy": 0.6577,
+      "precision": 0.9069,
+      "sensitivity": 0.7283,
+      "specificity": 0.587,
+      "f1_score": 0.8079,
+      "roc_auc": 0.7409,
+      "family": "Classical"
+    },
+    {
+      "model": "rbf_svm",
+      "accuracy": 0.6833,
+      "balanced_accuracy": 0.6973,
+      "precision": 0.9297,
+      "sensitivity": 0.6772,
+      "specificity": 0.7174,
+      "f1_score": 0.7836,
+      "roc_auc": 0.7455,
+      "family": "Classical"
+    },
+    {
+      "model": "random_forest",
+      "accuracy": 0.8433,
+      "balanced_accuracy": 0.5069,
+      "precision": 0.8485,
+      "sensitivity": 0.9921,
+      "specificity": 0.0217,
+      "f1_score": 0.9147,
+      "roc_auc": 0.7225,
+      "family": "Classical"
+    }
+  ],
+  "best_balanced_acc": "rbf_svm (0.6973)",
+  "best_roc_auc": "logistic_regression (0.7534)"
+}

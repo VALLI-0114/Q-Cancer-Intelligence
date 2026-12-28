@@ -1,0 +1,26 @@
+{
+  "logistic_regression": {
+    "tn": 26,
+    "fp": 20,
+    "fn": 64,
+    "tp": 190
+  },
+  "linear_svm": {
+    "tn": 27,
+    "fp": 19,
+    "fn": 69,
+    "tp": 185
+  },
+  "rbf_svm": {
+    "tn": 33,
+    "fp": 13,
+    "fn": 82,
+    "tp": 172
+  },
+  "random_forest": {
+    "tn": 1,
+    "fp": 45,
+    "fn": 2,
+    "tp": 252
+  }
+}

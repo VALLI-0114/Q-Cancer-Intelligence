@@ -1,0 +1,98 @@
+{
+  "basic_angle_pca_2q": {
+    "tn": 40,
+    "fp": 6,
+    "fn": 160,
+    "tp": 94
+  },
+  "entangling_angle_pca_2q": {
+    "tn": 41,
+    "fp": 5,
+    "fn": 151,
+    "tp": 103
+  },
+  "basic_angle_selectkbest_2q": {
+    "tn": 37,
+    "fp": 9,
+    "fn": 92,
+    "tp": 162
+  },
+  "entangling_angle_selectkbest_2q": {
+    "tn": 35,
+    "fp": 11,
+    "fn": 95,
+    "tp": 159
+  },
+  "basic_angle_pca_4q": {
+    "tn": 40,
+    "fp": 6,
+    "fn": 128,
+    "tp": 126
+  },
+  "entangling_angle_pca_4q": {
+    "tn": 36,
+    "fp": 10,
+    "fn": 112,
+    "tp": 142
+  },
+  "basic_angle_selectkbest_4q": {
+    "tn": 35,
+    "fp": 11,
+    "fn": 103,
+    "tp": 151
+  },
+  "entangling_angle_selectkbest_4q": {
+    "tn": 36,
+    "fp": 10,
+    "fn": 108,
+    "tp": 146
+  },
+  "basic_angle_pca_6q": {
+    "tn": 37,
+    "fp": 9,
+    "fn": 112,
+    "tp": 142
+  },
+  "entangling_angle_pca_6q": {
+    "tn": 37,
+    "fp": 9,
+    "fn": 104,
+    "tp": 150
+  },
+  "basic_angle_selectkbest_6q": {
+    "tn": 34,
+    "fp": 12,
+    "fn": 97,
+    "tp": 157
+  },
+  "entangling_angle_selectkbest_6q": {
+    "tn": 37,
+    "fp": 9,
+    "fn": 108,
+    "tp": 146
+  },
+  "basic_angle_pca_8q": {
+    "tn": 36,
+    "fp": 10,
+    "fn": 116,
+    "tp": 138
+  },
+  "entangling_angle_pca_8q": {
+    "tn": 32,
+    "fp": 14,
+    "fn": 108,
+    "tp": 146
+  },
+  "basic_angle_selectkbest_8q": {
+    "tn": 35,
+    "fp": 11,
+    "fn": 99,
+    "tp": 155
+  },
+  "entangling_angle_selectkbest_8q": {
+    "tn": 34,
+    "fp": 12,
+    "fn": 102,
+    "tp": 152
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "status": "STAGE06_1_7_COMPLETED",
+  "total_gsm_records": 48,
+  "label_counts": {
+    "CANCER_TISSUE": 23,
+    "OTHER_DISEASE": 12,
+    "OTHER_CONTROL": 10,
+    "UNKNOWN": 3
+  },
+  "material_counts": {
+    "Prostate cancer tissue (FFPE)": 23,
+    "Pre-neoplastic prostate tissue (FFPE)": 12,
+    "Benign prostate tissue (FFPE)": 10,
+    "Peripheral blood / whole blood": 3
+  },
+  "tissue_validation_eligibility": "NOT_ELIGIBLE"
+}

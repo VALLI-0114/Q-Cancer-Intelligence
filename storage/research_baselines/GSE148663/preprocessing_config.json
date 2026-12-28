@@ -1,0 +1,9 @@
+{
+  "dataset_accession": "GSE148663",
+  "pipeline_steps": [
+    "SimpleImputer(median)",
+    "StandardScaler()",
+    "SelectKBest(f_classif, k=50)",
+    "Classifier"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "GSE214344": {
+    "geo_accession": "GSE214344",
+    "status": "PREPROCESSED_WITH_SMALL_COHORT_WARNING",
+    "warning": "Small cohort (N=12: 7 Cancer, 5 Healthy control). Use strict CV in Stage 03.",
+    "probes_inspected": 50000,
+    "probes_after_pval_filter": 1890,
+    "features_selected": 100,
+    "train_samples": 9,
+    "test_samples": 3
+  },
+  "GSE148663": {
+    "geo_accession": "GSE148663",
+    "status": "READY_FOR_STAGE03_EXPLORATORY_CV",
+    "note": "32 Peripheral blood leukocyte DNA samples (22 Cancer, 10 Healthy control)."
+  },
+  "GSE207998": {
+    "geo_accession": "GSE207998",
+    "status": "EXCLUDED_FROM_BINARY_CLASSIFICATION",
+    "note": "123 Tumour tissue samples, 0 healthy controls. Requires control cohort."
+  },
+  "GSE97932": {
+    "geo_accession": "GSE97932",
+    "status": "EXCLUDED_UNVERIFIED_LABELS",
+    "note": "654 Serum-derived DNA samples; labels unverified in GEO."
+  },
+  "figures_generated": [
+    "C:\\Q Cancer\\q-cancer-intelligence\\storage\\reports\\figures\\class_distribution.png"
+  ]
+}

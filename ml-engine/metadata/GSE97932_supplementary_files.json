@@ -1,0 +1,18 @@
+[
+  {
+    "filename": "GSE97932_series_matrix.txt.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE97nnn/GSE97932/matrix/GSE97932_series_matrix.txt.gz",
+    "category": "series_matrix",
+    "priority": 1,
+    "download_recommended": true,
+    "notes": "Official GEO Series Matrix file"
+  },
+  {
+    "filename": "GSE97932_KangZhang_et.all_2017_processed_LUNC_data.txt.gz",
+    "url": "ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE97nnn/GSE97932/suppl/GSE97932_KangZhang_et.all_2017_processed_LUNC_data.txt.gz",
+    "category": "processed_matrix",
+    "priority": 1,
+    "download_recommended": true,
+    "notes": "Processed methylation/expression matrix or signal file (Priority 1)"
+  }
+]

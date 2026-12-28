@@ -1,0 +1,22 @@
+{
+  "geo_accession": "GSE97932",
+  "total_samples": 654,
+  "sample_type_distribution": {
+    "Serum-derived DNA": 654
+  },
+  "verified_label_distribution": {
+    "Unverified": 654
+  },
+  "platforms": {
+    "GPL16791": {
+      "platform_id": "GPL16791",
+      "title": "Illumina HiSeq 2500 (Homo sapiens)",
+      "technology": "high-throughput sequencing",
+      "organism": "Homo sapiens"
+    }
+  },
+  "sra_relations": [
+    "BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA383370",
+    "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRP104169"
+  ]
+}

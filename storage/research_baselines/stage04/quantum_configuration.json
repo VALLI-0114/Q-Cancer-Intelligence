@@ -1,0 +1,20 @@
+{
+  "seed": 42,
+  "n_splits": 5,
+  "qubit_counts": [
+    2,
+    4,
+    6,
+    8
+  ],
+  "reduction_methods": [
+    "pca",
+    "selectkbest"
+  ],
+  "circuit_types": [
+    "basic_angle",
+    "entangling_angle"
+  ],
+  "svm_c": 1.0,
+  "backend_name": "qiskit.quantum_info.Statevector (exact noiseless simulator)"
+}

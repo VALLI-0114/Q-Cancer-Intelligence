@@ -1,0 +1,25 @@
+{
+  "stage": "02.5",
+  "decisions": {
+    "GSE214344": {
+      "decision": "APPROVED_FOR_EXPLORATORY_CLASSIFICATION",
+      "reason": "12 plasma cfDNA samples (7 Cancer, 5 Healthy control) with verified labels and detection p-val QC. Small-cohort warning applies."
+    },
+    "GSE148663": {
+      "decision": "APPROVED_FOR_EXPLORATORY_CLASSIFICATION",
+      "reason": "32 peripheral blood leukocyte DNA samples (22 Cancer, 10 Healthy control) with verified labels. Keep separate from plasma cfDNA."
+    },
+    "GSE207998": {
+      "decision": "REQUIRES_CONTROL_COHORT",
+      "reason": "123 tumour-tissue samples with 0 healthy controls. Suitable for subtype exploration only if framed as tumour-only."
+    },
+    "GSE97932": {
+      "decision": "REQUIRES_LABEL_VERIFICATION",
+      "reason": "654 serum-derived cfDNA samples, but cancer/control labels are unverified in GEO metadata."
+    }
+  },
+  "unresolved_issues": [
+    "GSE97932 cancer/control labels unverified in GEO metadata",
+    "GSE207998 lacks healthy control cohort"
+  ]
+}

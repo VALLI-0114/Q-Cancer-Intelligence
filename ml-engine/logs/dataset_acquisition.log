@@ -1,0 +1,171 @@
+2026-12-27 20:24:05 | INFO     | q_cancer.data_acquisition.pipeline | Pipeline started
+2026-12-27 20:24:05 | INFO     | q_cancer.data_acquisition.pipeline | === Processing GSE97932 (Lung cancer) ===
+2026-12-27 20:24:05 | INFO     | q_cancer.data_acquisition.geo_client | Fetching GEO series GSE97932 into C:\Q Cancer\q-cancer-intelligence\ml-engine\downloads\GSE97932
+2026-12-27 20:24:13 | INFO     | q_cancer.data_acquisition.metadata_extractor | Saved 654 sample metadata rows to C:\Q Cancer\q-cancer-intelligence\ml-engine\metadata\GSE97932_metadata.csv
+2026-12-27 20:24:15 | INFO     | q_cancer.data_acquisition.downloader | Downloaded GSE97932_series_matrix.txt.gz (20251 bytes, sha256=dcf432a29c96...)
+2026-12-27 20:24:19 | INFO     | q_cancer.data_acquisition.downloader | Downloaded GSE97932_KangZhang_et.all_2017_processed_LUNC_data.txt.gz (1230007 bytes, sha256=4ecd33789096...)
+2026-12-27 20:24:20 | INFO     | q_cancer.data_acquisition.report_generator | Saved quality report: C:\Q Cancer\q-cancer-intelligence\ml-engine\validation\GSE97932_quality_report.json
+2026-12-27 20:24:20 | INFO     | q_cancer.data_acquisition.pipeline | === Processing GSE207998 (Triple-negative breast cancer) ===
+2026-12-27 20:24:20 | INFO     | q_cancer.data_acquisition.geo_client | Fetching GEO series GSE207998 into C:\Q Cancer\q-cancer-intelligence\ml-engine\downloads\GSE207998
+2026-12-27 20:26:40 | ERROR    | q_cancer.data_acquisition.pipeline | Unhandled error processing GSE207998: Download failed due to 'Downloaded size do not match the expected size for ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE207nnn/GSE207998/soft/GSE207998_family.soft.gz'. ID could be incorrect or the data might not be public yet.
+Traceback (most recent call last):
+  File "C:\Users\PRAVALLIKA\AppData\Local\Programs\Python\Python310\lib\site-packages\GEOparse\utils.py", line 80, in download_from_url
+    fn.download(silent=silent, force=force)
+  File "C:\Users\PRAVALLIKA\AppData\Local\Programs\Python\Python310\lib\site-packages\GEOparse\downloader.py", line 82, in download
+    _download()
+  File "C:\Users\PRAVALLIKA\AppData\Local\Programs\Python\Python310\lib\site-packages\GEOparse\downloader.py", line 53, in _download
+    self._download_ftp(silent=silent)
+  File "C:\Users\PRAVALLIKA\AppData\Local\Programs\Python\Python310\lib\site-packages\GEOparse\downloader.py", line 190, in _download_ftp
+    raise ValueError(
+ValueError: Downloaded size do not match the expected size for ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE207nnn/GSE207998/soft/GSE207998_family.soft.gz
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Q Cancer\q-cancer-intelligence\ml-engine\data_acquisition\pipeline.py", line 107, in main
+    res = process_dataset(
+  File "C:\Q Cancer\q-cancer-intelligence\ml-engine\data_acquisition\pipeline.py", line 40, in process_dataset
+    series = fetch_geo_series(acc, ds_cfg.download_dir)
+  File "C:\Q Cancer\q-cancer-intelligence\ml-engine\data_acquisition\geo_client.py", line 43, in fetch_geo_series
+    gse = GEOparse.get_GEO(geo=accession, destdir=str(destdir), silent=True)
+  File "C:\Users\PRAVALLIKA\AppData\Local\Programs\Python\Python310\lib\site-packages\GEOparse\GEOparse.py", line 96, in get_GEO
+    filepath, geotype = get_GEO_file(
+  File "C:\Users\PRAVALLIKA\AppData\Local\Programs\Python\Python310\lib\site-packages\GEOparse\GEOparse.py", line 263, in get_GEO_file
+    utils.download_from_url(url, filepath, silent=silent, aspera=aspera)
+  File "C:\Users\PRAVALLIKA\AppData\Local\Programs\Python\Python310\lib\site-packages\GEOparse\utils.py", line 82, in download_from_url
+    raise IOError(
+OSError: Download failed due to 'Downloaded size do not match the expected size for ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE207nnn/GSE207998/soft/GSE207998_family.soft.gz'. ID could be incorrect or the data might not be public yet.
+2026-12-27 20:26:40 | INFO     | q_cancer.data_acquisition.pipeline | === Processing GSE148663 (Breast cancer) ===
+2026-12-27 20:26:40 | INFO     | q_cancer.data_acquisition.geo_client | Fetching GEO series GSE148663 into C:\Q Cancer\q-cancer-intelligence\ml-engine\downloads\GSE148663
+2026-12-27 20:30:27 | ERROR    | q_cancer.data_acquisition.pipeline | Unhandled error processing GSE148663: Download failed due to 'Downloaded size do not match the expected size for ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE148nnn/GSE148663/soft/GSE148663_family.soft.gz'. ID could be incorrect or the data might not be public yet.
+Traceback (most recent call last):
+  File "C:\Users\PRAVALLIKA\AppData\Local\Programs\Python\Python310\lib\site-packages\GEOparse\utils.py", line 80, in download_from_url
+    fn.download(silent=silent, force=force)
+  File "C:\Users\PRAVALLIKA\AppData\Local\Programs\Python\Python310\lib\site-packages\GEOparse\downloader.py", line 82, in download
+    _download()
+  File "C:\Users\PRAVALLIKA\AppData\Local\Programs\Python\Python310\lib\site-packages\GEOparse\downloader.py", line 53, in _download
+    self._download_ftp(silent=silent)
+  File "C:\Users\PRAVALLIKA\AppData\Local\Programs\Python\Python310\lib\site-packages\GEOparse\downloader.py", line 190, in _download_ftp
+    raise ValueError(
+ValueError: Downloaded size do not match the expected size for ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE148nnn/GSE148663/soft/GSE148663_family.soft.gz
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Q Cancer\q-cancer-intelligence\ml-engine\data_acquisition\pipeline.py", line 107, in main
+    res = process_dataset(
+  File "C:\Q Cancer\q-cancer-intelligence\ml-engine\data_acquisition\pipeline.py", line 40, in process_dataset
+    series = fetch_geo_series(acc, ds_cfg.download_dir)
+  File "C:\Q Cancer\q-cancer-intelligence\ml-engine\data_acquisition\geo_client.py", line 43, in fetch_geo_series
+    gse = GEOparse.get_GEO(geo=accession, destdir=str(destdir), silent=True)
+  File "C:\Users\PRAVALLIKA\AppData\Local\Programs\Python\Python310\lib\site-packages\GEOparse\GEOparse.py", line 96, in get_GEO
+    filepath, geotype = get_GEO_file(
+  File "C:\Users\PRAVALLIKA\AppData\Local\Programs\Python\Python310\lib\site-packages\GEOparse\GEOparse.py", line 263, in get_GEO_file
+    utils.download_from_url(url, filepath, silent=silent, aspera=aspera)
+  File "C:\Users\PRAVALLIKA\AppData\Local\Programs\Python\Python310\lib\site-packages\GEOparse\utils.py", line 82, in download_from_url
+    raise IOError(
+OSError: Download failed due to 'Downloaded size do not match the expected size for ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE148nnn/GSE148663/soft/GSE148663_family.soft.gz'. ID could be incorrect or the data might not be public yet.
+2026-12-27 20:30:27 | INFO     | q_cancer.data_acquisition.pipeline | === Processing GSE214344 (Breast cancer) ===
+2026-12-27 20:30:27 | INFO     | q_cancer.data_acquisition.geo_client | Fetching GEO series GSE214344 into C:\Q Cancer\q-cancer-intelligence\ml-engine\downloads\GSE214344
+2026-12-27 20:33:56 | INFO     | q_cancer.data_acquisition.metadata_extractor | Saved 12 sample metadata rows to C:\Q Cancer\q-cancer-intelligence\ml-engine\metadata\GSE214344_metadata.csv
+2026-12-27 20:34:41 | INFO     | q_cancer.data_acquisition.downloader | Downloaded GSE214344_series_matrix.txt.gz (71360056 bytes, sha256=0f9731121ec5...)
+2026-12-27 20:35:40 | INFO     | q_cancer.data_acquisition.downloader | Downloaded GSE214344_MatrixSignalGEO.txt.gz (116733575 bytes, sha256=48da6590a5a3...)
+2026-12-27 20:36:10 | INFO     | q_cancer.data_acquisition.report_generator | Saved quality report: C:\Q Cancer\q-cancer-intelligence\ml-engine\validation\GSE214344_quality_report.json
+2026-12-27 20:36:12 | INFO     | q_cancer.data_acquisition.dataset_inventory | Saved dataset inventory to C:\Q Cancer\q-cancer-intelligence\ml-engine\inventory\dataset_inventory.json and C:\Q Cancer\q-cancer-intelligence\ml-engine\inventory\dataset_inventory.csv
+2026-12-27 20:36:12 | INFO     | q_cancer.data_acquisition.report_generator | Generated HTML validation report: C:\Q Cancer\q-cancer-intelligence\ml-engine\validation\complete_dataset_validation_report.html
+2026-12-27 20:36:12 | INFO     | q_cancer.data_acquisition.pipeline | Pipeline finished
+2026-12-27 20:37:51 | INFO     | q_cancer.data_acquisition.pipeline | Pipeline started
+2026-12-27 20:37:51 | INFO     | q_cancer.data_acquisition.pipeline | === Processing GSE207998 (Triple-negative breast cancer) ===
+2026-12-27 20:37:51 | INFO     | q_cancer.data_acquisition.geo_client | Fetching GEO series GSE207998 into C:\Q Cancer\q-cancer-intelligence\ml-engine\downloads\GSE207998
+2026-12-27 20:38:59 | ERROR    | q_cancer.data_acquisition.pipeline | Unhandled error processing GSE207998: Download failed due to 'Downloaded size do not match the expected size for ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE207nnn/GSE207998/soft/GSE207998_family.soft.gz'. ID could be incorrect or the data might not be public yet.
+Traceback (most recent call last):
+  File "C:\Users\PRAVALLIKA\AppData\Local\Programs\Python\Python310\lib\site-packages\GEOparse\utils.py", line 80, in download_from_url
+    fn.download(silent=silent, force=force)
+  File "C:\Users\PRAVALLIKA\AppData\Local\Programs\Python\Python310\lib\site-packages\GEOparse\downloader.py", line 82, in download
+    _download()
+  File "C:\Users\PRAVALLIKA\AppData\Local\Programs\Python\Python310\lib\site-packages\GEOparse\downloader.py", line 53, in _download
+    self._download_ftp(silent=silent)
+  File "C:\Users\PRAVALLIKA\AppData\Local\Programs\Python\Python310\lib\site-packages\GEOparse\downloader.py", line 190, in _download_ftp
+    raise ValueError(
+ValueError: Downloaded size do not match the expected size for ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE207nnn/GSE207998/soft/GSE207998_family.soft.gz
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Q Cancer\q-cancer-intelligence\ml-engine\data_acquisition\pipeline.py", line 107, in main
+    res = process_dataset(
+  File "C:\Q Cancer\q-cancer-intelligence\ml-engine\data_acquisition\pipeline.py", line 40, in process_dataset
+    series = fetch_geo_series(acc, ds_cfg.download_dir)
+  File "C:\Q Cancer\q-cancer-intelligence\ml-engine\data_acquisition\geo_client.py", line 43, in fetch_geo_series
+    gse = GEOparse.get_GEO(geo=accession, destdir=str(destdir), silent=True)
+  File "C:\Users\PRAVALLIKA\AppData\Local\Programs\Python\Python310\lib\site-packages\GEOparse\GEOparse.py", line 96, in get_GEO
+    filepath, geotype = get_GEO_file(
+  File "C:\Users\PRAVALLIKA\AppData\Local\Programs\Python\Python310\lib\site-packages\GEOparse\GEOparse.py", line 263, in get_GEO_file
+    utils.download_from_url(url, filepath, silent=silent, aspera=aspera)
+  File "C:\Users\PRAVALLIKA\AppData\Local\Programs\Python\Python310\lib\site-packages\GEOparse\utils.py", line 82, in download_from_url
+    raise IOError(
+OSError: Download failed due to 'Downloaded size do not match the expected size for ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE207nnn/GSE207998/soft/GSE207998_family.soft.gz'. ID could be incorrect or the data might not be public yet.
+2026-12-27 20:38:59 | INFO     | q_cancer.data_acquisition.pipeline | Pipeline finished
+2026-12-27 20:39:01 | INFO     | q_cancer.data_acquisition.pipeline | Pipeline started
+2026-12-27 20:39:01 | INFO     | q_cancer.data_acquisition.pipeline | === Processing GSE148663 (Breast cancer) ===
+2026-12-27 20:39:01 | INFO     | q_cancer.data_acquisition.geo_client | Fetching GEO series GSE148663 into C:\Q Cancer\q-cancer-intelligence\ml-engine\downloads\GSE148663
+2026-12-27 20:40:50 | ERROR    | q_cancer.data_acquisition.pipeline | Unhandled error processing GSE148663: Download failed due to 'Downloaded size do not match the expected size for ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE148nnn/GSE148663/soft/GSE148663_family.soft.gz'. ID could be incorrect or the data might not be public yet.
+Traceback (most recent call last):
+  File "C:\Users\PRAVALLIKA\AppData\Local\Programs\Python\Python310\lib\site-packages\GEOparse\utils.py", line 80, in download_from_url
+    fn.download(silent=silent, force=force)
+  File "C:\Users\PRAVALLIKA\AppData\Local\Programs\Python\Python310\lib\site-packages\GEOparse\downloader.py", line 82, in download
+    _download()
+  File "C:\Users\PRAVALLIKA\AppData\Local\Programs\Python\Python310\lib\site-packages\GEOparse\downloader.py", line 53, in _download
+    self._download_ftp(silent=silent)
+  File "C:\Users\PRAVALLIKA\AppData\Local\Programs\Python\Python310\lib\site-packages\GEOparse\downloader.py", line 190, in _download_ftp
+    raise ValueError(
+ValueError: Downloaded size do not match the expected size for ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE148nnn/GSE148663/soft/GSE148663_family.soft.gz
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Q Cancer\q-cancer-intelligence\ml-engine\data_acquisition\pipeline.py", line 107, in main
+    res = process_dataset(
+  File "C:\Q Cancer\q-cancer-intelligence\ml-engine\data_acquisition\pipeline.py", line 40, in process_dataset
+    series = fetch_geo_series(acc, ds_cfg.download_dir)
+  File "C:\Q Cancer\q-cancer-intelligence\ml-engine\data_acquisition\geo_client.py", line 43, in fetch_geo_series
+    gse = GEOparse.get_GEO(geo=accession, destdir=str(destdir), silent=True)
+  File "C:\Users\PRAVALLIKA\AppData\Local\Programs\Python\Python310\lib\site-packages\GEOparse\GEOparse.py", line 96, in get_GEO
+    filepath, geotype = get_GEO_file(
+  File "C:\Users\PRAVALLIKA\AppData\Local\Programs\Python\Python310\lib\site-packages\GEOparse\GEOparse.py", line 263, in get_GEO_file
+    utils.download_from_url(url, filepath, silent=silent, aspera=aspera)
+  File "C:\Users\PRAVALLIKA\AppData\Local\Programs\Python\Python310\lib\site-packages\GEOparse\utils.py", line 82, in download_from_url
+    raise IOError(
+OSError: Download failed due to 'Downloaded size do not match the expected size for ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE148nnn/GSE148663/soft/GSE148663_family.soft.gz'. ID could be incorrect or the data might not be public yet.
+2026-12-27 20:40:50 | INFO     | q_cancer.data_acquisition.pipeline | Pipeline finished
+2026-12-27 20:43:41 | INFO     | q_cancer.data_acquisition.pipeline | Pipeline started
+2026-12-27 20:43:41 | INFO     | q_cancer.data_acquisition.pipeline | === Processing GSE207998 (Triple-negative breast cancer) ===
+2026-12-27 20:43:41 | INFO     | q_cancer.data_acquisition.geo_client | Fetching GEO series GSE207998 into C:\Q Cancer\q-cancer-intelligence\ml-engine\downloads\GSE207998 (HTTPS-first)
+2026-12-27 20:44:45 | INFO     | q_cancer.data_acquisition.downloader | Downloaded GSE207998_family.soft.gz (153621416 bytes, sha256=4b3156b24e48...)
+2026-12-27 20:45:35 | INFO     | q_cancer.data_acquisition.metadata_extractor | Saved 123 sample metadata rows to C:\Q Cancer\q-cancer-intelligence\ml-engine\metadata\GSE207998_metadata.csv
+2026-12-27 20:45:37 | WARNING  | q_cancer.data_acquisition.downloader | Attempt 1/3 failed for https://ftp.ncbi.nlm.nih.gov/geo/series/GSE207nnn/GSE207998/matrix/GSE207998_series_matrix.txt.gz: 404 Client Error: Not Found for url: https://ftp.ncbi.nlm.nih.gov/geo/series/GSE207nnn/GSE207998/matrix/GSE207998_series_matrix.txt.gz
+2026-12-27 20:45:41 | WARNING  | q_cancer.data_acquisition.downloader | Attempt 2/3 failed for https://ftp.ncbi.nlm.nih.gov/geo/series/GSE207nnn/GSE207998/matrix/GSE207998_series_matrix.txt.gz: 404 Client Error: Not Found for url: https://ftp.ncbi.nlm.nih.gov/geo/series/GSE207nnn/GSE207998/matrix/GSE207998_series_matrix.txt.gz
+2026-12-27 20:45:47 | WARNING  | q_cancer.data_acquisition.downloader | Attempt 3/3 failed for https://ftp.ncbi.nlm.nih.gov/geo/series/GSE207nnn/GSE207998/matrix/GSE207998_series_matrix.txt.gz: 404 Client Error: Not Found for url: https://ftp.ncbi.nlm.nih.gov/geo/series/GSE207nnn/GSE207998/matrix/GSE207998_series_matrix.txt.gz
+2026-12-27 20:45:55 | ERROR    | q_cancer.data_acquisition.downloader | Failed to download https://ftp.ncbi.nlm.nih.gov/geo/series/GSE207nnn/GSE207998/matrix/GSE207998_series_matrix.txt.gz after 3 attempts: 404 Client Error: Not Found for url: https://ftp.ncbi.nlm.nih.gov/geo/series/GSE207nnn/GSE207998/matrix/GSE207998_series_matrix.txt.gz
+2026-12-27 20:47:13 | INFO     | q_cancer.data_acquisition.downloader | Downloaded GSE207998_arrayProcessed450k.txt.gz (214679940 bytes, sha256=7477770704bc...)
+2026-12-27 20:50:41 | INFO     | q_cancer.data_acquisition.downloader | Downloaded GSE207998_arrayProcessedEPIC.txt.gz (520001149 bytes, sha256=2e7baf17a03a...)
+2026-12-27 20:54:24 | INFO     | q_cancer.data_acquisition.downloader | Downloaded GSE207998_arraySignal450k.txt.gz (439486258 bytes, sha256=6f031223ed34...)
+2026-12-27 21:08:43 | WARNING  | q_cancer.data_acquisition.downloader | Attempt 1/3 failed for https://ftp.ncbi.nlm.nih.gov/geo/series/GSE207nnn/GSE207998/suppl/GSE207998_arraySignalEPIC.txt.gz: ('Connection broken: IncompleteRead(629560949 bytes read, 440360872 more expected)', IncompleteRead(629560949 bytes read, 440360872 more expected))
+2026-12-27 21:10:02 | WARNING  | q_cancer.data_acquisition.downloader | Attempt 2/3 failed for https://ftp.ncbi.nlm.nih.gov/geo/series/GSE207nnn/GSE207998/suppl/GSE207998_arraySignalEPIC.txt.gz: ('Connection broken: IncompleteRead(3319475 bytes read, 437194602 more expected)', IncompleteRead(3319475 bytes read, 437194602 more expected))
+2026-12-27 21:10:07 | WARNING  | q_cancer.data_acquisition.downloader | Attempt 3/3 failed for https://ftp.ncbi.nlm.nih.gov/geo/series/GSE207nnn/GSE207998/suppl/GSE207998_arraySignalEPIC.txt.gz: HTTPSConnectionPool(host='ftp.ncbi.nlm.nih.gov', port=443): Max retries exceeded with url: /geo/series/GSE207nnn/GSE207998/suppl/GSE207998_arraySignalEPIC.txt.gz (Caused by NameResolutionError("HTTPSConnection(host='ftp.ncbi.nlm.nih.gov', port=443): Failed to resolve 'ftp.ncbi.nlm.nih.gov' ([Errno 11001] getaddrinfo failed)"))
+2026-12-28 07:09:25 | ERROR    | q_cancer.data_acquisition.downloader | Failed to download https://ftp.ncbi.nlm.nih.gov/geo/series/GSE207nnn/GSE207998/suppl/GSE207998_arraySignalEPIC.txt.gz after 3 attempts: HTTPSConnectionPool(host='ftp.ncbi.nlm.nih.gov', port=443): Max retries exceeded with url: /geo/series/GSE207nnn/GSE207998/suppl/GSE207998_arraySignalEPIC.txt.gz (Caused by NameResolutionError("HTTPSConnection(host='ftp.ncbi.nlm.nih.gov', port=443): Failed to resolve 'ftp.ncbi.nlm.nih.gov' ([Errno 11001] getaddrinfo failed)"))
+2026-12-28 07:10:16 | INFO     | q_cancer.data_acquisition.report_generator | Saved quality report: C:\Q Cancer\q-cancer-intelligence\ml-engine\validation\GSE207998_quality_report.json
+2026-12-28 07:10:21 | INFO     | q_cancer.data_acquisition.dataset_inventory | Saved dataset inventory to C:\Q Cancer\q-cancer-intelligence\ml-engine\inventory\dataset_inventory.json and C:\Q Cancer\q-cancer-intelligence\ml-engine\inventory\dataset_inventory.csv
+2026-12-28 07:10:21 | INFO     | q_cancer.data_acquisition.report_generator | Generated HTML validation report: C:\Q Cancer\q-cancer-intelligence\ml-engine\validation\complete_dataset_validation_report.html
+2026-12-28 07:10:21 | INFO     | q_cancer.data_acquisition.pipeline | Pipeline finished
+2026-12-28 07:10:26 | INFO     | q_cancer.data_acquisition.pipeline | Pipeline started
+2026-12-28 07:10:26 | INFO     | q_cancer.data_acquisition.pipeline | === Processing GSE148663 (Breast cancer) ===
+2026-12-28 07:10:26 | INFO     | q_cancer.data_acquisition.geo_client | Fetching GEO series GSE148663 into C:\Q Cancer\q-cancer-intelligence\ml-engine\downloads\GSE148663 (HTTPS-first)
+2026-12-28 07:12:45 | INFO     | q_cancer.data_acquisition.downloader | Downloaded GSE148663_family.soft.gz (279204534 bytes, sha256=0323148e64b7...)
+2026-12-28 07:14:51 | INFO     | q_cancer.data_acquisition.metadata_extractor | Saved 32 sample metadata rows to C:\Q Cancer\q-cancer-intelligence\ml-engine\metadata\GSE148663_metadata.csv
+2026-12-28 07:15:57 | INFO     | q_cancer.data_acquisition.downloader | Downloaded GSE148663_series_matrix.txt.gz (129880407 bytes, sha256=cf33898df4ea...)
+2026-12-28 07:17:46 | INFO     | q_cancer.data_acquisition.downloader | Downloaded GSE148663_intensities.csv.gz (272402804 bytes, sha256=b0a12d135c7e...)
+2026-12-28 07:18:31 | INFO     | q_cancer.data_acquisition.report_generator | Saved quality report: C:\Q Cancer\q-cancer-intelligence\ml-engine\validation\GSE148663_quality_report.json
+2026-12-28 07:18:38 | INFO     | q_cancer.data_acquisition.dataset_inventory | Saved dataset inventory to C:\Q Cancer\q-cancer-intelligence\ml-engine\inventory\dataset_inventory.json and C:\Q Cancer\q-cancer-intelligence\ml-engine\inventory\dataset_inventory.csv
+2026-12-28 07:18:38 | INFO     | q_cancer.data_acquisition.report_generator | Generated HTML validation report: C:\Q Cancer\q-cancer-intelligence\ml-engine\validation\complete_dataset_validation_report.html
+2026-12-28 07:18:38 | INFO     | q_cancer.data_acquisition.pipeline | Pipeline finished

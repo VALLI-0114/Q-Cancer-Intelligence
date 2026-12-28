@@ -1,0 +1,15 @@
+{
+  "best_vqc": {
+    "model": "vqc_pca_2q",
+    "accuracy": 0.8433,
+    "balanced_accuracy": 0.498,
+    "precision": 0.8462,
+    "sensitivity": 0.9961,
+    "specificity": 0.0,
+    "f1_score": 0.915,
+    "roc_auc": 0.3748,
+    "runtime_sec": 41.1107,
+    "family": "VQC (Statevector)"
+  },
+  "note": "Unweighted COBYLA VQC collapsed to majority Cancer class (specificity=0.0)."
+}

@@ -1,0 +1,21 @@
+gsm_accession,title,source_name,characteristics,biological_material,clinical_status,verification_status
+GSM8574898,Breast_Cancer_cfDNA_1,cfDNA,ID: BC1 | cancer type: breast cancer | subtype: luminal | cell type: cfDNA | data ids: G2021_139_1,Plasma-derived cfDNA,Cancer,VERIFIED_FROM_GEO_METADATA
+GSM8574899,Breast_Cancer_cfDNA_2,cfDNA,ID: BC2 | cancer type: breast cancer | subtype: luminal | cell type: cfDNA | data ids: G2022_31_3,Plasma-derived cfDNA,Cancer,VERIFIED_FROM_GEO_METADATA
+GSM8574900,Breast_Cancer_cfDNA_3,cfDNA,ID: BC3 | cancer type: breast cancer | subtype: luminal | cell type: cfDNA | data ids: G2022_31_4,Plasma-derived cfDNA,Cancer,VERIFIED_FROM_GEO_METADATA
+GSM8574901,Breast_Cancer_cfDNA_4,cfDNA,ID: BC4 | cancer type: breast cancer | subtype: luminal | cell type: cfDNA | data ids: G2022_31_6,Plasma-derived cfDNA,Cancer,VERIFIED_FROM_GEO_METADATA
+GSM8574902,Breast_Cancer_cfDNA_5,cfDNA,ID: BC5 | cancer type: breast cancer | subtype: luminal | cell type: cfDNA | data ids: G2022_31_7,Plasma-derived cfDNA,Cancer,VERIFIED_FROM_GEO_METADATA
+GSM8574903,Healthy_Donor_cfDNA_1,cfDNA,ID: H1 | cancer type: healthy donor | cell type: cfDNA | data ids: G2022_16_2,Plasma-derived cfDNA,Unverified,REQUIRES_MANUAL_REVIEW
+GSM8574904,Healthy_Donor_cfDNA_2,cfDNA,ID: H2 | cancer type: healthy donor | cell type: cfDNA | data ids: G2022_16_3,Plasma-derived cfDNA,Unverified,REQUIRES_MANUAL_REVIEW
+GSM8574905,Healthy_Donor_cfDNA_3,cfDNA,ID: H3 | cancer type: healthy donor | cell type: cfDNA | data ids: G2022_31_9,Plasma-derived cfDNA,Unverified,REQUIRES_MANUAL_REVIEW
+GSM8574906,Healthy_Donor_cfDNA_4,cfDNA,ID: H4 | cancer type: healthy donor | cell type: cfDNA | data ids: G2022_31_13,Plasma-derived cfDNA,Unverified,REQUIRES_MANUAL_REVIEW
+GSM8574907,Healthy_Donor_cfDNA_5,cfDNA,ID: H5 | cancer type: healthy donor | cell type: cfDNA | data ids: G2022_31_14,Plasma-derived cfDNA,Unverified,REQUIRES_MANUAL_REVIEW
+GSM8574908,Healthy_Donor_cfDNA_6,cfDNA,ID: H6 | cancer type: healthy donor | cell type: cfDNA | data ids: G2022_31_15,Plasma-derived cfDNA,Unverified,REQUIRES_MANUAL_REVIEW
+GSM8574909,Pancreatic_Cancer_cfDNA_1,cfDNA,ID: PC1 | cancer type: pancreatic cancer | cell type: cfDNA | data ids: G2022_16_4,Plasma-derived cfDNA,Cancer,VERIFIED_FROM_GEO_METADATA
+GSM8574910,Pancreatic_Cancer_cfDNA_2,cfDNA,ID: PC2 | cancer type: pancreatic cancer | cell type: cfDNA | data ids: G2022_31_16,Plasma-derived cfDNA,Cancer,VERIFIED_FROM_GEO_METADATA
+GSM8574911,Pancreatic_Cancer_cfDNA_3,cfDNA,ID: PC3 | cancer type: pancreatic cancer | cell type: cfDNA | data ids: G2022_31_17,Plasma-derived cfDNA,Cancer,VERIFIED_FROM_GEO_METADATA
+GSM8574912,Pancreatic_Cancer_cfDNA_4,cfDNA,ID: PC4 | cancer type: pancreatic cancer | cell type: cfDNA | data ids: G2022_31_18,Plasma-derived cfDNA,Cancer,VERIFIED_FROM_GEO_METADATA
+GSM8574913,Pancreatic_Cancer_cfDNA_5,cfDNA,ID: PC5 | cancer type: pancreatic cancer | cell type: cfDNA | data ids: G2022_31_19,Plasma-derived cfDNA,Cancer,VERIFIED_FROM_GEO_METADATA
+GSM8574914,Pancreatic_Cancer_cfDNA_6,cfDNA,ID: PC6 | cancer type: pancreatic cancer | cell type: cfDNA | data ids: G2022_31_20,Plasma-derived cfDNA,Cancer,VERIFIED_FROM_GEO_METADATA
+GSM8574915,Pancreatic_Cancer_cfDNA_7,cfDNA,ID: PC7 | cancer type: pancreatic cancer | cell type: cfDNA | data ids: G2022_31_21,Plasma-derived cfDNA,Cancer,VERIFIED_FROM_GEO_METADATA
+GSM8574916,Pancreatic_Cancer_cfDNA_8,cfDNA,ID: PC8 | cancer type: pancreatic cancer | cell type: cfDNA | data ids: G2022_31_23,Plasma-derived cfDNA,Cancer,VERIFIED_FROM_GEO_METADATA
+GSM9222109,Breast_Cancer_cfDNA_2_DeepSeq,Plasma,tissue: Plasma | cell type: cfDNA | cancer type: breast cancer | data ids: G2025_12_1,Plasma-derived cfDNA,Cancer,VERIFIED_FROM_GEO_METADATA

@@ -1,0 +1,156 @@
+[
+  {
+    "id": "PRJ-001",
+    "title": "GI_CFDNA_GSE149438",
+    "description": "EpiPanGI Dx plasma cfDNA methylation benchmark comparing Classical ML, QSVM, and VQC.",
+    "datasets": [
+      "GSE149438"
+    ],
+    "status": "ACTIVE",
+    "owner": "researcher@qcancer.org",
+    "updated_at": "2026-06-01T10:00:00Z"
+  },
+  {
+    "id": "PRJ-002",
+    "title": "PLASMA_CFDNA_EXPLORATORY_GSE214344",
+    "description": "Small-cohort exploratory plasma cfDNA methylation study (N=12).",
+    "datasets": [
+      "GSE214344"
+    ],
+    "status": "ACTIVE",
+    "owner": "researcher@qcancer.org",
+    "updated_at": "2026-05-15T14:30:00Z"
+  },
+  {
+    "id": "PRJ-003",
+    "title": "Test Project",
+    "description": "",
+    "datasets": [
+      "GSE149438"
+    ],
+    "status": "ACTIVE",
+    "owner": "admin@qcancer.org",
+    "updated_at": "2026-12-28T07:32:31.603431+00:00"
+  },
+  {
+    "id": "PRJ-004",
+    "title": "Test Project",
+    "description": "",
+    "datasets": [
+      "GSE149438"
+    ],
+    "status": "ACTIVE",
+    "owner": "admin@qcancer.org",
+    "updated_at": "2026-12-28T07:33:02.229207+00:00"
+  },
+  {
+    "id": "PRJ-005",
+    "title": "Test Project",
+    "description": "",
+    "datasets": [
+      "GSE149438"
+    ],
+    "status": "ACTIVE",
+    "owner": "admin@qcancer.org",
+    "updated_at": "2026-12-28T07:33:27.129267+00:00"
+  },
+  {
+    "id": "PRJ-006",
+    "title": "Test Project",
+    "description": "",
+    "datasets": [
+      "GSE149438"
+    ],
+    "status": "ACTIVE",
+    "owner": "admin@qcancer.org",
+    "updated_at": "2026-12-28T07:51:43.592317+00:00"
+  },
+  {
+    "id": "PRJ-007",
+    "title": "Test Project",
+    "description": "",
+    "datasets": [
+      "GSE149438"
+    ],
+    "status": "ACTIVE",
+    "owner": "admin@qcancer.org",
+    "updated_at": "2026-12-28T07:54:14.720834+00:00"
+  },
+  {
+    "id": "PRJ-008",
+    "title": "Test Project",
+    "description": "",
+    "datasets": [
+      "GSE149438"
+    ],
+    "status": "ACTIVE",
+    "owner": "admin@qcancer.org",
+    "updated_at": "2026-12-28T07:55:09.850585+00:00"
+  },
+  {
+    "id": "PRJ-009",
+    "title": "Test Project",
+    "description": "",
+    "datasets": [
+      "GSE149438"
+    ],
+    "status": "ACTIVE",
+    "owner": "admin@qcancer.org",
+    "updated_at": "2026-12-28T08:08:19.752655+00:00"
+  },
+  {
+    "id": "PRJ-010",
+    "title": "Test Project",
+    "description": "",
+    "datasets": [
+      "GSE149438"
+    ],
+    "status": "ACTIVE",
+    "owner": "admin@qcancer.org",
+    "updated_at": "2026-12-28T08:13:20.912537+00:00"
+  },
+  {
+    "id": "PRJ-011",
+    "title": "Test Project",
+    "description": "",
+    "datasets": [
+      "GSE149438"
+    ],
+    "status": "ACTIVE",
+    "owner": "admin@qcancer.org",
+    "updated_at": "2026-12-28T08:25:31.077453+00:00"
+  },
+  {
+    "id": "PRJ-012",
+    "title": "Test Project",
+    "description": "",
+    "datasets": [
+      "GSE149438"
+    ],
+    "status": "ACTIVE",
+    "owner": "admin@qcancer.org",
+    "updated_at": "2026-12-28T08:25:59.567474+00:00"
+  },
+  {
+    "id": "PRJ-013",
+    "title": "prj01",
+    "description": "ml",
+    "datasets": [
+      "GSE149438"
+    ],
+    "status": "ACTIVE",
+    "owner": "pravi3@gmail.com",
+    "updated_at": "2026-12-28T08:43:58.460174+00:00"
+  },
+  {
+    "id": "PRJ-014",
+    "title": "Test Project",
+    "description": "",
+    "datasets": [
+      "GSE149438"
+    ],
+    "status": "ACTIVE",
+    "owner": "admin@qcancer.org",
+    "updated_at": "2026-12-28T08:51:55.543091+00:00"
+  }
+]

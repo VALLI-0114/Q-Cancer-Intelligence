@@ -1,0 +1,154 @@
+[
+  {
+    "id": "QREQ-001",
+    "dataset": "GSE122126",
+    "proposed_objective": "SUPERVISED_CLASSIFICATION",
+    "supporting_evidence": "PMID 12345",
+    "metadata_notes": "",
+    "requested_by": "admin@qcancer.org",
+    "status": "REJECTED",
+    "created_at": "2026-12-28T07:51:43.692308+00:00",
+    "review": {
+      "decision": "REJECTED",
+      "review_comments": "Insufficient GSM evidence",
+      "approval_rationale": "Fail-closed policy",
+      "reviewer": "admin@qcancer.org",
+      "previous_status": "PENDING_REVIEW",
+      "new_status": "REJECTED",
+      "reviewed_at": "2026-12-28T07:51:43.725306+00:00"
+    }
+  },
+  {
+    "id": "QREQ-002",
+    "dataset": "GSE122126",
+    "proposed_objective": "SUPERVISED_CLASSIFICATION",
+    "supporting_evidence": "PMID 12345",
+    "metadata_notes": "",
+    "requested_by": "admin@qcancer.org",
+    "status": "REJECTED",
+    "created_at": "2026-12-28T07:54:14.840097+00:00",
+    "review": {
+      "decision": "REJECTED",
+      "review_comments": "Insufficient GSM evidence",
+      "approval_rationale": "Fail-closed policy",
+      "reviewer": "admin@qcancer.org",
+      "previous_status": "PENDING_REVIEW",
+      "new_status": "REJECTED",
+      "reviewed_at": "2026-12-28T07:54:14.868275+00:00"
+    }
+  },
+  {
+    "id": "QREQ-003",
+    "dataset": "GSE122126",
+    "proposed_objective": "SUPERVISED_CLASSIFICATION",
+    "supporting_evidence": "PMID 12345",
+    "metadata_notes": "",
+    "requested_by": "admin@qcancer.org",
+    "status": "REJECTED",
+    "created_at": "2026-12-28T07:55:09.972454+00:00",
+    "review": {
+      "decision": "REJECTED",
+      "review_comments": "Insufficient GSM evidence",
+      "approval_rationale": "Fail-closed policy",
+      "reviewer": "admin@qcancer.org",
+      "previous_status": "PENDING_REVIEW",
+      "new_status": "REJECTED",
+      "reviewed_at": "2026-12-28T07:55:10.000825+00:00"
+    }
+  },
+  {
+    "id": "QREQ-004",
+    "dataset": "GSE122126",
+    "proposed_objective": "SUPERVISED_CLASSIFICATION",
+    "supporting_evidence": "PMID 12345",
+    "metadata_notes": "",
+    "requested_by": "admin@qcancer.org",
+    "status": "REJECTED",
+    "created_at": "2026-12-28T08:08:19.856768+00:00",
+    "review": {
+      "decision": "REJECTED",
+      "review_comments": "Insufficient GSM evidence",
+      "approval_rationale": "Fail-closed policy",
+      "reviewer": "admin@qcancer.org",
+      "previous_status": "PENDING_REVIEW",
+      "new_status": "REJECTED",
+      "reviewed_at": "2026-12-28T08:08:19.880966+00:00"
+    }
+  },
+  {
+    "id": "QREQ-005",
+    "dataset": "GSE122126",
+    "proposed_objective": "SUPERVISED_CLASSIFICATION",
+    "supporting_evidence": "PMID 12345",
+    "metadata_notes": "",
+    "requested_by": "admin@qcancer.org",
+    "status": "REJECTED",
+    "created_at": "2026-12-28T08:13:20.985039+00:00",
+    "review": {
+      "decision": "REJECTED",
+      "review_comments": "Insufficient GSM evidence",
+      "approval_rationale": "Fail-closed policy",
+      "reviewer": "admin@qcancer.org",
+      "previous_status": "PENDING_REVIEW",
+      "new_status": "REJECTED",
+      "reviewed_at": "2026-12-28T08:13:21.005495+00:00"
+    }
+  },
+  {
+    "id": "QREQ-006",
+    "dataset": "GSE122126",
+    "proposed_objective": "SUPERVISED_CLASSIFICATION",
+    "supporting_evidence": "PMID 12345",
+    "metadata_notes": "",
+    "requested_by": "admin@qcancer.org",
+    "status": "REJECTED",
+    "created_at": "2026-12-28T08:25:31.203795+00:00",
+    "review": {
+      "decision": "REJECTED",
+      "review_comments": "Insufficient GSM evidence",
+      "approval_rationale": "Fail-closed policy",
+      "reviewer": "admin@qcancer.org",
+      "previous_status": "PENDING_REVIEW",
+      "new_status": "REJECTED",
+      "reviewed_at": "2026-12-28T08:25:31.231868+00:00"
+    }
+  },
+  {
+    "id": "QREQ-007",
+    "dataset": "GSE122126",
+    "proposed_objective": "SUPERVISED_CLASSIFICATION",
+    "supporting_evidence": "PMID 12345",
+    "metadata_notes": "",
+    "requested_by": "admin@qcancer.org",
+    "status": "REJECTED",
+    "created_at": "2026-12-28T08:25:59.656749+00:00",
+    "review": {
+      "decision": "REJECTED",
+      "review_comments": "Insufficient GSM evidence",
+      "approval_rationale": "Fail-closed policy",
+      "reviewer": "admin@qcancer.org",
+      "previous_status": "PENDING_REVIEW",
+      "new_status": "REJECTED",
+      "reviewed_at": "2026-12-28T08:25:59.676642+00:00"
+    }
+  },
+  {
+    "id": "QREQ-008",
+    "dataset": "GSE122126",
+    "proposed_objective": "SUPERVISED_CLASSIFICATION",
+    "supporting_evidence": "PMID 12345",
+    "metadata_notes": "",
+    "requested_by": "admin@qcancer.org",
+    "status": "REJECTED",
+    "created_at": "2026-12-28T08:51:55.703387+00:00",
+    "review": {
+      "decision": "REJECTED",
+      "review_comments": "Insufficient GSM evidence",
+      "approval_rationale": "Fail-closed policy",
+      "reviewer": "admin@qcancer.org",
+      "previous_status": "PENDING_REVIEW",
+      "new_status": "REJECTED",
+      "reviewed_at": "2026-12-28T08:51:55.743038+00:00"
+    }
+  }
+]

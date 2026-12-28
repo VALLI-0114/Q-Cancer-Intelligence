@@ -1,0 +1,124 @@
+{
+  "ranked_candidates": [
+    {
+      "accession": "GSE122126",
+      "gsm_count": 101,
+      "plasma_cfdna_count": 64,
+      "cancer_count": 15,
+      "healthy_control_count": 0,
+      "unknown_count": 86,
+      "platforms": "GPL13534;GPL21145",
+      "qualification": "REQUIRES_LABEL_VERIFICATION"
+    },
+    {
+      "accession": "GSE233417",
+      "gsm_count": 521,
+      "plasma_cfdna_count": 0,
+      "cancer_count": 0,
+      "healthy_control_count": 0,
+      "unknown_count": 521,
+      "platforms": "GPL24676",
+      "qualification": "UNSUITABLE"
+    },
+    {
+      "accession": "GSE337858",
+      "gsm_count": 204,
+      "plasma_cfdna_count": 164,
+      "cancer_count": 0,
+      "healthy_control_count": 0,
+      "unknown_count": 204,
+      "platforms": "GPL21145",
+      "qualification": "REQUIRES_LABEL_VERIFICATION"
+    },
+    {
+      "accession": "GSE349373",
+      "gsm_count": 904,
+      "plasma_cfdna_count": 904,
+      "cancer_count": 0,
+      "healthy_control_count": 0,
+      "unknown_count": 904,
+      "platforms": "GPL21145",
+      "qualification": "REQUIRES_LABEL_VERIFICATION"
+    },
+    {
+      "accession": "GSE342177",
+      "gsm_count": 17,
+      "plasma_cfdna_count": 17,
+      "cancer_count": 0,
+      "healthy_control_count": 0,
+      "unknown_count": 17,
+      "platforms": "GPL34284",
+      "qualification": "REQUIRES_LABEL_VERIFICATION"
+    },
+    {
+      "accession": "GSE314062",
+      "gsm_count": 5,
+      "plasma_cfdna_count": 5,
+      "cancer_count": 0,
+      "healthy_control_count": 0,
+      "unknown_count": 5,
+      "platforms": "GPL24676",
+      "qualification": "REQUIRES_LABEL_VERIFICATION"
+    },
+    {
+      "accession": "GSE301266",
+      "gsm_count": 55,
+      "plasma_cfdna_count": 55,
+      "cancer_count": 55,
+      "healthy_control_count": 0,
+      "unknown_count": 0,
+      "platforms": "GPL16791",
+      "qualification": "REQUIRES_LABEL_VERIFICATION"
+    },
+    {
+      "accession": "GSE327701",
+      "gsm_count": 188,
+      "plasma_cfdna_count": 86,
+      "cancer_count": 188,
+      "healthy_control_count": 0,
+      "unknown_count": 0,
+      "platforms": "GPL24676",
+      "qualification": "REQUIRES_LABEL_VERIFICATION"
+    },
+    {
+      "accession": "GSE320041",
+      "gsm_count": 17,
+      "plasma_cfdna_count": 0,
+      "cancer_count": 17,
+      "healthy_control_count": 0,
+      "unknown_count": 0,
+      "platforms": "GPL34281",
+      "qualification": "UNSUITABLE"
+    },
+    {
+      "accession": "GSE320040",
+      "gsm_count": 7,
+      "plasma_cfdna_count": 0,
+      "cancer_count": 0,
+      "healthy_control_count": 0,
+      "unknown_count": 7,
+      "platforms": "GPL24676",
+      "qualification": "UNSUITABLE"
+    },
+    {
+      "accession": "GSE320038",
+      "gsm_count": 14,
+      "plasma_cfdna_count": 0,
+      "cancer_count": 8,
+      "healthy_control_count": 0,
+      "unknown_count": 6,
+      "platforms": "GPL24676",
+      "qualification": "UNSUITABLE"
+    },
+    {
+      "accession": "GSE307129",
+      "gsm_count": 48,
+      "plasma_cfdna_count": 48,
+      "cancer_count": 0,
+      "healthy_control_count": 0,
+      "unknown_count": 48,
+      "platforms": "GPL24676",
+      "qualification": "REQUIRES_LABEL_VERIFICATION"
+    }
+  ]
+}

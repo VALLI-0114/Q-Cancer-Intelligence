@@ -1,0 +1,16 @@
+{
+  "accession": "GSE149438",
+  "title": [
+    "EpiPanGI Dx: A cell-free DNA methylation fingerprint for the early detection of gastrointestinal cancers"
+  ],
+  "pubmed_ids": [
+    "34465601"
+  ],
+  "supplementary_files": [
+    "ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE149nnn/GSE149438/suppl/GSE149438_RAW.tar"
+  ],
+  "total_gsms": 300,
+  "unique_alternate_ids": 300,
+  "cancer_samples": 254,
+  "normal_controls": 46
+}

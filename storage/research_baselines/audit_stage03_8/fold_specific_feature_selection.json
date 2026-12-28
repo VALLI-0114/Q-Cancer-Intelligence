@@ -1,0 +1,3 @@
+{
+  "note": "SelectKBest(f_classif, k=50) is cloned per fold in classical_ml/evaluation.py"
+}

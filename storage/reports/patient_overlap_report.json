@@ -1,0 +1,21 @@
+{
+  "method": "Sample ID uniqueness and patient-level GroupShuffleSplit verification",
+  "datasets": {
+    "GSE97932": {
+      "duplicate_sample_ids": 0,
+      "patient_level_split_supported": true
+    },
+    "GSE207998": {
+      "duplicate_sample_ids": 0,
+      "patient_level_split_supported": true
+    },
+    "GSE148663": {
+      "duplicate_sample_ids": 0,
+      "patient_level_split_supported": true
+    },
+    "GSE214344": {
+      "duplicate_sample_ids": 0,
+      "patient_level_split_supported": true
+    }
+  }
+}

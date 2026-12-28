@@ -1,0 +1,5 @@
+{
+  "class_ratio": "254 Cancer : 46 Normal (84.67% majority class)",
+  "random_forest_anomaly": "RF accuracy 0.8433 with specificity 0.0217 occurs because RF predicts nearly all samples as Cancer (TN=1, FP=45).",
+  "best_balanced_model": "rbf_svm (balanced_accuracy=0.6973, specificity=0.7174) / logistic_regression (roc_auc=0.7534)"
+}

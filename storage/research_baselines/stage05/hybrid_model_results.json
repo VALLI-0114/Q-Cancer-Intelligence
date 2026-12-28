@@ -1,0 +1,66 @@
+{
+  "GSE148663": {
+    "tuned_hybrid_qsvm_4q": {
+      "accuracy": 0.6875,
+      "balanced_accuracy": 0.5818,
+      "precision": 0.7308,
+      "sensitivity": 0.8636,
+      "specificity": 0.3,
+      "f1_score": 0.7917,
+      "confusion_matrix": {
+        "tn": 3,
+        "fp": 7,
+        "fn": 3,
+        "tp": 19
+      },
+      "roc_auc": 0.6955
+    },
+    "variational_qc_4q": {
+      "accuracy": 0.5938,
+      "balanced_accuracy": 0.4864,
+      "precision": 0.68,
+      "sensitivity": 0.7727,
+      "specificity": 0.2,
+      "f1_score": 0.7234,
+      "confusion_matrix": {
+        "tn": 2,
+        "fp": 8,
+        "fn": 5,
+        "tp": 17
+      },
+      "roc_auc": 0.5727
+    }
+  },
+  "GSE214344": {
+    "tuned_hybrid_qsvm_4q": {
+      "accuracy": 0.4167,
+      "balanced_accuracy": 0.3571,
+      "precision": 0.5,
+      "sensitivity": 0.7143,
+      "specificity": 0.0,
+      "f1_score": 0.5882,
+      "confusion_matrix": {
+        "tn": 0,
+        "fp": 5,
+        "fn": 2,
+        "tp": 5
+      },
+      "roc_auc": 0.2857
+    },
+    "variational_qc_4q": {
+      "accuracy": 0.4167,
+      "balanced_accuracy": 0.3857,
+      "precision": 0.5,
+      "sensitivity": 0.5714,
+      "specificity": 0.2,
+      "f1_score": 0.5333,
+      "confusion_matrix": {
+        "tn": 1,
+        "fp": 4,
+        "fn": 3,
+        "tp": 4
+      },
+      "roc_auc": 0.4
+    }
+  }
+}

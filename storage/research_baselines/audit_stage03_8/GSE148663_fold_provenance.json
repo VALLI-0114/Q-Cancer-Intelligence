@@ -1,0 +1,5 @@
+{
+  "dataset": "GSE148663",
+  "provenance_status": "RECONSTRUCTED_EQUIVALENT_FOLDS",
+  "reason": "Stage 03 used StratifiedKFold(n_splits=5, shuffle=True, random_state=42) deterministically; Stage 03.7 reconstructed identical folds from the same sample order and seed."
+}

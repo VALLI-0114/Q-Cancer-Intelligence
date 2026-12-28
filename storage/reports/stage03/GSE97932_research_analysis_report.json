@@ -1,0 +1,14 @@
+{
+  "geo_accession": "GSE97932",
+  "features": 888,
+  "missing_rate": 0.2519,
+  "unsupervised_analysis": {
+    "samples": 654,
+    "features": 888,
+    "pca_components": 10,
+    "clustering": {
+      "k_2_silhouette": 0.7722,
+      "k_3_silhouette": 0.6888
+    }
+  }
+}

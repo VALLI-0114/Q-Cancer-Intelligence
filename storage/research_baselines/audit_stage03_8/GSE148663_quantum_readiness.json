@@ -1,0 +1,6 @@
+{
+  "dataset": "GSE148663",
+  "samples": 32,
+  "readiness": "READY_WITH_RESTRICTIONS",
+  "warning": "Small leukocyte-DNA cohort (N=32); keep separate from GSE214344."
+}

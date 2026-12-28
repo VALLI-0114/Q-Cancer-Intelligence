@@ -1,0 +1,102 @@
+geo_series,gsm_accession,title,source_name,characteristics,platform_id,biological_material,clinical_status,verification_status
+GSE122126,GSM3455765,pancreatic_beta_cells_rep1,pancreatic beta cells,sample type: Pancreatic beta cells | disease state: Normal | gender: Female | age: 66,GPL13534,UNKNOWN,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455766,pancreatic_beta_cells_rep2,pancreatic beta cells,sample type: Pancreatic beta cells | disease state: Normal | gender: Female | age: 26,GPL13534,UNKNOWN,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455767,pancreatic_beta_cells_rep3,pancreatic beta cells,sample type: Pancreatic beta cells | disease state: Normal | gender: Female | age: 52,GPL13534,UNKNOWN,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455768,pancreatic_duct_cells_rep1,pancreatic duct cells,sample type: Pancreatic duct cells | disease state: Normal,GPL13534,UNKNOWN,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455769,pancreatic_acinar_cells_rep1,pancreatic acinar cells,sample type: Pancreatic acinar cells | disease state: Normal,GPL13534,UNKNOWN,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455770,adipocytes_rep1,adipocytes,sample type: Adipocytes | disease state: Normal | gender: Female | age: 35,GPL13534,UNKNOWN,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455771,adipocytes_rep2,adipocytes,sample type: Adipocytes | disease state: Normal | gender: Female | age: 37,GPL13534,UNKNOWN,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455772,adipocytes_rep3,adipocytes,sample type: Adipocytes | disease state: Normal | gender: Female | age: 53,GPL13534,UNKNOWN,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455773,cortical_neurons_rep1,cortical neurons,sample type: Cortical neurons | disease state: Normal | gender: Male | age: 31,GPL13534,UNKNOWN,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455774,hepatocytes_rep1,hepatocytes,sample type: Hepatocytes | disease state: Normal | gender: Female | age: 17,GPL13534,UNKNOWN,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455775,cfDNA_post_islet_transplant_pool,"cfDNA, 1 hr post pancreatic islet transplantation, pooled from multiple donors",sample type: cfDNA | disease state: Pancreatic islet transplant recipients,GPL13534,PLASMA_CFDNA,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455776,cfDNA_young_male_pool_rep1,"cfDNA of young males, pooled from multiple donors",sample type: cfDNA | disease state: Normal | gender: Male,GPL21145,PLASMA_CFDNA,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455777,cfDNA_young_male_pool_rep2,"cfDNA of young males, pooled from multiple donors",sample type: cfDNA | disease state: Normal | gender: Male,GPL21145,PLASMA_CFDNA,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455778,cfDNA_young_female_pool_rep1,"cfDNA of young females, pooled from multiple donors",sample type: cfDNA | disease state: Normal | gender: Female,GPL21145,PLASMA_CFDNA,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455779,cfDNA_young_female_pool_rep2,"cfDNA of young females, pooled from multiple donors",sample type: cfDNA | disease state: Normal | gender: Female,GPL21145,PLASMA_CFDNA,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455780,cfDNA_old_male_pool_rep1,"cfDNA of old males, pooled from multiple donors",sample type: cfDNA | disease state: Normal | gender: Male,GPL21145,PLASMA_CFDNA,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455781,cfDNA_old_male_pool_rep2,"cfDNA of old males, pooled from multiple donors",sample type: cfDNA | disease state: Normal | gender: Male,GPL21145,PLASMA_CFDNA,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455782,cfDNA_old_female_pool_rep1,"cfDNA of old females, pooled from multiple donors",sample type: cfDNA | disease state: Normal | gender: Female,GPL21145,PLASMA_CFDNA,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455783,cfDNA_old_female_pool_rep2,"cfDNA of old females, pooled from multiple donors",sample type: cfDNA | disease state: Normal | gender: Female,GPL21145,PLASMA_CFDNA,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455784,cfDNA_sepsis_2,"cfDNA, sepsis",sample type: cfDNA | disease state: Sepsis | gender: NA | age: 52,GPL21145,PLASMA_CFDNA,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455785,cfDNA_sepsis_3,"cfDNA, sepsis",sample type: cfDNA | disease state: Sepsis | gender: NA | age: 76,GPL21145,PLASMA_CFDNA,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455786,cfDNA_sepsis_26_250ng_rep1,"cfDNA, sepsis",sample type: cfDNA | disease state: Sepsis | gender: NA | age: 81,GPL21145,PLASMA_CFDNA,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455787,cfDNA_sepsis_26_250ng_rep2,"cfDNA, sepsis",sample type: cfDNA | disease state: Sepsis | gender: NA | age: 81,GPL21145,PLASMA_CFDNA,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455788,cfDNA_sepsis_26_100ng,"cfDNA, sepsis, 100 ng DNA used",sample type: cfDNA | disease state: Sepsis | gender: NA | age: 81,GPL21145,PLASMA_CFDNA,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455789,cfDNA_sepsis_26_50ng,"cfDNA, sepsis, 50 ng DNA used",sample type: cfDNA | disease state: Sepsis | gender: NA | age: 81,GPL21145,PLASMA_CFDNA,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455790,cfDNA_sepsis_17_250ng_rep1,"cfDNA, sepsis",sample type: cfDNA | disease state: Sepsis | gender: NA | age: 81,GPL21145,PLASMA_CFDNA,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455791,cfDNA_sepsis_17_250ng_rep2,"cfDNA, sepsis",sample type: cfDNA | disease state: Sepsis | gender: NA | age: 81,GPL21145,PLASMA_CFDNA,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455792,cfDNA_sepsis_17_50ng_rep2,"cfDNA, sepsis, 50 ng DNA used",sample type: cfDNA | disease state: Sepsis | gender: NA | age: 81,GPL21145,PLASMA_CFDNA,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455793,cfDNA_sepsis_23_250ng_rep1,"cfDNA, sepsis",sample type: cfDNA | disease state: Sepsis | gender: NA | age: 34,GPL21145,PLASMA_CFDNA,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455794,cfDNA_sepsis_23_250ng_rep2,"cfDNA, sepsis",sample type: cfDNA | disease state: Sepsis | gender: NA | age: 98,GPL21145,PLASMA_CFDNA,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455795,cfDNA_sepsis_23_50ng,"cfDNA, sepsis, 50 ng DNA used",sample type: cfDNA | disease state: Sepsis | gender: NA | age: 98,GPL21145,PLASMA_CFDNA,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455796,cfDNA_sepsis_16,"cfDNA, sepsis",sample type: cfDNA | disease state: Sepsis | gender: NA | age: 91,GPL21145,PLASMA_CFDNA,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455797,cfDNA_sepsis_5,"cfDNA, sepsis",sample type: cfDNA | disease state: Sepsis | gender: NA | age: 52,GPL21145,PLASMA_CFDNA,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455798,cfDNA_sepsis_31,"cfDNA, sepsis",sample type: cfDNA | disease state: Sepsis | gender: NA | age: 61,GPL21145,PLASMA_CFDNA,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455799,cfDNA_sepsis_20,"cfDNA, sepsis",sample type: cfDNA | disease state: Sepsis | gender: NA | age: 69,GPL21145,PLASMA_CFDNA,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455800,cfDNA_sepsis_45,"cfDNA, sepsis",sample type: cfDNA | disease state: Sepsis | gender: NA | age: 61,GPL21145,PLASMA_CFDNA,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455801,cfDNA_sepsis_4,"cfDNA, sepsis",sample type: cfDNA | disease state: Sepsis | gender: NA | age: 76,GPL21145,PLASMA_CFDNA,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455802,cfDNA_sepsis_18,"cfDNA, sepsis",sample type: cfDNA | disease state: Sepsis | gender: NA | age: 76,GPL21145,PLASMA_CFDNA,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455803,cfDNA_sepsis_55,"cfDNA, sepsis",sample type: cfDNA | disease state: Sepsis | gender: NA | age: 52,GPL21145,PLASMA_CFDNA,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455804,cfDNA_sepsis_49,"cfDNA, sepsis",sample type: cfDNA | disease state: Sepsis | gender: NA | age: 74,GPL21145,PLASMA_CFDNA,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455805,cfDNA_sepsis_34,"cfDNA, sepsis",sample type: cfDNA | disease state: Sepsis | gender: NA | age: 86,GPL21145,PLASMA_CFDNA,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455806,vascular_endothelial_cells_rep1,vascular endothelial cells,sample type: Vascular endothelial cells | disease state: Normal,GPL21145,UNKNOWN,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455807,cfDNA_healthy_individual_1,"cfDNA, normal",sample type: cfDNA | disease state: Normal | gender: Male | age: 48,GPL21145,PLASMA_CFDNA,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455808,cfDNA_colon_cancer_806,"cfDNA, colon adenocarcinoma",sample type: cfDNA | disease state: Colon adenocarcinoma | gender: Male | age: 87,GPL21145,PLASMA_CFDNA,CANCER,VERIFIED_FROM_GEO_METADATA
+GSE122126,GSM3455809,cfDNA_colon_cancer_684,"cfDNA, colon adenocarcinoma",sample type: cfDNA | disease state: Colon adenocarcinoma | gender: Female | age: 36,GPL21145,PLASMA_CFDNA,CANCER,VERIFIED_FROM_GEO_METADATA
+GSE122126,GSM3455810,cfDNA_colon_cancer_806_50ng,"cfDNA, colon adenocarcinoma, 50 ng DNA used",sample type: cfDNA | disease state: Colon adenocarcinoma | gender: Male | age: 87,GPL21145,PLASMA_CFDNA,CANCER,VERIFIED_FROM_GEO_METADATA
+GSE122126,GSM3455811,cfDNA_lung_cancer_1,"cfDNA, lung carcinoma",sample type: cfDNA | disease state: Non-small-cell lung carcinoma | gender: Female | age: 86,GPL21145,PLASMA_CFDNA,CANCER,VERIFIED_FROM_GEO_METADATA
+GSE122126,GSM3455812,cfDNA_pancreatic_islet_recipient_151_1_pre,"cfDNA, pancreatic islet transplant recipient, pre-transplant",sample type: cfDNA | disease state: Pancreatic islet transplant recipient | gender: NA | age: NA,GPL21145,PLASMA_CFDNA,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455813,cfDNA_pancreatic_islet_recipient_151_1_1hr_post,"cfDNA, pancreatic islet transplant recipient, 1 hour post-transplant",sample type: cfDNA | disease state: Pancreatic islet transplant recipient | gender: NA | age: NA,GPL21145,PLASMA_CFDNA,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455814,cfDNA_pancreatic_islet_recipient_151_1_2hr_post,"cfDNA, pancreatic islet transplant recipient, 2 hours post-transplant",sample type: cfDNA | disease state: Pancreatic islet transplant recipient | gender: NA | age: NA,GPL21145,PLASMA_CFDNA,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455815,cfDNA_pancreatic_islet_recipient_151_2_pre,"cfDNA, pancreatic islet transplant recipient, pre-transplant",sample type: cfDNA | disease state: Pancreatic islet transplant recipient | gender: NA | age: NA,GPL21145,PLASMA_CFDNA,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455816,cfDNA_pancreatic_islet_recipient_151_2_1hr_post,"cfDNA, pancreatic islet transplant recipient, 1 hour post-transplant",sample type: cfDNA | disease state: Pancreatic islet transplant recipient | gender: NA | age: NA,GPL21145,PLASMA_CFDNA,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455817,cfDNA_pancreatic_islet_recipient_151_2_2hr_post,"cfDNA, pancreatic islet transplant recipient, 2 hours post-transplant",sample type: cfDNA | disease state: Pancreatic islet transplant recipient | gender: NA | age: NA,GPL21145,PLASMA_CFDNA,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455818,cfDNA_pancreatic_islet_recipient_144_2_pre,"cfDNA, pancreatic islet transplant recipient, pre-transplant",sample type: cfDNA | disease state: Pancreatic islet transplant recipient | gender: NA | age: NA,GPL21145,PLASMA_CFDNA,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455819,cfDNA_pancreatic_islet_recipient_144_2_1hr_post,"cfDNA, pancreatic islet transplant recipient, 1 hour post-transplant",sample type: cfDNA | disease state: Pancreatic islet transplant recipient | gender: NA | age: NA,GPL21145,PLASMA_CFDNA,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455820,cfDNA_pancreatic_islet_recipient_144_2_2hr_post,"cfDNA, pancreatic islet transplant recipient, 2 hours post-transplant",sample type: cfDNA | disease state: Pancreatic islet transplant recipient | gender: NA | age: NA,GPL21145,PLASMA_CFDNA,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455821,pancreatic_beta_cells_rep4,pancreatic beta cells,sample type: Pancreatic beta cells | disease state: Normal | gender: Female | age: 73,GPL21145,UNKNOWN,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455822,vascular_endothelial_cells_rep2,vascular endothelial cells,sample type: Vascular endothelial cells | disease state: Normal,GPL21145,UNKNOWN,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455823,lung_epithelial_cells_rep2,lung epithelial cells,sample type: Lung epithelial cells | disease state: Normal | gender: Male | age: 68,GPL21145,UNKNOWN,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455824,lung_epithelial_cells_rep1,lung epithelial cells,sample type: Lung epithelial cells | disease state: Normal | gender: Male | age: 81,GPL21145,UNKNOWN,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455825,hepatocytes_rep2,hepatocytes,sample type: Hepatocytes | disease state: Normal | gender: Female | age: 17,GPL21145,UNKNOWN,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455826,pancreatic_duct_cells_rep2,pancreatic duct cells,sample type: Pancreatic duct cells | disease state: Normal | gender: Male | age: 37,GPL21145,UNKNOWN,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455827,pancreatic_acinar_cells_rep2,pancreatic acinar cells,sample type: Pancreatic acinar cells | disease state: Normal | gender: Male | age: 37,GPL21145,UNKNOWN,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455828,pancreatic_duct_cells_rep3,pancreatic duct cells,sample type: Pancreatic duct cells | disease state: Normal | gender: Female | age: 65,GPL21145,UNKNOWN,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455829,pancreatic_acinar_cells_rep3,pancreatic acinar cells,sample type: Pancreatic acinar cells | disease state: Normal | gender: Female | age: 65,GPL21145,UNKNOWN,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455830,cfDNA_CUP_1302,"cfDNA, CUP",sample type: cfDNA | disease state: Cancer of Unkown Primary | gender: Female | age: 78,GPL21145,PLASMA_CFDNA,CANCER,VERIFIED_FROM_GEO_METADATA
+GSE122126,GSM3455831,cfDNA_CUP_1149,"cfDNA, CUP",sample type: cfDNA | disease state: Cancer of Unkown Primary | gender: Male | age: 70,GPL21145,PLASMA_CFDNA,CANCER,VERIFIED_FROM_GEO_METADATA
+GSE122126,GSM3455832,cfDNA_CUP_1322,"cfDNA, CUP",sample type: cfDNA | disease state: Cancer of Unkown Primary | gender: Male | age: 83,GPL21145,PLASMA_CFDNA,CANCER,VERIFIED_FROM_GEO_METADATA
+GSE122126,GSM3455833,hepatocytes_rep3,hepatocytes,sample type: Hepatocytes | disease state: Normal | gender: Male | age: 24,GPL21145,UNKNOWN,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455834,cortical_neurons_rep2,cortical neurons,sample type: Cortical neurons | disease state: Normal | gender: Male | age: 19,GPL21145,UNKNOWN,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455835,cortical_neurons_rep3,cortical neurons,sample type: Cortical neurons | disease state: Normal | gender: Male | age: 38,GPL21145,UNKNOWN,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455836,cfDNA_CUP_1936_1994,"cfDNA, CUP",sample type: cfDNA | disease state: Cancer of Unkown Primary | gender: Female | age: 59,GPL21145,PLASMA_CFDNA,CANCER,VERIFIED_FROM_GEO_METADATA
+GSE122126,GSM3455837,cfDNA_mix_5,"cfDNA, in vitro mix",sample type: cfDNA In vitro mix | disease state: Mix,GPL21145,PLASMA_CFDNA,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455838,cfDNA_mix_6,"cfDNA, in vitro mix",sample type: cfDNA In vitro mix | disease state: Mix,GPL21145,PLASMA_CFDNA,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455839,cfDNA_mix_7,"cfDNA, in vitro mix",sample type: cfDNA In vitro mix | disease state: Mix,GPL21145,PLASMA_CFDNA,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455840,cfDNA_healthy_individual_2,"cfDNA, normal",sample type: cfDNA | disease state: Normal | gender: Male | age: 50,GPL21145,PLASMA_CFDNA,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455841,cfDNA_lung_cancer_1478,"cfDNA, lung carcinoma",sample type: cfDNA | disease state: Non-small-cell lung carcinoma | gender: Male | age: 62,GPL21145,PLASMA_CFDNA,CANCER,VERIFIED_FROM_GEO_METADATA
+GSE122126,GSM3455842,cfDNA_colon_cancer_2010,"cfDNA, colon adenocarcinoma",sample type: cfDNA | disease state: Colon adenocarcinoma | gender: Female | age: 75,GPL21145,PLASMA_CFDNA,CANCER,VERIFIED_FROM_GEO_METADATA
+GSE122126,GSM3455843,cfDNA_breast_cancer_1040,"cfDNA, breast adenocarcinoma",sample type: cfDNA | disease state: Breast adenocarcinoma | gender: Female | age: 70,GPL21145,PLASMA_CFDNA,CANCER,VERIFIED_FROM_GEO_METADATA
+GSE122126,GSM3455844,cfDNA_breast_cancer_1711,"cfDNA, breast adenocarcinoma",sample type: cfDNA | disease state: Breast adenocarcinoma | gender: Female | age: 65,GPL21145,PLASMA_CFDNA,CANCER,VERIFIED_FROM_GEO_METADATA
+GSE122126,GSM3455845,cfDNA_mix_1,"cfDNA, in vitro mix",sample type: cfDNA In vitro mix | disease state: Mix,GPL21145,PLASMA_CFDNA,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455846,cfDNA_healthy_individual_3,"cfDNA, normal",sample type: cfDNA | disease state: Normal | gender: Female | age: 61,GPL21145,PLASMA_CFDNA,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455847,cfDNA_mix_3,"cfDNA, in vitro mix",sample type: cfDNA In vitro mix | disease state: Mix,GPL21145,PLASMA_CFDNA,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455848,cfDNA_healthy_individual_4,"cfDNA, normal",sample type: cfDNA | disease state: Normal | gender: Male | age: 42,GPL21145,PLASMA_CFDNA,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455849,cfDNA_breast_cancer_1438,"cfDNA, breast adenocarcinoma",sample type: cfDNA | disease state: Breast adenocarcinoma | gender: Female | age: 42,GPL21145,PLASMA_CFDNA,CANCER,VERIFIED_FROM_GEO_METADATA
+GSE122126,GSM3455850,cfDNA_lung_cancer_2244,"cfDNA, lung carcinoma",sample type: cfDNA | disease state: Small-cell lung carcinoma | gender: Female | age: 62,GPL21145,PLASMA_CFDNA,CANCER,VERIFIED_FROM_GEO_METADATA
+GSE122126,GSM3455851,cfDNA_lung_cancer_1433,"cfDNA, lung carcinoma",sample type: cfDNA | disease state: Non-small-cell lung carcinoma | gender: Male | age: 60,GPL21145,PLASMA_CFDNA,CANCER,VERIFIED_FROM_GEO_METADATA
+GSE122126,GSM3455852,colon_epithelial_cells_rep1,colon epithelial cells,sample type: Colon epithelial cells | disease state: Normal | gender: Male | age: 55,GPL21145,UNKNOWN,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455853,in_vitro_mix_9,in vitro mix of genomic DNA,sample type: In vitro mix | disease state: Mix,GPL21145,UNKNOWN,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455854,in_vitro_mix_10,in vitro mix of genomic DNA,sample type: In vitro mix | disease state: Mix,GPL21145,UNKNOWN,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455855,in_vitro_mix_11,in vitro mix of genomic DNA,sample type: In vitro mix | disease state: Mix,GPL21145,UNKNOWN,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455856,in_vitro_mix_12,in vitro mix of genomic DNA,sample type: In vitro mix | disease state: Mix,GPL21145,UNKNOWN,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455857,in_vitro_mix_13,in vitro mix of genomic DNA,sample type: In vitro mix | disease state: Mix,GPL21145,UNKNOWN,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455858,in_vitro_mix_14,in vitro mix of genomic DNA,sample type: In vitro mix | disease state: Mix,GPL21145,UNKNOWN,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455859,in_vitro_mix_17,in vitro mix of genomic DNA,sample type: In vitro mix | disease state: Mix,GPL21145,UNKNOWN,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455860,in_vitro_mix_16,in vitro mix of genomic DNA,sample type: In vitro mix | disease state: Mix,GPL21145,UNKNOWN,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455861,in_vitro_mix_15,in vitro mix of genomic DNA,sample type: In vitro mix | disease state: Mix,GPL21145,UNKNOWN,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455862,leukocytes_1,leukocytes,sample type: Leukocytes | disease state: Normal | gender: Male | age: 50,GPL21145,LEUKOCYTE_DNA,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455863,colon_epithelial_cells_rep2,colon epithelial cells,sample type: Colon epithelial cells | disease state: Normal | gender: Female | age: 80,GPL21145,UNKNOWN,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455864,colon_epithelial_cells_rep3,colon epithelial cells,sample type: Colon epithelial cells | disease state: Normal | gender: Male | age: 51,GPL21145,UNKNOWN,UNKNOWN,REQUIRES_MANUAL_REVIEW
+GSE122126,GSM3455865,lung_epithelial_cells_rep3,lung epithelial cells,sample type: Lung epithelial cells | disease state: Normal | gender: Male | age: 68,GPL21145,UNKNOWN,UNKNOWN,REQUIRES_MANUAL_REVIEW

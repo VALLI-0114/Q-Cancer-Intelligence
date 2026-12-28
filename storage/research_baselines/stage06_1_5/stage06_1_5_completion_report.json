@@ -1,0 +1,5 @@
+{
+  "overall_status": "AUDIT_PASSED_WITH_RESTRICTIONS",
+  "stage06_2_recommendation": "DEFER_EXTERNAL_VALIDATION_UNTIL_COHORT_QUALIFIED",
+  "repro_match": true
+}

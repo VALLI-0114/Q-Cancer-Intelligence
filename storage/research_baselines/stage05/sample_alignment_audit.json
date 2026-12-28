@@ -1,0 +1,12 @@
+{
+  "GSE148663": {
+    "expected_samples": 32,
+    "unique_oof_samples": 32,
+    "exact_id_match": true
+  },
+  "GSE214344": {
+    "expected_samples": 12,
+    "unique_oof_samples": 12,
+    "exact_id_match": true
+  }
+}

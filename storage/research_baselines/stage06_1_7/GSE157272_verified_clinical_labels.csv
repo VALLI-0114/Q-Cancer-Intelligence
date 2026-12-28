@@ -1,0 +1,49 @@
+gsm_accession,previous_classification,new_classification,biological_material,original_metadata_evidence,evidence_source,verification_status
+GSM4760498,Healthy control,OTHER_CONTROL,Benign prostate tissue (FFPE),tissue: prostate tissue | tissue preparation: FFPE | disease state: benign prostate tissue,NCBI GEO GSE157272 GSM records,VERIFIED
+GSM4760499,Healthy control,OTHER_CONTROL,Benign prostate tissue (FFPE),tissue: prostate tissue | tissue preparation: FFPE | disease state: benign prostate tissue,NCBI GEO GSE157272 GSM records,VERIFIED
+GSM4760500,Healthy control,OTHER_CONTROL,Benign prostate tissue (FFPE),tissue: prostate tissue | tissue preparation: FFPE | disease state: benign prostate tissue,NCBI GEO GSE157272 GSM records,VERIFIED
+GSM4760501,Healthy control,OTHER_CONTROL,Benign prostate tissue (FFPE),tissue: prostate tissue | tissue preparation: FFPE | disease state: benign prostate tissue,NCBI GEO GSE157272 GSM records,VERIFIED
+GSM4760502,Healthy control,OTHER_CONTROL,Benign prostate tissue (FFPE),tissue: prostate tissue | tissue preparation: FFPE | disease state: benign prostate tissue,NCBI GEO GSE157272 GSM records,VERIFIED
+GSM4760503,Healthy control,OTHER_CONTROL,Benign prostate tissue (FFPE),tissue: prostate tissue | tissue preparation: FFPE | disease state: benign prostate tissue,NCBI GEO GSE157272 GSM records,VERIFIED
+GSM4760504,Healthy control,OTHER_CONTROL,Benign prostate tissue (FFPE),tissue: prostate tissue | tissue preparation: FFPE | disease state: benign prostate tissue,NCBI GEO GSE157272 GSM records,VERIFIED
+GSM4760505,Healthy control,OTHER_CONTROL,Benign prostate tissue (FFPE),tissue: prostate tissue | tissue preparation: FFPE | disease state: benign prostate tissue,NCBI GEO GSE157272 GSM records,VERIFIED
+GSM4760506,Healthy control,OTHER_CONTROL,Benign prostate tissue (FFPE),tissue: prostate tissue | tissue preparation: FFPE | disease state: benign prostate tissue,NCBI GEO GSE157272 GSM records,VERIFIED
+GSM4760507,Healthy control,OTHER_CONTROL,Benign prostate tissue (FFPE),tissue: prostate tissue | tissue preparation: FFPE | disease state: benign prostate tissue,NCBI GEO GSE157272 GSM records,VERIFIED
+GSM4760508,Unverified,OTHER_DISEASE,Pre-neoplastic prostate tissue (FFPE),tissue: prostate tissue | tissue preparation: FFPE | disease state: proliferative inflammatory atrophy tissue,NCBI GEO GSE157272 GSM records,VERIFIED
+GSM4760509,Unverified,OTHER_DISEASE,Pre-neoplastic prostate tissue (FFPE),tissue: prostate tissue | tissue preparation: FFPE | disease state: proliferative inflammatory atrophy tissue,NCBI GEO GSE157272 GSM records,VERIFIED
+GSM4760510,Unverified,OTHER_DISEASE,Pre-neoplastic prostate tissue (FFPE),tissue: prostate tissue | tissue preparation: FFPE | disease state: proliferative inflammatory atrophy tissue,NCBI GEO GSE157272 GSM records,VERIFIED
+GSM4760511,Unverified,OTHER_DISEASE,Pre-neoplastic prostate tissue (FFPE),tissue: prostate tissue | tissue preparation: FFPE | disease state: proliferative inflammatory atrophy tissue,NCBI GEO GSE157272 GSM records,VERIFIED
+GSM4760512,Unverified,OTHER_DISEASE,Pre-neoplastic prostate tissue (FFPE),tissue: prostate tissue | tissue preparation: FFPE | disease state: proliferative inflammatory atrophy tissue,NCBI GEO GSE157272 GSM records,VERIFIED
+GSM4760513,Unverified,OTHER_DISEASE,Pre-neoplastic prostate tissue (FFPE),tissue: prostate tissue | tissue preparation: FFPE | disease state: proliferative inflammatory atrophy tissue,NCBI GEO GSE157272 GSM records,VERIFIED
+GSM4760514,Unverified,OTHER_DISEASE,Pre-neoplastic prostate tissue (FFPE),tissue: prostate tissue | tissue preparation: FFPE | disease state: proliferative inflammatory atrophy tissue,NCBI GEO GSE157272 GSM records,VERIFIED
+GSM4760515,Unverified,OTHER_DISEASE,Pre-neoplastic prostate tissue (FFPE),tissue: prostate tissue | tissue preparation: FFPE | disease state: high grade prostatic intra-epithelial neoplasia tissue,NCBI GEO GSE157272 GSM records,VERIFIED
+GSM4760516,Unverified,OTHER_DISEASE,Pre-neoplastic prostate tissue (FFPE),tissue: prostate tissue | tissue preparation: FFPE | disease state: high grade prostatic intra-epithelial neoplasia tissue,NCBI GEO GSE157272 GSM records,VERIFIED
+GSM4760517,Unverified,OTHER_DISEASE,Pre-neoplastic prostate tissue (FFPE),tissue: prostate tissue | tissue preparation: FFPE | disease state: high grade prostatic intra-epithelial neoplasia tissue,NCBI GEO GSE157272 GSM records,VERIFIED
+GSM4760518,Unverified,OTHER_DISEASE,Pre-neoplastic prostate tissue (FFPE),tissue: prostate tissue | tissue preparation: FFPE | disease state: high grade prostatic intra-epithelial neoplasia tissue,NCBI GEO GSE157272 GSM records,VERIFIED
+GSM4760519,Unverified,OTHER_DISEASE,Pre-neoplastic prostate tissue (FFPE),tissue: prostate tissue | tissue preparation: FFPE | disease state: high grade prostatic intra-epithelial neoplasia tissue,NCBI GEO GSE157272 GSM records,VERIFIED
+GSM4760520,Cancer,CANCER_TISSUE,Prostate cancer tissue (FFPE),tissue: prostate tissue | tissue preparation: FFPE | disease state: indolent prostate cancer tissue,NCBI GEO GSE157272 GSM records,VERIFIED
+GSM4760521,Cancer,CANCER_TISSUE,Prostate cancer tissue (FFPE),tissue: prostate tissue | tissue preparation: FFPE | disease state: indolent prostate cancer tissue,NCBI GEO GSE157272 GSM records,VERIFIED
+GSM4760522,Cancer,CANCER_TISSUE,Prostate cancer tissue (FFPE),tissue: prostate tissue | tissue preparation: FFPE | disease state: indolent prostate cancer tissue,NCBI GEO GSE157272 GSM records,VERIFIED
+GSM4760523,Cancer,CANCER_TISSUE,Prostate cancer tissue (FFPE),tissue: prostate tissue | tissue preparation: FFPE | disease state: indolent prostate cancer tissue,NCBI GEO GSE157272 GSM records,VERIFIED
+GSM4760524,Cancer,CANCER_TISSUE,Prostate cancer tissue (FFPE),tissue: prostate tissue | tissue preparation: FFPE | disease state: indolent prostate cancer tissue,NCBI GEO GSE157272 GSM records,VERIFIED
+GSM4760525,Cancer,CANCER_TISSUE,Prostate cancer tissue (FFPE),tissue: prostate tissue | tissue preparation: FFPE | disease state: indolent prostate cancer tissue,NCBI GEO GSE157272 GSM records,VERIFIED
+GSM4760526,Cancer,CANCER_TISSUE,Prostate cancer tissue (FFPE),tissue: prostate tissue | tissue preparation: FFPE | disease state: indolent prostate cancer tissue,NCBI GEO GSE157272 GSM records,VERIFIED
+GSM4760527,Cancer,CANCER_TISSUE,Prostate cancer tissue (FFPE),tissue: prostate tissue | tissue preparation: FFPE | disease state: indolent prostate cancer tissue,NCBI GEO GSE157272 GSM records,VERIFIED
+GSM4760528,Cancer,CANCER_TISSUE,Prostate cancer tissue (FFPE),tissue: prostate tissue | tissue preparation: FFPE | disease state: indolent prostate cancer tissue,NCBI GEO GSE157272 GSM records,VERIFIED
+GSM4760529,Cancer,CANCER_TISSUE,Prostate cancer tissue (FFPE),tissue: prostate tissue | tissue preparation: FFPE | disease state: agressive prostate cancer tissue,NCBI GEO GSE157272 GSM records,VERIFIED
+GSM4760530,Cancer,CANCER_TISSUE,Prostate cancer tissue (FFPE),tissue: prostate tissue | tissue preparation: FFPE | disease state: agressive prostate cancer tissue,NCBI GEO GSE157272 GSM records,VERIFIED
+GSM4760531,Cancer,CANCER_TISSUE,Prostate cancer tissue (FFPE),tissue: prostate tissue | tissue preparation: FFPE | disease state: agressive prostate cancer tissue,NCBI GEO GSE157272 GSM records,VERIFIED
+GSM4760532,Cancer,CANCER_TISSUE,Prostate cancer tissue (FFPE),tissue: prostate tissue | tissue preparation: FFPE | disease state: agressive prostate cancer tissue,NCBI GEO GSE157272 GSM records,VERIFIED
+GSM4760533,Cancer,CANCER_TISSUE,Prostate cancer tissue (FFPE),tissue: prostate tissue | tissue preparation: FFPE | disease state: agressive prostate cancer tissue,NCBI GEO GSE157272 GSM records,VERIFIED
+GSM4760534,Cancer,CANCER_TISSUE,Prostate cancer tissue (FFPE),tissue: prostate tissue | tissue preparation: FFPE | disease state: agressive prostate cancer tissue,NCBI GEO GSE157272 GSM records,VERIFIED
+GSM4760535,Cancer,CANCER_TISSUE,Prostate cancer tissue (FFPE),tissue: prostate tissue | tissue preparation: FFPE | disease state: agressive prostate cancer tissue,NCBI GEO GSE157272 GSM records,VERIFIED
+GSM4760536,Cancer,CANCER_TISSUE,Prostate cancer tissue (FFPE),tissue: prostate tissue | tissue preparation: FFPE | disease state: agressive prostate cancer tissue,NCBI GEO GSE157272 GSM records,VERIFIED
+GSM4760537,Cancer,CANCER_TISSUE,Prostate cancer tissue (FFPE),tissue: prostate tissue | tissue preparation: FFPE | disease state: metastatic prostate cancer tissue,NCBI GEO GSE157272 GSM records,VERIFIED
+GSM4760538,Cancer,CANCER_TISSUE,Prostate cancer tissue (FFPE),tissue: prostate tissue | tissue preparation: FFPE | disease state: metastatic prostate cancer tissue,NCBI GEO GSE157272 GSM records,VERIFIED
+GSM4760539,Cancer,CANCER_TISSUE,Prostate cancer tissue (FFPE),tissue: prostate tissue | tissue preparation: FFPE | disease state: metastatic prostate cancer tissue,NCBI GEO GSE157272 GSM records,VERIFIED
+GSM4760540,Cancer,CANCER_TISSUE,Prostate cancer tissue (FFPE),tissue: prostate tissue | tissue preparation: FFPE | disease state: metastatic prostate cancer tissue,NCBI GEO GSE157272 GSM records,VERIFIED
+GSM4760541,Cancer,CANCER_TISSUE,Prostate cancer tissue (FFPE),tissue: prostate tissue | tissue preparation: FFPE | disease state: metastatic prostate cancer tissue,NCBI GEO GSE157272 GSM records,VERIFIED
+GSM4760542,Cancer,CANCER_TISSUE,Prostate cancer tissue (FFPE),tissue: prostate tissue | tissue preparation: FFPE | disease state: metastatic prostate cancer tissue,NCBI GEO GSE157272 GSM records,VERIFIED
+GSM4760543,Unverified,UNKNOWN,Peripheral blood / whole blood,tissue: blood,NCBI GEO GSE157272 GSM records,UNVERIFIED
+GSM4760544,Unverified,UNKNOWN,Peripheral blood / whole blood,tissue: blood,NCBI GEO GSE157272 GSM records,UNVERIFIED
+GSM4760545,Unverified,UNKNOWN,Peripheral blood / whole blood,tissue: blood,NCBI GEO GSE157272 GSM records,UNVERIFIED

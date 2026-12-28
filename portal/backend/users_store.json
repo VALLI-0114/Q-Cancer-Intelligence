@@ -1,0 +1,79 @@
+{
+  "admin@qcancer.org": {
+    "email": "admin@qcancer.org",
+    "full_name": "Platform Administrator",
+    "role": "PLATFORM_ADMINISTRATOR",
+    "status": "ACTIVE",
+    "password_hash": "184fd0cc708fa70d77b2613c1643e863a21bc8ee87226013976d3ca25ab43fc1"
+  },
+  "pravallikakundum18@gmail.com": {
+    "email": "pravallikakundum18@gmail.com",
+    "full_name": "pravi",
+    "role": "RESEARCHER",
+    "status": "ACTIVE",
+    "institution": "",
+    "department": "",
+    "designation": "Researcher",
+    "password_hash": "30b65476b8b3587222642606cfeef7de183934aa439c70b5eabfef43808403b9"
+  },
+  "pravi@gmail.com": {
+    "email": "pravi@gmail.com",
+    "full_name": "pravi",
+    "role": "RESEARCHER",
+    "status": "ACTIVE",
+    "institution": "",
+    "department": "",
+    "designation": "Researcher",
+    "password_hash": "8260790d149beb6d418441909d568e177888005608c3a409b81de0beff26f92b"
+  },
+  "pravi2@gmail.com": {
+    "email": "pravi2@gmail.com",
+    "full_name": "pravi",
+    "role": "STUDENT",
+    "status": "ACTIVE",
+    "university": "",
+    "department": "",
+    "degree": "BSc/MSc",
+    "password_hash": "30b65476b8b3587222642606cfeef7de183934aa439c70b5eabfef43808403b9"
+  },
+  "pravi2@gmil.com": {
+    "email": "pravi2@gmil.com",
+    "full_name": "pravi",
+    "role": "STUDENT",
+    "status": "ACTIVE",
+    "university": "",
+    "department": "",
+    "degree": "BSc/MSc",
+    "password_hash": "30b65476b8b3587222642606cfeef7de183934aa439c70b5eabfef43808403b9"
+  },
+  "pravi3@gmail.com": {
+    "email": "pravi3@gmail.com",
+    "full_name": "",
+    "role": "RESEARCHER",
+    "status": "ACTIVE",
+    "institution": "",
+    "department": "",
+    "designation": "Researcher",
+    "password_hash": "30b65476b8b3587222642606cfeef7de183934aa439c70b5eabfef43808403b9"
+  },
+  "stu@uni.edu": {
+    "email": "stu@uni.edu",
+    "full_name": "Test Student",
+    "role": "STUDENT",
+    "status": "ACTIVE",
+    "university": "Uni",
+    "department": "Bio",
+    "degree": "MSc",
+    "password_hash": "30c952fab122c3f9759f02a6d95c3758b246b4fee239957b2d4fee46e26170c4"
+  },
+  "res@inst.edu": {
+    "email": "res@inst.edu",
+    "full_name": "Dr. Res",
+    "role": "RESEARCHER",
+    "status": "ACTIVE",
+    "institution": "Inst",
+    "department": "Genomics",
+    "designation": "PI",
+    "password_hash": "30c952fab122c3f9759f02a6d95c3758b246b4fee239957b2d4fee46e26170c4"
+  }
+}

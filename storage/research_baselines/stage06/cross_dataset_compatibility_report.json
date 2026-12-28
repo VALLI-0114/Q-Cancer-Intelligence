@@ -1,0 +1,25 @@
+{
+  "cross_dataset_merging_allowed": false,
+  "groups": {
+    "GSE148663": {
+      "group": "Group A \u2014 Blood-derived leukocyte DNA",
+      "sample_type": "Peripheral blood leukocyte DNA",
+      "platform": "GPL13534"
+    },
+    "GSE214344": {
+      "group": "Group B \u2014 Plasma-derived cfDNA",
+      "sample_type": "Plasma-derived cfDNA",
+      "platform": "GPL21145"
+    },
+    "GSE97932": {
+      "group": "Group C \u2014 Serum-derived cfDNA",
+      "sample_type": "Serum-derived DNA",
+      "platform": "GPL16791"
+    },
+    "GSE207998": {
+      "group": "Group D \u2014 Tumour-tissue DNA",
+      "sample_type": "Tumour tissue",
+      "platform": "GPL21145 / GPL13534"
+    }
+  }
+}

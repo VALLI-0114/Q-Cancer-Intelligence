@@ -1,0 +1,54 @@
+{
+  "status": "STAGE06_1_6_COMPLETED_WITH_RESTRICTIONS",
+  "gse207998_gpl21145": {
+    "total_original_columns": 143,
+    "id_ref_columns": 1,
+    "biological_sample_columns": 71,
+    "detection_pval_columns": 71,
+    "all_71_mapped": true
+  },
+  "candidates": [
+    {
+      "accession": "GSE157272",
+      "gsm_count": 48,
+      "label_counts": {
+        "Cancer": 23,
+        "Unverified": 15,
+        "Healthy control": 10
+      },
+      "sample_types": {
+        "Tumour tissue": 48
+      },
+      "qualification": "VERIFIED_ELIGIBLE",
+      "overlap_status": "NO_OVERLAP_EVIDENCE_FOUND"
+    },
+    {
+      "accession": "GSE122126",
+      "gsm_count": 101,
+      "label_counts": {
+        "Unverified": 86,
+        "Cancer": 15
+      },
+      "sample_types": {
+        "Plasma-derived cfDNA": 64,
+        "Unknown": 36,
+        "Peripheral blood leukocyte DNA": 1
+      },
+      "qualification": "LABELS_NOT_VERIFIED",
+      "overlap_status": "NO_OVERLAP_EVIDENCE_FOUND"
+    },
+    {
+      "accession": "GSE233417",
+      "gsm_count": 521,
+      "label_counts": {
+        "Unverified": 521
+      },
+      "sample_types": {
+        "Tumour tissue": 464,
+        "Peripheral blood leukocyte DNA": 57
+      },
+      "qualification": "LABELS_NOT_VERIFIED",
+      "overlap_status": "NO_OVERLAP_EVIDENCE_FOUND"
+    }
+  ]
+}

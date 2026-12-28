@@ -1,0 +1,28 @@
+{
+  "4_qubits": [
+    {
+      "circuit_name": "basic_angle",
+      "n_qubits": 4,
+      "depth": 1,
+      "total_gates": 4,
+      "two_qubit_gates": 0,
+      "num_parameters": 4
+    },
+    {
+      "circuit_name": "entangling_linear",
+      "n_qubits": 4,
+      "depth": 5,
+      "total_gates": 11,
+      "two_qubit_gates": 3,
+      "num_parameters": 4
+    },
+    {
+      "circuit_name": "entangling_ring",
+      "n_qubits": 4,
+      "depth": 6,
+      "total_gates": 12,
+      "two_qubit_gates": 4,
+      "num_parameters": 4
+    }
+  ]
+}
